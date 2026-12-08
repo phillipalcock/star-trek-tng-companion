@@ -1,0 +1,119 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<style>
+  .step-card {
+    border: 1.5px solid var(--line); border-radius: var(--radius);
+    padding: 0.9rem 1.1rem; margin: 1rem 0; background: #fff; box-shadow: var(--shadow);
+  }
+  .step-card h2 { margin-top: 0; }
+  .step-card ol, .step-card ul { margin: 0.4rem 0; padding-left: 1.3rem; }
+  .step-card li { margin-bottom: 0.45rem; }
+  .step-card.gold { border: 2px solid var(--gold); background: #fffaf0; }
+  .step-card.gold h2 { color: #8a5c07; }
+  .step-card.teal { border: 2px solid var(--teal); background: #f4fbfa; }
+  .step-card.teal h2 { color: #0a5f5e; }
+  .prompt {
+    white-space: pre-wrap; background: var(--mist); border: 1px solid var(--line);
+    border-radius: 8px; padding: 0.7rem 0.9rem; font-size: 0.92rem; margin: 0.6rem 0;
+  }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.2rem 0; }
+</style>
+
+<Base title="AI Studio" description="Recreate any Star Trek: The Next Generation episode with AI: copy-ready prompts for images, NotebookLM slide decks, audio and video overviews, shorts, and the Make the clip lane that turns interview moments into Said It Show It clips.">
+  <h1>AI Studio: recreate an episode with AI</h1>
+  <p>
+    Every episode page ends with a Recreate it with AI section that points back here. The raw material
+    for everything below is the episode's own study sheet: download it from the episode page, then use
+    the prompt for the lane you want. Pick what you want to make: an image, a slide deck, an audio
+    overview, a video overview, a pair of vertical shorts, or a clip built from an interview moment.
+  </p>
+
+  <section class="step-card gold">
+    <h2>Make an image: a scene, a character, a map</h2>
+    <ol>
+      <li>Open any episode, for example <a href="/episodes/s03e15/">S03E15 Yesterday's Enterprise</a>, and download its study sheet (.md).</li>
+      <li>Copy one of the three prompts below and paste it into Gemini with Nano Banana Pro, together with the study sheet.</li>
+      <li>Fill in the bracketed parts from the sheet: the key scene, the character, or the world.</li>
+    </ol>
+    <p class="prompt">Scene: Create a widescreen 16:9 cinematic image of this scene from the episode in the attached study sheet: [name the scene and describe who is in it, where it happens, and what is at stake]. Starfleet uniforms and sets as described in the sheet. No text in the image. Describe every person by their in-universe look and role only, never by any actor's name or likeness.</p>
+    <p class="prompt">Character study: Create a vertical 4:5 portrait of [character name and role from the study sheet], described only by their in-universe appearance, uniform or clothing, and the setting named in the sheet. Thoughtful, dignified, painterly. No text in the image. Do not use any real person's face or name.</p>
+    <p class="prompt">Map: Create an artistic map of [the planet, station or region named in the study sheet], showing the locations the episode visits, labelled clearly. This is an artistic recreation for study notes, not canon cartography. Style: clean, readable, like a plate from a reference book.</p>
+  </section>
+
+  <section class="step-card teal">
+    <h2>Make a slide deck in NotebookLM</h2>
+    <ol>
+      <li>On the episode page, download that episode's study sheet (.md).</li>
+      <li>Open NotebookLM, start a new notebook, and add the .md file as a source.</li>
+      <li>In the Studio panel, choose Slide Deck and paste this prompt as the custom instructions:</li>
+    </ol>
+    <p class="prompt">Build a slide deck that teaches this episode of Star Trek: The Next Generation. Title slide with the episode code and title. Then the story in three beats, the main characters and what each one wants, the world or ship the episode visits, the themes, and the episode's three study questions as closing discussion slides. Use only the attached source. Plain language, one idea per slide.</p>
+  </section>
+
+  <section class="step-card teal">
+    <h2>Listen to it: an audio overview in NotebookLM</h2>
+    <ol>
+      <li>Use the same NotebookLM notebook and the same .md source as the slide deck.</li>
+      <li>In the Studio panel, choose Audio Overview, tap customise, and paste this prompt:</li>
+    </ol>
+    <p class="prompt">Tell the story of this episode as a conversation. Open on the key scene, introduce the main characters and what is at stake for each, cover the world and the themes, then work through the episode's three study questions one at a time and end with a question for the listener. Use only the attached source, and do not invent dialogue or events.</p>
+    <p class="meta">Deep Dive gives the full discussion; Brief, Critique and Debate are the other formats if you want it shorter or sharper.</p>
+  </section>
+
+  <section class="step-card teal">
+    <h2>Watch it explained: a video overview in NotebookLM</h2>
+    <ol>
+      <li>Use the same NotebookLM notebook and the same .md source.</li>
+      <li>In the Studio panel, choose Video Overview, tap customise, and paste this prompt:</li>
+    </ol>
+    <p class="prompt">Make a video overview of this episode. Open on the key scene, introduce the main characters, show the world and the themes, and close with the episode's three study questions on screen as discussion prompts. Use only the attached source.</p>
+  </section>
+
+  <section class="step-card gold">
+    <h2>Make shorts: two vertical videos per episode</h2>
+    <ol>
+      <li>Copy the 60 second recap prompt below and paste it into Gemini or Claude together with the episode's study sheet (.md).</li>
+      <li>You get a timed script, on-screen text lines, and an image prompt for every beat. Make the keyframes, then edit the vertical video.</li>
+      <li>Want just one scene? Use the One moment prompt instead.</li>
+    </ol>
+    <p class="prompt">Using only the attached study sheet, write a 60 second vertical video recap of this episode: a hook line first (a real line from the episode where the sheet holds one), then the story in five beats with timings, on-screen text for each beat, and an image generation prompt per beat. Invent no dialogue and no events. End with the episode's best study question as the closing line.</p>
+    <p class="prompt">Using only the attached study sheet, build a short vertical video around the episode's key scene: a title, three title suggestions, the scene retold in 30 to 45 seconds of narration, on-screen text lines, image prompts per beat, and a caption for posting. Invent nothing.</p>
+  </section>
+
+  <section class="step-card gold">
+    <h2>Lane 4, new for TNG: Make the clip</h2>
+    <p>
+      This lane exists because of the interview layer. Episodes with an <strong>As told in interviews</strong>
+      section carry moments: things the makers said, linked to the scenes they described. Some moments are
+      ready to become Said It Show It clips.
+    </p>
+    <ol>
+      <li>Open an episode with interview moments, for example <a href="/episodes/s03e15/">S03E15 Yesterday's Enterprise</a>, or browse the whole queue on the <a href="/moments/">Moments</a> page.</li>
+      <li>Open the moment's Tella ask. It names the hook line first, the interview timestamp, the end card, and the exact episode scene to cut to.</li>
+      <li>In Tella, upload or record the interview, open the editor, and ask the Tella Agent for exactly what the ask says: the clip opens on the hook line in the first two seconds, the episode scene is the payoff, and the card lands between them.</li>
+      <li>The Facebook post for the clip is drafted in the moment record in the standing format: an opening scene question, short grounded paragraphs, a Show line, an In this scene cast line, and the follow line.</li>
+    </ol>
+    <p class="meta">
+      Moments marked idea are grounded in print sources. They become clips when a video source or a
+      commentary track supplies the speaker's voice; until then they stay reading material, honestly labelled.
+    </p>
+  </section>
+
+  <section class="step-card">
+    <h2>The house rules</h2>
+    <ul>
+      <li>Prompts describe characters by their in-universe look and role only. No actor names, no actor likenesses.</li>
+      <li>Prompts are built only from the data on the episode page and its study sheet: summary, plot, characters, worlds, technology and study questions.</li>
+      <li>Interview material is paraphrased, with short quotes only, and every moment links to its source. No transcripts are reproduced.</li>
+      <li>Everything you generate is a fan-made recreation for your own study notes.</li>
+    </ul>
+  </section>
+
+  <div class="cta-row">
+    <a class="btn btn-primary" href="/episodes/s01e01/">Start at S01E01</a>
+    <a class="btn" href="/moments/">Browse the clip queue</a>
+    <a class="btn" href="/start-here/">New to TNG? Start here</a>
+  </div>
+</Base>

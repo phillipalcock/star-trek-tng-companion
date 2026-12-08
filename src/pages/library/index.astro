@@ -1,0 +1,11 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+const items=(await getCollection('library')).sort((a,b)=>b.data.episodeCount-a.data.episodeCount||a.data.name.localeCompare(b.data.name));
+const cats=[...new Set(items.map((e)=>e.data.category))];
+---
+<Base title="Library">
+  <h1>Library</h1>
+  <p>{items.length} curated entries: every character, species, starship, planet, technology, location, story arc and concept appearing in two or more episodes, plus the notable one appearance entries. Entries with no episodes are suppressed from public lists and search.</p>
+  {cats.map((c)=>(<section><h2 style="text-transform:capitalize">{c}s</h2><p>{items.filter((e)=>e.data.category===c && e.data.episodeCount>0).map((e)=>(<span><a href={`/library/${e.data.slug}/`}>{e.data.name}</a> ({e.data.episodeCount}) · </span>))}</p></section>))}
+</Base>

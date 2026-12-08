@@ -1,0 +1,11 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+const interviews=await getCollection('interviews');
+const moments=interviews.flatMap((iv)=>iv.data.moments.map((m)=>({...m,ivSlug:iv.data.slug,ivTitle:iv.data.title,series:iv.data.series})));
+---
+<Base title="Moments">
+  <h1>Moments: the clip factory queue</h1>
+  <p>{moments.length} moments across all interview sources. Moments marked tellaAskReady are the next clips to make. Moments marked idea are grounded in print sources and wait for a video source or a commentary track.</p>
+  {moments.map((m)=>(<article style="border:1.5px solid var(--line);border-radius:var(--radius);padding:0.8rem 1rem;margin:0.7rem 0"><strong>“{m.hookLine}”</strong><br />{m.speaker} · {m.series}{m.timestamp && <> · {m.timestamp}</>}{m.timestamp && !m.timestampVerified && ' · unverified'}{!m.timestamp && ' · print source, no timestamp'} · <a href={`/episodes/${m.episode.toLowerCase()}/`}>{m.episode}</a> · {m.format} · Clip: {m.clipStatus}<br /><span>{m.claim}</span></article>))}
+</Base>

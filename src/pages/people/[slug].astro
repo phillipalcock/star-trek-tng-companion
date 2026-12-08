@@ -1,0 +1,20 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+export async function getStaticPaths(){ const items=await getCollection('people'); return items.map((e)=>({params:{slug:e.data.slug},props:{entry:e}})); }
+const { entry } = Astro.props;
+const library = await getCollection('library');
+const characterExists = entry.data.characterSlug ? library.some((l) => l.data.slug === entry.data.characterSlug) : false;
+const interviews = await getCollection('interviews');
+const myInterviews = interviews.filter((iv)=>iv.data.participants.includes(entry.data.slug));
+const myMoments = interviews.flatMap((iv)=>iv.data.moments.filter((m)=>m.speakerSlug===entry.data.slug).map((m)=>({...m,iv:iv.data.title,slug:iv.data.slug})));
+const { Content } = await render(entry);
+---
+<Base title={entry.data.name}>
+  <h1>{entry.data.name}</h1>
+  <p style="color:var(--muted)">{entry.data.role}{entry.data.characterName && <> · Plays {characterExists ? <a href={`/library/${entry.data.characterSlug}/`}>{entry.data.characterName}</a> : entry.data.characterName}</>} · {entry.data.interviewCount} interview source(s) on this site</p>
+  <Content />
+  {myInterviews.length>0 && (<><h2>Interviews</h2><ul>{myInterviews.map((iv)=>(<li><a href={`/interviews/${iv.data.slug}/`}>{iv.data.series} {iv.data.seriesEpisode}: {iv.data.title}</a></li>))}</ul></>)}
+  {myMoments.length>0 && (<><h2>Moments</h2><ul>{myMoments.map((m)=>(<li>“{m.hookLine}” · {m.episode} · <a href={`/interviews/${m.slug}/`}>{m.iv}</a> at {m.timestamp}</li>))}</ul></>)}
+  <p><a href="/people/">Back to People</a></p>
+</Base>

@@ -1,0 +1,53 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { humanDate } from '../lib/companion';
+
+const episodes = (await getCollection('episodes')).sort(
+  (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
+);
+const seasons = [...new Set(episodes.map((e) => e.data.season))].map((s) => {
+  const inSeason = episodes.filter((e) => e.data.season === s && e.data.airDate);
+  const dates = inSeason.map((e) => e.data.airDate).sort();
+  const stardates = inSeason
+    .map((e) => parseFloat(e.data.stardate))
+    .filter((n) => !Number.isNaN(n) && n > 0);
+  return {
+    season: s,
+    premiere: dates[0],
+    finale: dates[dates.length - 1],
+    count: inSeason.length,
+    sdFrom: stardates.length ? Math.min(...stardates) : null,
+    sdTo: stardates.length ? Math.max(...stardates) : null,
+    first: inSeason[0],
+    last: inSeason[inSeason.length - 1],
+  };
+});
+---
+
+<Base title="Timeline" description="Star Trek: The Next Generation season spans: premiere and finale air dates, episode counts and stardate ranges for all seven seasons.">
+  <h1>Timeline</h1>
+  <p class="meta">Series spans by season, from the verified episode data: air dates as first broadcast, and the stardate range each season covers in story time. Six episodes carry no stardate in any source and are noted on their own pages.</p>
+  <table>
+    <thead>
+      <tr><th>Season</th><th>Premiere</th><th>Finale</th><th>Episodes</th><th>Stardates</th></tr>
+    </thead>
+    <tbody>
+      {seasons.map((s) => (
+        <tr>
+          <td><a href="/episodes/">Season {s.season}</a></td>
+          <td>{humanDate(s.premiere)} ({s.first.data.title})</td>
+          <td>{humanDate(s.finale)} ({s.last.data.title})</td>
+          <td>{s.count}</td>
+          <td>{s.sdFrom ? `${s.sdFrom} to ${s.sdTo}` : 'None given'}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  <p>
+    The series opens on stardate 41153.7 with a mission to Farpoint Station and closes seven years
+    later with the trial of humanity resumed. In between, the stardates climb by roughly a thousand
+    per season, one thousand stardates to a year, which is why each season's range sits in its own
+    thousand block.
+  </p>
+</Base>

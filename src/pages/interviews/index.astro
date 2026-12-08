@@ -1,0 +1,10 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+const items=await getCollection('interviews');
+---
+<Base title="Interviews">
+  <h1>Interviews</h1>
+  <p>{items.length} interview sources in the launch set, starting with The 7th Rule. Every moment is paraphrased from its source, linked to it, and marked where its timestamp is not yet verified. The corpus grows in tranches after launch.</p>
+  <ul>{items.map((e)=>(<li><a href={`/interviews/${e.data.slug}/`}>{e.data.series} {e.data.seriesEpisode}: {e.data.title}</a> · {e.data.moments.length} moments · Episodes: {e.data.episodesDiscussed.join(', ')}</li>))}</ul>
+</Base>

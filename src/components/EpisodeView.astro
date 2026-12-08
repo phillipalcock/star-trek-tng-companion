@@ -1,0 +1,82 @@
+---
+import { humanDate } from '../lib/companion';
+const { entry, prev, next, moments = [], libraryIndex, seasonTotal = 0, overallPos = 0, overallTotal = 0 } = Astro.props;
+const d = entry.data;
+const chips = [
+  ...d.characters.map((n: string) => ({ n, k: 'Character' })),
+  ...d.planets.map((n: string) => ({ n, k: 'Planet' })),
+  ...d.species.map((n: string) => ({ n, k: 'Species' })),
+  ...d.starships.map((n: string) => ({ n, k: 'Starship' })),
+  ...d.technology.map((n: string) => ({ n, k: 'Technology' })),
+  ...d.locations.map((n: string) => ({ n, k: 'Location' })),
+  ...d.arc.map((n: string) => ({ n, k: 'Arc' })),
+];
+---
+<style>
+  .facts { color: var(--muted); }
+  .interview-card { border: 2px solid var(--gold); background: #fffaf0; border-radius: var(--radius); padding: 0.9rem 1.1rem; margin: 0.9rem 0; }
+  .interview-card h3 { margin: 0.2rem 0; }
+  .hook { font-weight: 800; font-size: 1.05rem; }
+  .unverified { color: #8a5c07; font-size: 0.85rem; font-weight: 700; }
+  .prevnext { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; }
+</style>
+
+<h1>{d.code}: {d.title}</h1>
+<p class="facts">
+  Season {d.season}, Episode {d.episode} · First aired {humanDate(d.airDate)} · {d.runtime} minutes · TVMaze rating {d.tvmazeRating} / 10
+  {d.stardate && <> · Stardate {d.stardate}</>}
+  <br />Written by {d.writer} · Directed by {d.director} · Production code {d.productionCode}
+  <br />Episode {d.episode} of {seasonTotal} in Season {d.season} · Episode {overallPos} of {overallTotal} overall
+</p>
+
+{d.image && (
+  <figure class="still-fig">
+    <img class="still" src={d.image} alt={`Still from ${d.title}`} />
+    <figcaption>Still from {d.code}, {d.title}. Image: TVMaze.</figcaption>
+  </figure>
+)}
+
+{chips.length > 0 && (
+  <ul class="chips">
+    {chips.map((c: any) => {
+      const lib = libraryIndex?.get(c.n);
+      return <li>{lib ? <a href={`/library/${lib.slug}/`}>{c.n}</a> : c.n} <span style="color:var(--muted)">{c.k}</span></li>;
+    })}
+  </ul>
+)}
+
+<slot />
+
+{moments.length > 0 && (
+  <section>
+    <h2>As told in interviews</h2>
+    <p>What the people who made this episode said about it, linked to the scenes they described. Paraphrased from the sources linked on each interview page, with a timestamp wherever the source gives one.</p>
+    {moments.map((m: any) => (
+      <article class="interview-card">
+        <p class="hook">“{m.hookLine}”</p>
+        <h3>{m.speaker} · {m.interviewSeries} {m.interviewEpisode}{m.timestamp && <> · {m.timestamp}</>}</h3>
+        {m.timestamp && !m.timestampVerified && <p class="unverified">Timestamp not yet verified against the recording. It came from production notes and is marked as such until checked.</p>}
+        {!m.timestamp && <p class="unverified">Print source: no timestamp given. This moment is paraphrased from the published source linked on the interview page.</p>}
+        <p>{m.claim}</p>
+        <p><strong>Format:</strong> {m.format} · <strong>Scene:</strong> {m.scene}</p>
+        {m.verdict && <p><strong>Verdict:</strong> {m.verdict}. {m.verdictEvidence}</p>}
+        <p><strong>Clip:</strong> {m.clipStatus}{m.endCard && <> · End card draft: {m.endCard}</>}</p>
+        <p><a href={`/interviews/${m.interviewSlug}/`}>Open the interview page</a> · <a href="/moments/">All moments</a></p>
+        {m.tellaAsk && <details><summary><strong>Make the clip: the Tella ask</strong></summary><p>{m.tellaAsk}</p></details>}
+      </article>
+    ))}
+  </section>
+)}
+
+<p><a class="btn btn-gold" href={`/downloads/episodes/${d.code}.md`} download>Download the study sheet (.md)</a></p>
+
+<section>
+  <h2>Recreate it with AI</h2>
+  <p>Ready made prompts from this episode's own data, in the AI Studio. Characters are described in universe only, never by actor.</p>
+  <p><a href="/ai-studio/">How the AI Studio works, including the new Make the clip lane</a></p>
+</section>
+
+<nav class="prevnext">
+  <span>{prev && <a class="btn" href={`/episodes/${prev.id}/`}>← {prev.data.code}: {prev.data.title}</a>}</span>
+  <span>{next && <a class="btn" href={`/episodes/${next.id}/`}>{next.data.code}: {next.data.title} →</a>}</span>
+</nav>

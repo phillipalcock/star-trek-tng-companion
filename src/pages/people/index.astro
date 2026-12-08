@@ -1,0 +1,10 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+const items=(await getCollection('people')).sort((a,b)=>a.data.name.localeCompare(b.data.name));
+---
+<Base title="People">
+  <h1>People</h1>
+  <p>The makers, separate from the characters they played: the actors, writers, directors, producers and hosts whose interviews and production accounts fill this Companion. {items.length} people.</p>
+  <ul>{items.map((e)=>(<li><a href={`/people/${e.data.slug}/`}>{e.data.name}</a> · {e.data.role}{e.data.characterName && <> · {e.data.characterName}</>}</li>))}</ul>
+</Base>

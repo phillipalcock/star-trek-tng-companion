@@ -1,0 +1,46 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const episodes = (await getCollection('episodes')).sort(
+  (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
+);
+
+function questionCount(body: string): number {
+  const m = /## Study questions\s+([\s\S]*)$/.exec(body || '');
+  if (!m) return 0;
+  return (m[1].match(/^\d+\.\s/gm) || []).length;
+}
+
+const watched = episodes.filter((e) => e.data.watched);
+const totalQuestions = episodes.reduce((n, e) => n + questionCount(e.body || ''), 0);
+const seasons = [...new Set(episodes.map((e) => e.data.season))];
+---
+
+<Base title="Study Room" description="The Next Generation Study Room: watched progress and the preset study questions for all 178 episodes, three per episode, season by season.">
+  <h1>Study Room</h1>
+  <p>
+    Watched: {watched.length} of {episodes.length} episodes. Preset study questions waiting: {totalQuestions},
+    three per episode, on each episode page and in every downloaded study sheet. The static site reads
+    the watched flags from the episode files; your own notes and answers live in the sheets you download
+    from the <a href="/downloads/">Downloads</a> page.
+  </p>
+  {seasons.map((s) => {
+    const inSeason = episodes.filter((e) => e.data.season === s);
+    const qs = inSeason.reduce((n, e) => n + questionCount(e.body || ''), 0);
+    return (
+      <section>
+        <h2>Season {s}</h2>
+        <p class="meta">
+          {inSeason.filter((e) => e.data.watched).length} of {inSeason.length} watched · {qs} study questions
+        </p>
+        <p>
+          Start at{' '}
+          <a href={`/episodes/${inSeason[0].id}/`}>
+            {inSeason[0].data.code}, {inSeason[0].data.title}
+          </a>
+        </p>
+      </section>
+    );
+  })}
+</Base>

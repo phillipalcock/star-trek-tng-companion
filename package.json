@@ -1,0 +1,14 @@
+{
+  "name": "star-trek-tng-companion",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/validate.mjs && node scripts/generate-downloads.mjs && node scripts/generate-search-index.mjs && astro build",
+    "dev": "astro dev",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^5.0.0"
+  }
+}

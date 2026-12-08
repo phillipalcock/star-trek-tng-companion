@@ -1,0 +1,17 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+export async function getStaticPaths(){ const items=await getCollection('library'); return items.map((e)=>({params:{slug:e.data.slug},props:{entry:e}})); }
+const { entry } = Astro.props;
+const episodes = (await getCollection('episodes')).sort((a,b)=>a.data.season-b.data.season||a.data.episode-b.data.episode);
+const linked = episodes.filter((e)=>[...e.data.characters,...e.data.planets,...e.data.species,...e.data.starships,...e.data.technology,...e.data.locations,...e.data.arc,...e.data.concepts].includes(entry.data.name));
+const { Content } = await render(entry);
+---
+<Base title={entry.data.name}>
+  <h1>{entry.data.name}</h1>
+  <p style="color:var(--muted)">{entry.data.category}{entry.data.actor && <> · Played by {entry.data.actor}</>}{entry.data.shipClass && <> · {entry.data.shipClass} class</>} · First {entry.data.firstEpisode} · Last {entry.data.lastEpisode} · {entry.data.episodeCount} episode(s)</p>
+  <Content />
+  <h2>Appears in</h2>
+  <ul>{linked.map((e)=>(<li><a href={`/episodes/${e.id}/`}>{e.data.code}: {e.data.title}</a></li>))}</ul>
+  <p><a href="/library/">Back to the Library</a></p>
+</Base>

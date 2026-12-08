@@ -1,0 +1,16 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+export async function getStaticPaths(){ const items=await getCollection('interviews'); return items.map((e)=>({params:{slug:e.data.slug},props:{entry:e}})); }
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+<Base title={entry.data.title}>
+  <h1>{entry.data.series} {entry.data.seriesEpisode}: {entry.data.title}</h1>
+  <p style="color:var(--muted)">{entry.data.platform} · Episodes discussed: {entry.data.episodesDiscussed.join(', ')} · {entry.data.moments.length} moments</p>
+  <p><a href={entry.data.url}>Watch or listen to the interview at its source</a></p>
+  <Content />
+  <h2>Moments</h2>
+  {entry.data.moments.map((m)=>(<article style="border:2px solid var(--gold);background:#fffaf0;border-radius:var(--radius);padding:0.9rem 1.1rem;margin:0.9rem 0"><p style="font-weight:800">“{m.hookLine}”</p><h3>{m.speaker} · {m.timestamp}{!m.timestampVerified && ' · timestamp unverified'}</h3><p>{m.claim}</p><p><strong>{m.format}</strong> · Episode <a href={`/episodes/${m.episode.toLowerCase()}/`}>{m.episode}</a> · Scene: {m.scene}</p><p>Clip: {m.clipStatus}{m.endCard && <> · End card: {m.endCard}</>}</p>{m.tellaAsk && <details><summary><strong>The Tella ask</strong></summary><p>{m.tellaAsk}</p></details>}</article>))}
+  <h2>Rights</h2><p>{entry.data.rightsNote}</p>
+</Base>

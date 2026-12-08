@@ -1,0 +1,50 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const episodes = (await getCollection('episodes')).sort(
+  (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
+);
+const seasons = [...new Set(episodes.map((e) => e.data.season))];
+const interviews = await getCollection('interviews');
+const momentCount = interviews.reduce((n, iv) => n + iv.data.moments.length, 0);
+---
+
+<Base title="Downloads" description="Free Markdown study sheets for all 178 Next Generation episodes, seven season packs, and the interviews pack with every interview moment.">
+  <h1>Downloads</h1>
+  <p>
+    Every episode has a free Markdown study sheet, generated from the site data on every build so it
+    cannot drift from the pages: the facts, summary, full plot, quotes, trivia, guest cast, three study
+    questions, a notes section, and the episode's interview moments where it has them. Download a single
+    sheet from its episode page, or take a whole season at once here.
+  </p>
+
+  <h2>Season packs</h2>
+  <ul>
+    {seasons.map((s) => {
+      const n = episodes.filter((e) => e.data.season === s).length;
+      return (
+        <li>
+          <a href={`/downloads/seasons/season-${String(s).padStart(2, '0')}.md`} download>
+            Season {s} pack (.md)
+          </a>{' '}
+          · {n} episode sheets in one file
+        </li>
+      );
+    })}
+  </ul>
+
+  <h2>Interviews pack</h2>
+  <p>
+    <a href="/downloads/interviews-pack.md" download>The interviews pack (.md)</a> ·
+    all {momentCount} moments from the {interviews.length} launch interview sources, each with its
+    speaker, timestamp, hook line and claim, ready to take into your own notes or into the AI Studio's
+    Make the clip lane.
+  </p>
+
+  <h2>Single episode sheets</h2>
+  <p>
+    Open any <a href="/episodes/">episode page</a> and tap the gold download button. Sheets are plain
+    Markdown, so they drop straight into Notion, Obsidian, Google Docs or NotebookLM.
+  </p>
+</Base>

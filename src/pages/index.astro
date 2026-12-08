@@ -1,0 +1,21 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import EpisodeView from '../components/EpisodeView.astro';
+import { firstSentence } from '../lib/companion';
+// The site opens straight at S01E01, no landing page. Same rule as SG-1.
+const episodes = (await getCollection('episodes')).sort((a,b)=>a.data.season-b.data.season||a.data.episode-b.data.episode);
+const first = await getEntry('episodes','s01e01');
+const next = episodes.length>1?episodes[1]:null;
+const seasonTotal = episodes.filter((e)=>e.data.season===1).length;
+const library = await getCollection('library');
+const libraryIndex = new Map(library.map((e)=>[e.data.name,{slug:e.data.slug,count:e.data.episodeCount,category:e.data.category}]));
+const interviews = await getCollection('interviews');
+const moments = interviews.flatMap((iv)=>iv.data.moments.filter((m)=>m.episode===first.data.code).map((m)=>({...m,interviewSlug:iv.data.slug,interviewSeries:iv.data.series,interviewEpisode:iv.data.seriesEpisode})));
+const { Content } = await render(first);
+---
+<Base title={first.data.title} description={firstSentence(first.body||'')} image={first.data.image} progressBar={true}>
+  <EpisodeView entry={first} prev={null} next={next} moments={moments} libraryIndex={libraryIndex} seasonTotal={seasonTotal} overallPos={1} overallTotal={episodes.length}>
+    <Content />
+  </EpisodeView>
+</Base>

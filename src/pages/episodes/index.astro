@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { humanDate } from '../../lib/companion';
+const episodes = (await getCollection('episodes')).sort((a,b)=>a.data.season-b.data.season||a.data.episode-b.data.episode);
+const seasons = [...new Set(episodes.map((e)=>e.data.season))];
+---
+<Base title="Episodes" description="All 178 episodes of Star Trek: The Next Generation, in order, grouped by season.">
+  <h1>Episodes</h1>
+  <p>All {episodes.length} episodes, in order, grouped by season. Every page carries the full plot, verified quotes, trivia, guest cast and three study questions, plus interview moments where the makers have spoken about the episode.</p>
+  {seasons.map((s)=>(
+    <section>
+      <h2>Season {s}</h2>
+      {episodes.filter((e)=>e.data.season===s).map((e)=>(
+        <article style="display:flex;gap:0.8rem;align-items:center;border:1.5px solid var(--line);border-radius:var(--radius);padding:0.6rem;margin:0.6rem 0">
+          {e.data.image && <img src={e.data.image} alt="" loading="lazy" style="width:110px;height:72px;object-fit:cover;border-radius:8px" />}
+          <div><strong>{e.data.code}</strong> <a href={`/episodes/${e.id}/`}>{e.data.title}</a><br /><span style="color:var(--muted)">{humanDate(e.data.airDate)} · {e.data.runtime} min · ★ {e.data.tvmazeRating}</span></div>
+        </article>
+      ))}
+    </section>
+  ))}
+</Base>
