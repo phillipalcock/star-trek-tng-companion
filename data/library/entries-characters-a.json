@@ -1,0 +1,188 @@
+[
+ {
+  "name": "Jean-Luc Picard",
+  "actor": "Patrick Stewart",
+  "faction": "Starfleet",
+  "description": "Captain of the USS Enterprise-D for all seven seasons, Picard is a thoughtful, disciplined commander who treats exploration as a moral duty as much as a scientific one. Born in France and shaped by a serious youth, he leads through diplomacy, archaeology and argument first, and force only when every other option is gone.\n\nHe is the crew member most often tested by the series' biggest questions. Q puts humanity on trial through him from Encounter at Farpoint to All Good Things, the Borg turn him into Locutus in The Best of Both Worlds, and he lives a second full life as Kamin in The Inner Light. His authority, restraint and private warmth, seen in his Dixon Hill holodeck games and his late series openness with his crew, define the tone of the whole show."
+ },
+ {
+  "name": "Data",
+  "actor": "Brent Spiner",
+  "faction": "Starfleet",
+  "description": "Data is an android built by Dr Noonien Soong and the Enterprise-D's second officer and chief operations officer. Physically and mentally far beyond human limits, he has no emotions for most of the series and studies human behaviour the way others study a foreign language, through painting, music, acting, poetry and his cat, Spot.\n\nHis search to understand and become more human is one of the series' central arcs. He defends his right to refuse dismantling in The Measure of a Man, creates a daughter in The Offspring, confronts his brother Lore across four episodes, and finally receives Soong's emotion chip in Descent. Episodes such as Brothers and Inheritance fill in the family Soong built around him."
+ },
+ {
+  "name": "William Riker",
+  "actor": "Jonathan Frakes",
+  "faction": "Starfleet",
+  "description": "Commander William T. Riker is the Enterprise-D's first officer, the captain's right hand on the bridge and the leader of most away teams. Ambitious and confident, he repeatedly turns down commands of his own because he wants the Enterprise, and he balances Picard's reserve with warmth, humour and a trombone.\n\nHis past with Deanna Troi runs quietly through the series, from their reunion in Encounter at Farpoint to their renewed closeness in later seasons. He faces a version of himself who stayed behind in Second Chances, defends his record under investigation in The Pegasus, and captains the ship in crisis whenever Picard is taken from it, most famously against the Borg."
+ },
+ {
+  "name": "Geordi La Forge",
+  "actor": "LeVar Burton",
+  "faction": "Starfleet",
+  "description": "Geordi La Forge is the Enterprise-D's chief engineer from the second season on, after serving as conn officer in the first. Blind since birth, he sees through a VISOR that reads the electromagnetic spectrum, and later through ocular implants. His engineering miracles, usually delivered against impossible deadlines, keep the ship alive week after week.\n\nGeordi is also the crew's most openly lonely romantic, and his holodeck pursuit of Dr Leah Brahms in Booby Trap and Galaxy's Child is one of the series' most debated stories. His friendship with Data, two officers who each see the world differently from everyone around them, is one of the show's warmest relationships."
+ },
+ {
+  "name": "Worf",
+  "actor": "Michael Dorn",
+  "faction": "Starfleet",
+  "description": "Worf is the first Klingon to serve in Starfleet, raised by human foster parents after his own family died at Khitomer. He serves as a bridge officer in the first season and becomes chief of security after Tasha Yar's death, bringing a warrior's code of honour to a ship run on Federation restraint.\n\nHis divided loyalty is one of the series' richest arcs. He accepts discommendation to protect the Klingon Empire in Sins of the Father, fights in the Klingon civil war in Redemption, meets his son Alexander in Reunion, and slowly builds a Klingon identity of his own, shaped by the rituals, politics and betrayals of the empire he serves from a distance."
+ },
+ {
+  "name": "Deanna Troi",
+  "actor": "Marina Sirtis",
+  "faction": "Starfleet",
+  "description": "Deanna Troi is the Enterprise-D's counsellor, a half human, half Betazoid officer whose empathic sense lets her read the emotions of others. She sits at Picard's left hand on the bridge as his adviser on motive and mood, and her office is where the crew bring the problems they cannot solve with rank.\n\nAcross the series she grows from a supporting empath into an officer in her own right, studying for the bridge officer's test and taking command in Disaster and again in Thine Own Self. Her mother Lwaxana's visits, her old bond with Riker, and her abduction and impersonation of a Romulan in Face of the Enemy mark her biggest stories."
+ },
+ {
+  "name": "Beverly Crusher",
+  "actor": "Gates McFadden",
+  "faction": "Starfleet",
+  "description": "Dr Beverly Crusher is the Enterprise-D's chief medical officer in every season except the second, when she heads Starfleet Medical and Dr Pulaski holds her post. A widow whose husband Jack died under Picard's command, she is one of the few people aboard who argues with the captain as an equal.\n\nShe is a scientist as much as a doctor, solving medical mysteries in episodes such as Remember Me, where the universe literally shrinks around her, and Genesis, where she is badly wounded by a de-evolving Worf. Her long, unresolved closeness with Picard runs from The Naked Now to the confession at the heart of Attached."
+ },
+ {
+  "name": "Wesley Crusher",
+  "actor": "Wil Wheaton",
+  "faction": "Starfleet",
+  "description": "Wesley Crusher is Beverly Crusher's teenage son, a gifted boy who joins the Enterprise-D in the first episode and is made an acting ensign after helping save the ship. The Traveler recognises something unusual in him, a mind able to sense that thought and space and time are connected.\n\nHe leaves for Starfleet Academy in Final Mission, returns in disgrace after a fatal flight accident cover up in The First Duty, and finally walks away from Starfleet altogether in Journey's End, choosing the path the Traveler offers him. His story is the series' coming of age thread, watched over by a captain who becomes the father figure he lost."
+ },
+ {
+  "name": "Miles O'Brien",
+  "actor": "Colm Meaney",
+  "faction": "Starfleet",
+  "description": "Miles O'Brien is the Enterprise-D's transporter chief, a non commissioned officer and the most down to earth man on the ship. First seen on the battle bridge in Encounter at Farpoint's story, he becomes a regular presence from the second season on, running the transporter room with dry humour and complete reliability.\n\nThe Wounded gives him the series' hardest look at the cost of war, as he confronts what his service against the Cardassians made of him. He marries Keiko Ishikawa aboard the ship in Data's Day, becomes a father, and carries his Cardassian history and his family with him through the rest of the run."
+ },
+ {
+  "name": "Natasha Yar",
+  "actor": "Denise Crosby",
+  "faction": "Starfleet",
+  "description": "Lieutenant Natasha Yar is the Enterprise-D's first chief of security, a fierce officer who escaped a failed colony world and its violence by joining Starfleet. She serves through most of the first season before the entity Armus kills her without reason or warning in Skin of Evil, a sudden death the series returns to again and again.\n\nHer absence shapes the show long after her death. Yesterday's Enterprise restores her in an altered timeline and lets her choose a death that saves two Enterprises, and that choice leads to Sela, the Romulan daughter who becomes one of the crew's bitterest enemies. She appears one last time in All Good Things, in the past where the whole story began."
+ },
+ {
+  "name": "Guinan",
+  "actor": "Whoopi Goldberg",
+  "faction": "Civilian",
+  "description": "Guinan is the El-Aurian bartender of Ten Forward, the ship's listening post and unofficial second counsellor. Hundreds of years old and famously hard to surprise, she is the person Picard consults when logic runs out, because her sense of when something is wrong with time itself has never failed him.\n\nShe recognises the altered timeline in Yesterday's Enterprise when no one else can, warns Picard about the Borg in Q Who, and carries an unexplained old enmity with Q. Her past reaches back to nineteenth century Earth in Time's Arrow, and her advice, given quietly over the bar, redirects some of the series' most important decisions."
+ },
+ {
+  "name": "Katherine Pulaski",
+  "actor": "Diana Muldaur",
+  "faction": "Starfleet",
+  "description": "Dr Katherine Pulaski is the Enterprise-D's chief medical officer for the second season only, brought aboard while Beverly Crusher heads Starfleet Medical. Brisk, blunt and deeply sceptical of transporters and of Data, she is written as an old style country doctor dropped into the twenty fourth century.\n\nHer season is defined by friction that slowly turns to respect. She challenges Data's status in Elementary, Dear Data and The Measure of a Man's orbit, faces rapid ageing in Unnatural Selection, and ends her year having earned the crew's trust. She is gone without explanation when Crusher returns, one of the series' loose ends."
+ },
+ {
+  "name": "Q",
+  "actor": "John de Lancie",
+  "faction": "Q Continuum",
+  "description": "Q is an omnipotent member of the Q Continuum who puts humanity on trial in the first episode and never quite leaves. He can reshape reality with a snap of his fingers, and he uses that power to tease, torment and, on his own terms, teach Picard and his crew.\n\nHis visits frame the whole series. He throws the Enterprise to the Borg in Q Who, loses his powers and his pride in Deja Q, plays Cupid and Robin Hood in Qpid, and returns in All Good Things to close the trial he opened seven years earlier. Beneath the mockery sits the series' biggest question: whether humanity can grow beyond what it is."
+ },
+ {
+  "name": "Alexander Rozhenko",
+  "actor": "Jon Paul Steuer",
+  "faction": "Civilian",
+  "description": "Alexander Rozhenko is Worf's son by the ambassador K'Ehleyr, first revealed in Reunion and sent to live with Worf's foster parents after his mother's murder. He comes to live aboard the Enterprise in New Ground, a quarter Klingon boy being raised by a father who barely knows how to be one.\n\nHis episodes are about that difficult fit. Worf struggles with his energy, his fear and his refusal of Klingon discipline in episodes such as Cost of Living, Ethics and A Fistful of Datas. In Firstborn an older Alexander, travelling in disguise, comes back in time to try to turn his younger self into the warrior he never became."
+ },
+ {
+  "name": "Alyssa Ogawa",
+  "actor": "Patti Yasutake",
+  "faction": "Starfleet",
+  "description": "Nurse Alyssa Ogawa is one of Dr Crusher's medical staff, first seen in Future Imperfect and a recurring presence in sickbay through the later seasons. Capable and calm under pressure, she is the nurse most often at Crusher's side in a crisis, from the amnesia of Conundrum to the plague of Genesis.\n\nLower Decks gives her a rare step forward, following her promotion hopes and her friendship with the young officers whose careers the senior staff discuss above their heads. She is one of the clearest examples of the working crew below the bridge officers that the later seasons took time to show."
+ },
+ {
+  "name": "Ro Laren",
+  "actor": "Michelle Forbes",
+  "faction": "Starfleet",
+  "description": "Ensign Ro Laren is a Bajoran officer brought aboard in Ensign Ro, court martialled in her past, distrusted by the crew and marked by her people's suffering under Cardassian occupation. She keeps her Bajoran earring against regulations and her guard up against everyone, including Picard, who slowly becomes her defender.\n\nShe grows into one of the crew across episodes such as Disaster, Conundrum and The Next Phase, which pairs her with La Forge as the two are phased out of the crew's world. In Preemptive Strike she is sent to infiltrate the Maquis and defects to them, breaking Picard's trust in one of the series' most painful endings."
+ },
+ {
+  "name": "Keiko O'Brien",
+  "actor": "Rosalind Chao",
+  "faction": "Civilian",
+  "description": "Keiko O'Brien, born Keiko Ishikawa, is a botanist who marries Miles O'Brien aboard the Enterprise in Data's Day, in a wedding Data himself introduces. She runs the ship's school and its arboretum work, and gives the series its clearest picture of civilian family life aboard a starship.\n\nShe is possessed by an alien entity that takes her family hostage in Power Play, trapped with her husband in the schoolroom during the disaster in Disaster, and de-aged to childhood alongside him in Rascals. Her daughter Molly is born in Disaster, delivered by Worf in one of the show's best loved scenes."
+ },
+ {
+  "name": "Lwaxana Troi",
+  "actor": "Majel Barrett Roddenberry",
+  "faction": "Civilian",
+  "description": "Lwaxana Troi is Deanna Troi's mother, a full Betazoid telepath, ambassador, and self styled Daughter of the Fifth House of Betazed. She arrives unannounced, reads every mind in reach, pursues Picard romantically with total confidence, and embarrasses her daughter as a matter of principle.\n\nBeneath the comedy she carries real grief. Half a Life lets her fall in love with a man sentenced by his culture to die, and Dark Page finally opens the locked room in her mind, the death of her first daughter Kestra, which she has hidden even from Deanna for decades. Her valet Mr Homn travels with her, silent and devoted."
+ },
+ {
+  "name": "Reginald Barclay",
+  "actor": "Dwight Schultz",
+  "faction": "Starfleet",
+  "description": "Lieutenant Reginald Barclay is an engineer whose brilliance is buried under anxiety, hypochondria and a holodeck addiction that Hollow Pursuits lays bare. Transferred to the Enterprise as a problem officer, he retreats into fantasy versions of the crew because the real ones terrify him.\n\nThe crew's patience, pushed by Guinan and Picard, slowly turns him into a functioning and even heroic officer. A probe makes him the smartest human alive in The Nth Degree, his transporter phobia is faced in Realm of Fear, and he saves the ship from his sickbay bed in Genesis. He is the series' portrait of the officer who does not fit."
+ },
+ {
+  "name": "Lore",
+  "actor": "Brent Spiner",
+  "faction": "",
+  "description": "Lore is Data's older brother, the first Soong android of his line, built with emotions and deactivated because the colonists of Omicron Theta feared him. The Crystalline Entity destroyed that colony, and in Datalore the Enterprise crew reassemble him, a mistake he repays by trying to feed them to the same entity.\n\nHe returns in Brothers, drawn by Soong's call alongside Data, and steals the emotion chip made for his brother. In Descent he has remade himself as a cult leader to rogue Borg, feeding them emotions and aiming them at the Federation, until Data, the brother he always dismissed, is the one who switches him off."
+ },
+ {
+  "name": "Tomalak",
+  "actor": "Andreas Katsulas",
+  "faction": "Romulan Star Empire",
+  "description": "Commander Tomalak is the Romulan officer who becomes the Enterprise's most recognisable adversary across the Neutral Zone. He first faces Picard in The Enemy, over a wounded Romulan officer and a Federation scout, and returns in The Defector backing a trap built on a defector's false hope of peace.\n\nHe appears again inside Riker's fabricated future in Future Imperfect and, fittingly, in the anti-time future of All Good Things, commanding the Romulan forces massing at the Neutral Zone. His exchanges with Picard are pure theatre, two commanders fencing with courtesy while their ships stand ready to fire."
+ },
+ {
+  "name": "Noonien Soong",
+  "actor": "Brent Spiner",
+  "faction": "Civilian",
+  "description": "Dr Noonien Soong is the cyberneticist who built Lore, Data and Juliana Tainer, and the most wanted mind in his field long after the destruction of his colony at Omicron Theta. He never appears in the flesh until Brothers, when his dying call summons both his android sons home.\n\nHe dies in Brothers at Lore's hands, leaving Data the emotion chip he could not deliver. After his death he keeps returning through recordings and memory: Data meets his recorded mind in Birthright, and in Inheritance learns that Soong built his wife Juliana as an android and let her believe she was human, the secret that defines his genius and his guilt."
+ },
+ {
+  "name": "Gowron",
+  "actor": "Robert O'Reilly",
+  "faction": "Klingon Empire",
+  "description": "Gowron is the outsider who becomes Chancellor of the Klingon High Council in Reunion, chosen with Picard acting as Arbiter of Succession. His bulging eyed stare and theatrical fury make him unforgettable, and his rule begins in blood, as the Duras family challenges him into the civil war of Redemption.\n\nPicard and the Federation back his claim, and he repays the debt unevenly across the series. In Rightful Heir he faces a cloned Kahless and turns a religious crisis into a political settlement, keeping his throne by giving the clone the title of Emperor while the power stays with him."
+ },
+ {
+  "name": "Sela",
+  "actor": "Denise Crosby",
+  "faction": "Romulan Star Empire",
+  "description": "Commander Sela is a Romulan officer who reveals herself in Redemption as the daughter of Tasha Yar. In the altered timeline of Yesterday's Enterprise, a captured Yar became the consort of a Romulan general, and Sela is the child of that union, raised Romulan and taught to hate the Federation her mother came from.\n\nShe works from the shadows first, her voice behind the Romulan plot in The Mind's Eye, then steps forward to mastermind the Klingon civil war's Romulan backing and the attempted invasion of Vulcan in Unification. For Picard she is a living accusation, proof that the timeline he restored in Yesterday's Enterprise had a price no one aboard knew about."
+ },
+ {
+  "name": "Alynna Nechayev",
+  "actor": "Natalija Nogulich",
+  "faction": "Starfleet",
+  "description": "Admiral Alynna Nechayev is the Starfleet flag officer who most often hands Picard his hardest orders. She first appears in Chain of Command, removing Picard from command and sending him on the covert mission that ends in his capture and torture by Gul Madred.\n\nShe returns to brief the crew against the rogue Borg in Descent and to order the forced removal of a colony in Journey's End, a decision that pushes Wesley Crusher out of Starfleet's world. In Preemptive Strike she presses the case against the Maquis. She is the voice of Starfleet Command at its most hard headed, and her clashes with Picard frame the series' argument about orders and conscience."
+ },
+ {
+  "name": "Mr. Homn",
+  "actor": "Carel Struycken",
+  "faction": "Civilian",
+  "description": "Mr Homn is Lwaxana Troi's valet, a towering, almost entirely silent servant who travels with her on her visits to the Enterprise. He drinks the drinks meant for others, carries the luggage, signs his thanks, and in Haven delivers his only spoken line of the series, thanking the crew for their hospitality.\n\nHe appears in Haven, Manhunt and Menage a Troi, where he is part of the household Ferengi kidnappers must deal with when they abduct Lwaxana. His stillness is the joke and the point: the perfect foil for the loudest character in the series, and clearly devoted to her."
+ },
+ {
+  "name": "Kurn",
+  "actor": "Tony Todd",
+  "faction": "Klingon Empire",
+  "description": "Kurn is Worf's younger brother, raised on Qo'noS in the House of Lorgh while Worf grew up among humans. He arrives in Sins of the Father as a Starfleet exchange officer serving under his unknown brother, then reveals himself and asks Worf to stand with him against the charge that their father betrayed Khitomer.\n\nWhen the charge is upheld to protect the Empire, Kurn accepts disgrace alongside Worf. He commands a ship for Gowron in the civil war of Redemption, fights at Worf's side, and survives the assassination attempt that opens Redemption II, the loyal brother holding the family's honour in the Klingon world Worf left."
+ },
+ {
+  "name": "Lursa",
+  "actor": "Barbara March",
+  "faction": "Klingon Empire",
+  "description": "Lursa is the elder of the Duras sisters, the political mind of the pair who drive the House of Duras after their brother's death. In Redemption she and B'Etor present their nephew Toral as a challenger for the chancellorship and take Klingon politics into civil war, backed secretly by Romulan money and ships.\n\nShe returns in Firstborn, working the black market at Deep Space 9's orbit and targeted by the older Alexander, who blames the sisters for a future he is trying to prevent. Lursa is the strategist of the two, cold, patient and willing to use a child as a claim to a throne."
+ },
+ {
+  "name": "B'Etor",
+  "actor": "Gwynyth Walsh",
+  "faction": "Klingon Empire",
+  "description": "B'Etor is the younger Duras sister, Lursa's partner in the House of Duras's bid for power. Where Lursa plans, B'Etor taunts, flirts and threatens, most memorably leaning on Worf aboard the Enterprise in Redemption as the sisters argue their nephew's claim before Picard.\n\nShe fights beside Lursa through the civil war of Redemption and Redemption II, escapes its collapse, and resurfaces with her in Firstborn, running weapons deals that draw the older Alexander's assassination attempt. The sisters together are the Klingon arc's most durable villains, outliving their brother, their nephew's claim and their Romulan backers."
+ },
+ {
+  "name": "The Traveler",
+  "actor": "Eric Menyuk",
+  "faction": "Civilian",
+  "description": "The Traveler is a being from Tau Alpha C who poses as the assistant to the warp specialist Kosinski in Where No One Has Gone Before. His thoughts move the Enterprise beyond the known universe, and he recognises in Wesley Crusher a mind like Mozart's, one that senses the unity of space, time and thought.\n\nHe returns in Remember Me, guiding Wesley as the boy works to rescue his mother from a collapsing warp bubble universe. Quiet, gentle and deliberately unexplained, he is the series' doorway into its most mystical idea, that the universe is stranger than Starfleet's instruments can measure."
+ },
+ {
+  "name": "Minuet",
+  "actor": "Carolyn McCormick",
+  "faction": "",
+  "description": "Minuet is a holodeck character created by the Bynars in 11001001, built to hold Riker's attention in a New Orleans jazz bar while they steal the Enterprise to save their homeworld. She is warmer, quicker and more aware than any holodeck figure Riker has met, and he is genuinely taken with her.\n\nShe returns in Future Imperfect, inside the false future the lone alien Barash builds for Riker, presented as the wife he cannot remember. That she is the detail his mind supplies, and the detail that helps expose the illusion, says everything about the afternoon in the jazz bar that the real Riker never forgot."
+ }
+]

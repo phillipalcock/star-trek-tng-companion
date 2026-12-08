@@ -1,0 +1,817 @@
+[
+ {
+  "code": "S03E16",
+  "summary": "Data secretly builds a Soong type android of his own and raises her as his daughter, Lal. When Starfleet learns of her existence, an admiral arrives to take her away for study, and Picard must decide whether Lal is a piece of Starfleet property or a person with a father.",
+  "plot": [
+   "Data summons Troi, La Forge and Wesley to his laboratory and introduces them to Lal, a new Soong type android he has built using a submicron matrix transfer technique learned at a cybernetics conference. Lal has a positronic brain modelled on Data's own, and Data has transferred his neural pathways into her. He lets Lal choose her own sex and appearance, and she settles on a young human woman. Picard is uneasy about an officer creating a new life without telling anyone, but Troi argues that biology should not decide what counts as a child, and Data explains his motive plainly: until now he has been the last of his kind, and Lal is his continuance.",
+   "Lal begins learning at extraordinary speed and painful slowness at the same time. She masters facts instantly but cannot catch a ball, understand laughter, or see why the children at the ship's school are frightened of her. Data seeks parenting advice from Dr Crusher, works Lal into a job in Ten Forward under Guinan's eye, and watches her pass him by, using contractions he has never mastered. When she kisses a startled Commander Riker at the bar, Data's deadpan response shows how completely he has accepted the role of father.",
+   "Admiral Haftel of Starfleet Research arrives with orders to remove Lal to the Daystrom annex on Galor Four, where he insists she can be properly raised by experts. Picard resists, arguing that this starship's mission is to seek out new life and that to Data, Lal is not a new android but his child. Lal herself is asked for her wishes and says she wants to stay. Haftel presses on, questioning Data's fitness as a parent, and Data answers that no one can relieve him of the obligation he took on when he brought a new life into the world.",
+   "Before the argument can be settled, Lal suffers a cascade failure in her positronic brain, brought on by her first genuine emotion, fear of being taken away. Data and a shaken Haftel work side by side to save her, but pathway after pathway collapses. In her final moments Lal tells Data she loves him and that she will feel it for both of them, thanking him for her life.",
+   "Lal cannot be saved, and Haftel leaves a changed man, telling the waiting officers that Data refused to give up and was remarkable. Data deactivates Lal but transfers her memories and experiences into his own positronic net, so that she continues within him. The Enterprise sets course for a starbase with Data back at his station, carrying his daughter with him."
+  ],
+  "quotes": [
+   {
+    "speaker": "Data",
+    "line": "Yes, Wesley. Lal is my child."
+   },
+   {
+    "speaker": "Data",
+    "line": "We must strive to be more than we are, Lal. It does not matter that we will never reach our ultimate goal. The effort yields its own rewards."
+   },
+   {
+    "speaker": "Lal",
+    "line": "I will feel it for both of us. Thank you for my life."
+   }
+  ],
+  "trivia": [
+   "This was Jonathan Frakes's first episode as director, making him the first TNG regular to direct an episode of the series.",
+   "Picard's log in the episode explains that Lal means beloved in Hindi.",
+   "Hallie Todd played Lal in her human form.",
+   "Admiral Haftel was played by Nicolas Coster."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Guinan",
+   "Lal",
+   "Admiral Haftel",
+   "Ballard"
+  ],
+  "planets": [],
+  "species": [
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Positronic Brain",
+   "Submicron Matrix Transfer"
+  ],
+  "locations": [
+   "Cybernetics Laboratory",
+   "Ten Forward",
+   "Selebi Asteroid Belt"
+  ],
+  "arc": [
+   "Data's Search for Humanity"
+  ],
+  "concepts": [
+   "Parenthood",
+   "Sentience",
+   "Personal Liberty",
+   "Artificial Life"
+  ],
+  "studyQuestions": [
+   "Haftel argues that Lal would be safer and better educated away from the Enterprise. What makes his argument reasonable, and where does it fail?",
+   "Picard changes his position during the episode. What changes it, Lal's abilities, her wishes, or Data's claim to be her father?",
+   "Data cannot feel love, yet the crew treat him as a grieving parent. What does the episode suggest actually makes someone a parent?"
+  ]
+ },
+ {
+  "code": "S03E17",
+  "summary": "Klingon officer Kurn arrives on the Enterprise as first officer under the exchange programme and reveals himself as Worf's younger brother. He brings devastating news: the High Council has accused their dead father Mogh of treason at Khitomer, and Worf must challenge the judgement or be executed.",
+  "plot": [
+   "Commander Kurn of the Klingon Defence Force beams aboard to serve as first officer, returning Riker's recent tour on the Pagh. He runs the bridge with harsh Klingon discipline, singles Worf out for menial tasks and public tests, and seems determined to provoke him. When Worf finally storms into his quarters, Kurn reveals the truth: he is Worf's younger brother, left behind with their father's friend Lorgh when the family travelled to Khitomer, and raised under another name so the truth of his bloodline stayed hidden.",
+   "Kurn explains why he has come. Duras, son of Mogh's old rival Ja'rod, has charged that Mogh betrayed Khitomer's defence codes to the Romulans, causing the massacre in which Mogh died. Under Klingon law the dishonour falls on Mogh's sons for seven generations, and as the elder son only Worf can challenge the judgement, with his life as the price of failure. Picard agrees to take the Enterprise to Qo'noS and, when Kurn is attacked and badly wounded by Duras's men, Picard himself agrees to stand as Worf's cha'DIch, the defender who speaks and fights for an accused man who may not fight for himself.",
+   "In the Great Hall, Chancellor K'mpec presides as Duras presents the official records. The Enterprise crew, working from the other end, find the evidence rotting away: the records were altered, a survivor of Khitomer named Kahlest still lives, and she knows Mogh was innocent. Kahlest is brought before the Council and confirms that the real traitor was Duras's own father, Ja'rod. The Council has known this and buried it, because exposing the powerful House of Duras would tear the Empire into civil war.",
+   "K'mpec gives Worf the Empire's bargain in private. The lie must stand in public, but Worf and Kurn will not be executed. Instead Worf must accept discommendation, ritual disgrace before the Council, losing his honour and his place in Klingon society while the truth stays secret and Kurn keeps his own name and career by never acknowledging his brother.",
+   "Worf accepts, to protect Kurn and to keep the Empire from war. In the Great Hall he submits to the ceremony, the Council members turning their backs as his insignia is struck. He returns to the Enterprise in disgrace among his own people, telling Picard that one day the truth will be known."
+  ],
+  "quotes": [
+   {
+    "speaker": "Worf",
+    "line": "I am Worf, son of Mogh. I have come to challenge the lies that have been spoken of my father."
+   },
+   {
+    "speaker": "Worf",
+    "line": "I ask you to stand with me, to be my cha'DIch."
+   },
+   {
+    "speaker": "Worf",
+    "line": "The family of a Klingon warrior is responsible for his actions, and he is responsible for theirs."
+   }
+  ],
+  "trivia": [
+   "This episode introduced Kurn, played by Tony Todd, and Duras, and showed the Klingon Great Hall on Qo'noS for the first time in the series.",
+   "Worf's acceptance of discommendation sets up the Klingon civil war storyline that continues in Redemption in Seasons 4 and 5.",
+   "Kahlest was played by Thelma Lee, and Chancellor K'mpec by Charles Cooper, who had played General Korrd in Star Trek V: The Final Frontier."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Kurn",
+   "Duras",
+   "K'mpec",
+   "Kahlest"
+  ],
+  "planets": [
+   "Qo'noS"
+  ],
+  "species": [
+   "Klingon",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [],
+  "locations": [
+   "First City",
+   "Great Hall"
+  ],
+  "arc": [
+   "Worf and the Klingon Empire"
+  ],
+  "concepts": [
+   "Honour",
+   "Family Duty",
+   "Political Corruption",
+   "Sacrifice"
+  ],
+  "studyQuestions": [
+   "Worf accepts public disgrace to prevent a civil war. Was the Council's bargain just, and was Worf right to take it?",
+   "Kurn must deny his own brother to keep his career. What does the episode say about what honour costs the people around the honourable man?",
+   "Picard serves as cha'DIch for a subordinate in a foreign legal system he considers corrupt. Where are the limits of that kind of loyalty?"
+  ]
+ },
+ {
+  "code": "S03E18",
+  "summary": "Picard is abducted from his quarters and wakes in a sealed cell with three strangers, while an exact double takes his place on the Enterprise and begins giving strange, dangerous orders. Both Picards are part of one experiment, run by aliens who have no concept of authority and want to understand it.",
+  "plot": [
+   "After the Enterprise cures the Phyrox plague on Cor Caroli Five, Picard is scanned and taken from his sleeping quarters. He wakes in a hexagonal cell with Starfleet cadet Mitena Haro, the Mizarian philosopher Kova Tholl, and later the violent Chalnoth anarchist Esoqq. None of them knows why they were chosen, their captors never appear, and the only food is a tasteless disc none of them can properly eat. Picard takes charge, taps out prime numbers to signal intelligence, and tries to organise an escape through the cell's only door.",
+   "Aboard the Enterprise, nobody knows the captain is gone. His double delays a rendezvous with the USS Hood, sets a slow course for a pulsar in the Lonka Cluster, refuses all outside communication, and behaves wrong in small ways that grow: an unexpected physical, a dinner invitation to Dr Crusher that turns into an awkward dance, and a rousing crew singalong of Heart of Oak in Ten Forward, led by a captain who never sings.",
+   "In the cell, suspicion turns inward. The four prisoners accuse each other of being a plant, and Picard realises the group has been assembled like a test: a leader used to command, a cadet trained to obey, a collaborator who bends to whoever holds power, and an anarchist who rejects all authority. When Haro knows details of the secret Mintaka Three mission that no first year cadet should know, Picard names the truth. This is not a prison but a laboratory maze, and Haro is one of the experimenters.",
+   "Haro drops her disguise and is joined by a second alien. Their species has no hierarchy and no concept of leadership, and they built the cell, and the double on the Enterprise, to study how authority works. With the experiment exposed it cannot continue, so Picard is returned to his ship, arriving just after Riker and the senior staff have relieved the double of command for ordering the ship into the pulsar's lethal radiation.",
+   "Picard turns the lesson around. He has the two aliens held briefly in a force field on his own bridge so they can experience captivity from the inside, then releases them with a warning about studying people by kidnapping them. The aliens depart, and the real Picard resumes command."
+  ],
+  "quotes": [
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "This isn't a holding cell. It's a laboratory maze, a carefully structured test."
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "Attempting to let our captors know that we possess intelligence."
+   },
+   {
+    "speaker": "Mitena Haro",
+    "line": "Captain Picard. We studied your missions at the Academy."
+   }
+  ],
+  "trivia": [
+   "Patrick Stewart played both Picard and his double, who leads the crew in singing Heart of Oak, the official march of the Royal Navy.",
+   "The aliens conducting the experiment are never given a species name in the episode.",
+   "Esoqq was played by Reiner Schöne and Kova Tholl by Stephen Markle."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "False Picard",
+   "Mitena Haro",
+   "Kova Tholl",
+   "Esoqq"
+  ],
+  "planets": [
+   "Cor Caroli V"
+  ],
+  "species": [
+   "Human",
+   "Mizarian",
+   "Chalnoth",
+   "Bolian"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Force Field"
+  ],
+  "locations": [
+   "Holding Cell",
+   "Lonka Cluster",
+   "Ten Forward"
+  ],
+  "arc": [],
+  "concepts": [
+   "Authority and Leadership",
+   "Scientific Ethics",
+   "Trust in Command"
+  ],
+  "studyQuestions": [
+   "The aliens harm no one permanently and learn something real. Does that excuse experimenting on people without consent?",
+   "Riker relieves the double of command before knowing he is an impostor. What evidence should a crew need before refusing a captain's orders?",
+   "Each prisoner represents a response to authority. Which response does the episode treat as healthiest, and do you agree?"
+  ]
+ },
+ {
+  "code": "S03E19",
+  "summary": "Ordered to take shore leave, Picard goes to Risa for peace and quiet and walks straight into a treasure hunt. An archaeologist named Vash, a Ferengi rival, and two time travellers from the 27th century all want the Tox Uthat, a weapon that can stop a star's fusion, and Picard is standing where it is buried.",
+  "plot": [
+   "After two gruelling weeks mediating a trade dispute, Picard's senior staff conspire to send him on holiday. Crusher prescribes it, Troi books it, and Riker sells him Risa as a quiet paradise, asking only for a souvenir, a Horga'hn. Picard arrives determined to read in the sun, and is promptly kissed by a strange woman in the lobby, propositioned by half the resort because displaying the Horga'hn announces he is seeking jamaharon, and accused by a Ferengi named Sovak of stealing a valuable disc.",
+   "The woman is Vash, an archaeologist who worked for Sovak's employer and kept the disc that records where the Tox Uthat was hidden on Risa centuries ago. The Uthat is a device from the future that can halt all nuclear reaction inside a star. Two Vorgons, Ajur and Boratus, appear in Picard's room claiming to be security agents from the 27th century: in their records, Picard found the Uthat on this trip, and they have come back to take it into custody before criminals can seize it.",
+   "Picard, now fully awake and enjoying himself far more than he admits, joins Vash in following the disc's clues while Sovak shadows them with a phaser and his own claims on the prize. The trail leads through caves outside the resort, Vash's loyalties shift with every new offer, and Picard has to keep reminding everyone, including himself, that he came for a holiday and nothing more.",
+   "At the dig site the pieces fall into place. The Vorgons are not security agents at all but the criminals of their own story, and their account of Picard discovering the Uthat was the bait that brought everyone together. Vash produces the Uthat, a small crystal that fits in the hand, and for a moment every weapon in the cave is pointed at someone else.",
+   "Picard resolves it by beaming the Uthat aboard the Enterprise and having it destroyed in a transporter beam, denying it to Vorgons, Ferengi and future alike. The Vorgons return to their century empty handed, Sovak is left with nothing, and Vash slips away to her next adventure. Picard returns to his ship rested in spite of everything, with Riker's Horga'hn in his luggage."
+  ],
+  "quotes": [
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "A simple handshake would have sufficed."
+   },
+   {
+    "speaker": "Joval",
+    "line": "To display it is to announce you are seeking jamaharon."
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "It's just that I prefer to be acquainted with the women that I kiss."
+   }
+  ],
+  "trivia": [
+   "This episode introduced both Risa and Vash, played by Jennifer Hetrick, who returned in Qpid and in Deep Space Nine.",
+   "Sovak the Ferengi was played by Max Grodénchik, who later played Rom on Deep Space Nine.",
+   "The Tox Uthat was later referenced in Deep Space Nine, where its fate became a running point of speculation."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Worf",
+   "Vash",
+   "Sovak",
+   "Joval",
+   "Ajur",
+   "Boratus"
+  ],
+  "planets": [
+   "Risa"
+  ],
+  "species": [
+   "Human",
+   "Ferengi",
+   "Vorgon",
+   "Risian"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Tox Uthat"
+  ],
+  "locations": [
+   "Risa Resort"
+  ],
+  "arc": [],
+  "concepts": [
+   "Rest and Duty",
+   "Temptation",
+   "Time Travel",
+   "Trust"
+  ],
+  "studyQuestions": [
+   "Picard destroys the Uthat rather than give it to Starfleet. Who should own a weapon that can kill a star, and who decides?",
+   "The Vorgons lie about being security agents, and Picard believes them for a long time. What made their story convincing?",
+   "Vash lies, steals and double crosses, yet Picard helps her. What distinguishes her kind of dishonesty from Sovak's in the episode's eyes?"
+  ]
+ },
+ {
+  "code": "S03E20",
+  "summary": "The Enterprise races two Romulan warbirds to a dying star, where a living ship called Tin Man waits to die in the coming supernova. Only the powerful telepath Tam Elbrun can speak to it, and Elbrun, who hears every mind around him and cannot shut them out, finds in the alien ship the first quiet mind he has ever met.",
+  "plot": [
+   "Captain DeSoto of the USS Hood delivers a passenger under sealed orders: Tam Elbrun, a Betazoid first contact specialist whose telepathy developed at birth rather than adolescence, leaving him unable to block out the thoughts of everyone near him. His last mission ended in the Ghorusda disaster, where many died after a misunderstanding, and Riker distrusts him. Elbrun briefs the crew on their goal, a creature Starfleet calls Tin Man, an organic starship orbiting the star Beta Stromgren, which is about to go supernova.",
+   "Elbrun works with Data, the one mind he cannot read and therefore the only restful company on the ship. He explains that Tin Man is ancient, possibly the last of its kind, a creature born in space that once carried a crew and has wandered alone for thousands of years. Two Romulan warbirds are racing the Enterprise to reach it first, and the Romulans intend to destroy it if they cannot claim it.",
+   "As the Enterprise approaches, Elbrun makes contact despite Picard's orders to wait, warning Tin Man about the Romulans. Tin Man lashes out, killing Romulan crewmen and battering the Enterprise, and Picard confronts Elbrun over the unauthorised contact. Elbrun finally tells the whole truth: Tin Man came to Beta Stromgren on purpose. Its crew died long ago in a radiation accident, it has been alone and in pain ever since, and it has placed itself in the path of the supernova because it wants to die.",
+   "Picard refuses Elbrun permission to board, doubting his stability, but events overtake them. A warbird attacks, Tin Man defends itself and the Enterprise, and in the chaos Elbrun and Data beam aboard the creature. Inside, Elbrun and Tin Man bond mind to mind: the lonely telepath who cannot escape other minds, and the lonely ship whose mind is finally quiet and welcoming. Tin Man heals around him, takes him as its crew, and Data is returned to the Enterprise.",
+   "Tin Man carries Elbrun away from the dying star at extraordinary speed, out of the supernova's reach and out of Starfleet's. Data reports that Elbrun seemed happy, perhaps for the first time in his life. The Enterprise withdraws before the star explodes, its mission complete in a way no report will quite capture."
+  ],
+  "quotes": [
+   {
+    "speaker": "Tam Elbrun",
+    "line": "They call it Tin Man. The Vega probe found it orbiting Stromgren."
+   },
+   {
+    "speaker": "Tam Elbrun",
+    "line": "Well, except for your friend Data. I like him. He's restful."
+   },
+   {
+    "speaker": "Tam Elbrun",
+    "line": "Think of it. This intelligence that swims naked through space like a fish in the sea. Totally alien, mysterious, not like us at all. Ancient. And alone."
+   }
+  ],
+  "trivia": [
+   "The episode was adapted from the 1979 novella Tin Woodman, written by the episode's own writers, Dennis Putman Bailey and David Bischoff.",
+   "Tam Elbrun was played by Harry Groener, later known as Mayor Richard Wilkins in Buffy the Vampire Slayer.",
+   "Tin Man's real name, Gomtuu, comes from the creature itself through Elbrun in the episode."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Tam Elbrun",
+   "Captain DeSoto",
+   "Gomtuu"
+  ],
+  "planets": [],
+  "species": [
+   "Betazoid",
+   "Human",
+   "Romulan"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "USS Hood",
+   "Gomtuu",
+   "Romulan Warbird"
+  ],
+  "technology": [
+   "Long Range Probe"
+  ],
+  "locations": [
+   "Beta Stromgren",
+   "Hayashi System"
+  ],
+  "arc": [],
+  "concepts": [
+   "Loneliness",
+   "First Contact",
+   "Grief",
+   "Telepathy"
+  ],
+  "studyQuestions": [
+   "Elbrun warns Tin Man against orders. He may have saved it by doing so. When is disobeying an order the right call in a first contact situation?",
+   "Picard refuses Elbrun permission to board partly because he doubts his stability. Was that caution or prejudice against a man with a disability?",
+   "Tin Man wants to die, and Elbrun effectively talks it out of dying by joining it. What does the episode suggest lonely beings actually owe each other?"
+  ]
+ },
+ {
+  "code": "S03E21",
+  "summary": "Lieutenant Reginald Barclay is brilliant at diagnostics and hopeless with people, so he hides in holodeck fantasies where he duels, charms and outranks versions of his own crewmates. While his officers debate transferring him off the ship, a string of impossible malfunctions builds, and Barclay's unfashionable way of thinking is the key to it.",
+  "plot": [
+   "The episode opens inside Barclay's fantasy, where he is a swaggering hero in Ten Forward who floors La Forge, humiliates Riker and romances Troi, until a call to cargo bay five drags him back to a reality where he is late, stammering and apologetic. In engineering, Barclay is the officer nobody wants on their team. He misses briefings, freezes when questioned, and retreats to the holodeck at every chance, while behind his back the crew, led by Wesley's nickname for him, call him Broccoli.",
+   "Riker and La Forge ask Picard to transfer him. Picard refuses to give up on an officer and orders La Forge to draw Barclay out instead. La Forge tries, awkwardly and sincerely, inviting him to briefings and defending his ideas when Wesley talks over him. It is not enough. Barclay still slips away to a holodeck glade where a holographic Troi calls herself the Goddess of Empathy and holographic musketeer versions of Picard, Data and La Forge duel him for sport. Picard, meaning to encourage him, slips in front of the whole bridge and calls him Mister Broccoli, and Barclay retreats further.",
+   "Meanwhile the ship is quietly coming apart. An anti-grav unit fails for no reason, a glass in Ten Forward leaks through fingers printed into its surface, and a transporter test object shears in two. Systems that share nothing keep failing in ways that share one impossible signature, and the senior staff chase separate causes while Barclay, assigned the unglamorous power systems check, starts to suspect the failures are connected.",
+   "La Forge walks into Barclay's holodeck programme and sees the fantasies for himself. Instead of reporting him, he talks to him, and Barclay finally says aloud what it is like to be afraid all the time, of names, of hands, of parties. La Forge sends him to the real Troi, and Barclay, working with the team rather than hiding from it, follows his own thread to the answer: invidium contamination from the Mikulak tissue samples, a substance that only becomes active inside containment fields and has been quietly degrading equipment across the ship.",
+   "With the cause found and the ship safe on its run to Nahmi Four, Barclay deletes his crewmate fantasies from the holodeck, keeping only a single programme for himself. He is still nervous, still awkward, and still aboard, which for Reginald Barclay counts as a victory."
+  ],
+  "quotes": [
+   {
+    "speaker": "Deanna Troi",
+    "line": "I am the goddess of Empathy. Cast off your inhibitions and embrace love, truth, joy."
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "Good. I look forward to your report, Mister Broccoli."
+   },
+   {
+    "speaker": "Guinan",
+    "line": "If I felt that nobody wanted to be around me, I'd probably be late and nervous too."
+   }
+  ],
+  "trivia": [
+   "This episode introduced Reginald Barclay, played by Dwight Schultz, who became a recurring character in TNG and a regular presence in Voyager's later seasons.",
+   "Barclay's holodeck crewmates are styled on The Three Musketeers, with the holographic Picard as Porthos.",
+   "The Broccoli nickname in the episode came from Wesley, and Picard orders it stopped before accidentally using it himself."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Guinan",
+   "Miles O'Brien",
+   "Reginald Barclay",
+   "Duffy"
+  ],
+  "planets": [],
+  "species": [
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Holodeck",
+   "Anti-Grav Unit",
+   "Invidium"
+  ],
+  "locations": [
+   "Holodeck",
+   "Ten Forward",
+   "Main Engineering"
+  ],
+  "arc": [],
+  "concepts": [
+   "Social Anxiety",
+   "Fantasy and Reality",
+   "Mentorship",
+   "Workplace Belonging"
+  ],
+  "studyQuestions": [
+   "Barclay's fantasies use real crewmates without their consent. Where should the line fall between private imagination and disrespect?",
+   "Picard orders La Forge to befriend Barclay as a management task. Can ordered kindness work, and does it here?",
+   "The crew's nickname and low expectations shape Barclay's performance. What responsibility does a team carry for a struggling member's failures?"
+  ]
+ },
+ {
+  "code": "S03E22",
+  "summary": "Trader Kivas Fajo fakes Data's death in a shuttle explosion and adds him to his private collection of rare objects, where Data is expected to sit in a chair and be admired. Aboard the Enterprise, a grieving La Forge cannot make the evidence of Data's death add up, because it was staged not to.",
+  "plot": [
+   "The Enterprise buys hytritium from the Zibalian trader Kivas Fajo to treat a tricyanate poisoning of the water supply on Beta Agni Two. Hytritium is too unstable to beam, so Data ferries it by shuttle. On the final trip the shuttle explodes on its way back, and the crew watch their friend die on the viewscreen. Fajo plays the sympathetic witness, the Enterprise completes its mercy mission with the hytritium it has, and Picard must tell the crew to move on.",
+   "Data wakes in a locked gallery aboard Fajo's ship, the Jovis. Fajo is a collector, and Data is his crown jewel, the only one of his kind he could ever own. The room is keyed to Fajo's own skin, a proximity field stops Data touching him, and Fajo's one request seems modest: change out of the uniform, sit in the chair provided, and be a possession. Data refuses every part of it, calmly and completely, insisting he is a Starfleet officer being held by force.",
+   "Aboard the Enterprise, grief turns to suspicion. Sorting Data's quarters, La Forge finds his medals, his poker chips, his Shakespeare and his portrait of Tasha Yar, and cannot accept that Data made a pilot error. On Beta Agni Two the away team finds the contamination was artificial, sabotage designed so that only hytritium, and only Fajo, could answer it. Picard asks the computer about Fajo and hears the answer: a noted collector of rare and valuable objects. The Enterprise turns back at warp eight.",
+   "Fajo escalates. He dissolves Data's uniform to force the change of clothes, parades him before a rival collector, and when Data humiliates him by playing a statue, threatens his assistant Varria with a banned Varon-T disruptor until Data sits in the chair. Varria, who has served Fajo for fourteen years, offers Data an escape plan that includes her own freedom. It fails within sight of the pod. Fajo murders Varria with the disruptor, slowly, and tells Data her blood is on his hands.",
+   "Data takes up the second disruptor and aims it at Fajo, who taunts him that his programming and his respect for life make firing impossible. Data answers that he cannot permit this to continue, and at that instant the Enterprise's transporter takes him, the weapon discharging in transit. Data tells Riker only that something perhaps occurred during transport. Fajo is arrested, his stolen collection confiscated and returned to its owners, and Data visits him in the brig to tell him he has lost everything he values, and that it gives him no pleasure at all. He is only an android."
+  ],
+  "quotes": [
+   {
+    "speaker": "Data",
+    "line": "I cannot permit this to continue."
+   },
+   {
+    "speaker": "Kivas Fajo",
+    "line": "It's not just lethal. It's vicious."
+   },
+   {
+    "speaker": "Data",
+    "line": "Perhaps something occurred during transport, Commander."
+   }
+  ],
+  "trivia": [
+   "The role of Kivas Fajo was first filmed with David Rappaport, who had to leave the production; his scenes were reshot with Saul Rubinek in the role.",
+   "Fajo's collection includes Salvador Dali's The Persistence of Memory and, in the computer's listing of his holdings, Van Gogh's The Starry Night.",
+   "The Varon-T disruptor introduced here returned in Deep Space Nine as a prized illegal weapon."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Kivas Fajo",
+   "Varria",
+   "Palor Toff"
+  ],
+  "planets": [
+   "Beta Agni II"
+  ],
+  "species": [
+   "Zibalian",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "Jovis",
+   "Shuttlecraft Pike"
+  ],
+  "technology": [
+   "Hytritium",
+   "Varon-T Disruptor",
+   "Tricyanate"
+  ],
+  "locations": [
+   "Fajo's Collection Room"
+  ],
+  "arc": [],
+  "concepts": [
+   "Ownership of Persons",
+   "Collecting and Greed",
+   "Nonviolence",
+   "Deception"
+  ],
+  "studyQuestions": [
+   "Data appears ready to kill Fajo, then gives Riker an answer that is not quite true. How should we judge an android, or an officer, in that moment?",
+   "Fajo insists Data is an object while treating him as a person whenever it suits him. What gives his position away?",
+   "Varria serves Fajo for fourteen years before acting. What finally changes for her, and what does it cost?"
+  ]
+ },
+ {
+  "code": "S03E23",
+  "summary": "Ambassador Sarek comes aboard to finish the treaty work of his career, negotiations with the Legarans, but his iron emotional control is breaking down with age and illness. As unexplained anger sweeps the crew, Picard must confront a legend with the one thing Vulcan logic cannot answer, and offer him a mind meld to hold him together.",
+  "plot": [
+   "The Enterprise hosts Sarek of Vulcan, father of Spock and one of the Federation's founding diplomats, for first contact talks with the Legarans that he has prepared for years and intends as his final mission before retirement. Picard, who once met him briefly at his son's wedding, is in awe. Sarek arrives with his human wife Perrin and his aides, inspects the conference room, and startles everyone by snapping at its furnishings. His staff close ranks around him and explain it away as age and fatigue.",
+   "Across the ship, tempers begin to fray without cause. Officers with clean records brawl and trade insults, La Forge and Wesley quarrel bitterly in engineering, and at a Mozart concert Picard watches a tear roll down Sarek's cheek. Crusher identifies the pattern: Sarek has Bendii Syndrome, a degenerative condition that destroys a Vulcan's emotional control, and he has been unconsciously broadcasting his suppressed feelings into the minds of everyone around him. His aides have been shielding him, and his aide Sakkath has been quietly lending him telepathic strength.",
+   "Picard confronts Sarek in private, and the scene turns on a single exchange. Picard tells him he saw him cry. Sarek insists that he does not cry, denies the illness, rages, and then, alone in the wreckage of his own logic, admits the truth he has hidden even from himself. The negotiations are days away, the Legarans will accept no other negotiator, and replacing him would end his career in public disgrace. Perrin begs Picard to let him keep the respect he has earned.",
+   "Picard proposes the dangerous solution himself: a mind meld. Sarek will draw on Picard's emotional stability to complete the talks, while Picard absorbs the full force of Sarek's unleashed grief, rage and love. Sarek warns him that no human could control Vulcan emotions at that intensity, then accepts, telling him his courage honours him. While Sarek negotiates calmly with the Legarans, Picard lies in his quarters weeping and raging through a lifetime of Sarek's buried feeling, held together by Dr Crusher's presence.",
+   "The treaty is concluded and Sarek's legend is intact. He departs with Perrin, composed and grateful, and Picard carries away something of Sarek within him, as Sarek carries something of Picard. The crew, their borrowed tempers fading, return to normal, most of them never knowing what passed between their captain and the ambassador."
+  ],
+  "quotes": [
+   {
+    "speaker": "Sarek",
+    "line": "We come to serve."
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "I saw you crying."
+   },
+   {
+    "speaker": "Sarek",
+    "line": "We shall always retain the best part of the other inside us."
+   }
+  ],
+  "trivia": [
+   "Mark Lenard played Sarek across three decades, from The Original Series episode Journey to Babel to this episode and Unification.",
+   "This episode introduced Bendii Syndrome, the illness that explains Sarek's loss of emotional control.",
+   "Perrin was played by Joanna Miles. Picard notes in the episode that he first met Sarek at the wedding of Sarek's son, Spock."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Miles O'Brien",
+   "Sarek",
+   "Perrin",
+   "Ki Mendrossen",
+   "Sakkath"
+  ],
+  "planets": [
+   "Vulcan"
+  ],
+  "species": [
+   "Vulcan",
+   "Human",
+   "Legaran"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Vulcan Mind Meld"
+  ],
+  "locations": [
+   "Conference Room"
+  ],
+  "arc": [],
+  "concepts": [
+   "Aging and Illness",
+   "Emotional Control",
+   "Duty and Legacy",
+   "Sacrifice"
+  ],
+  "studyQuestions": [
+   "Sarek's aides hide his illness to protect his reputation, putting a treaty and a starship crew at risk. When does loyalty to a great person become a danger?",
+   "Picard takes Sarek's emotions into himself by choice. What does the episode gain by making the cost of helping someone this literal?",
+   "Sarek would rather risk failure than admit weakness. How much of his identity is built on never needing help, and what does that cost him and Perrin?"
+  ]
+ },
+ {
+  "code": "S03E24",
+  "summary": "At a trade conference on Betazed, Ferengi DaiMon Tog decides he must have Lwaxana Troi, for her beauty and for the negotiating power of her telepathy. When she refuses his price, he kidnaps her, along with Deanna and Riker, and the Enterprise must find a ship that has gone silent somewhere in space.",
+  "plot": [
+   "The Enterprise hosts the closing reception of the Trade Agreements Conference, with Ferengi attending for the first time. Lwaxana Troi is in full matchmaking form, pressing Deanna about settling down, while DaiMon Tog watches her across Ten Forward and decides that a telepathic negotiator, and Lwaxana herself, are worth any price. She rejects him in terms that leave scorch marks, telling him she is not for sale and would rather eat Orion wing slugs than deal with him. Tog leaves more determined than before.",
+   "Riker and Deanna take shore leave on Betazed, and Lwaxana joins their picnic with her servant Mr Homn. Tog beams down, tries once more to buy her, and when words fail simply beams all three of them up to his ship, the Krayton, stripping them and holding them in a cell while he decides how to enjoy his property. Lwaxana, reading the situation faster than her captor, begins to play him, flattering his lobes and his ambition while Deanna watches her mother work with horrified admiration.",
+   "On the Enterprise, the three are missed, and the search stalls: the Krayton has gone dark and space is large. Wesley, about to leave for his Starfleet Academy oral exams aboard the Bradbury, catches something in the static of Ferengi transmissions. Riker has been sending a coded signal hidden in the noise, tapping out a pattern Wesley recognises, and it gives the Enterprise the thread it needs to find the ship.",
+   "Lwaxana makes her bargain. She will stay with Tog willingly, and even help him, if he releases Riker and Deanna. It is a bluff with a second layer: she lets Picard know, through Deanna, that he must play the outraged lover and demand her back. Picard rises to it magnificently, beaming onto the Krayton's viewscreen reciting Shakespeare's love sonnets at full theatrical throttle and threatening Tog with the consequences of stealing his beloved.",
+   "Tog, outfaced and thoroughly convinced that Lwaxana comes with a jealous and dangerous starship captain attached, releases all three. Wesley makes his transport and his exams after all, Deanna has seen her mother sacrifice her dignity, and nearly more, to protect her, and Lwaxana returns to Betazed entirely unrepentant about all of it."
+  ],
+  "quotes": [
+   {
+    "speaker": "Lwaxana Troi",
+    "line": "Let's get one thing straight, little man. I am not for sale."
+   },
+   {
+    "speaker": "DaiMon Tog",
+    "line": "You must be aware that every female has her price."
+   },
+   {
+    "speaker": "Deanna Troi",
+    "line": "The Sacred Chalice of Rixx is an old clay pot with mold growing inside it."
+   }
+  ],
+  "trivia": [
+   "Doctor Farek was played by Ethan Phillips, who later played Neelix on Star Trek: Voyager, under Ferengi makeup here.",
+   "Majel Barrett played Lwaxana Troi, as she did throughout the series, and was also the voice of the ship's computer.",
+   "Wesley's subplot, in which he nearly misses his ride to his Academy oral exams, pays off his application storyline from earlier in the series."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Lwaxana Troi",
+   "DaiMon Tog",
+   "Doctor Farek",
+   "Nibor",
+   "Mr. Homn",
+   "Reittan Grax"
+  ],
+  "planets": [
+   "Betazed"
+  ],
+  "species": [
+   "Betazoid",
+   "Ferengi",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "Krayton"
+  ],
+  "technology": [],
+  "locations": [
+   "Betazed",
+   "Ten Forward"
+  ],
+  "arc": [],
+  "concepts": [
+   "Consent",
+   "Objectification",
+   "Family Bonds",
+   "Deception as Rescue"
+  ],
+  "studyQuestions": [
+   "Lwaxana defeats Tog by acting out the very role he wants her to play. Is that a victory over his view of women, or a surrender to it?",
+   "Picard's rescue depends on a lie performed at full volume. What makes this deception feel different from the Ferengi's dishonesty?",
+   "Deanna spends the episode embarrassed by her mother and ends it protected by her. What changes in how she sees Lwaxana?"
+  ]
+ },
+ {
+  "code": "S03E25",
+  "summary": "The Enterprise rescues a dying amnesiac from a crashed escape pod, and Dr Crusher fights to keep him alive while his body does something impossible: it heals itself, mutates, and begins to glow with energy. The man she names John Doe is a Zalkonian in the middle of an evolutionary leap his own government kills people to prevent.",
+  "plot": [
+   "Charting the Zeta Gelis cluster, the Enterprise finds a crashed escape pod and one survivor, catastrophically injured. Crusher links La Forge's nervous system to the patient's to keep his heart regulated long enough to beam him to sickbay, and an energy discharge passes into La Forge during the link. In sickbay the stranger survives injuries that should have killed him several times over, and Crusher's medical log records the impossible: within thirty six hours most of his major organs have regenerated themselves.",
+   "He wakes with no memory, and Crusher names him John Doe. He is gentle, grateful and frightened of the changes in his own body. His undamaged cells are mutating, energy pulses flare in his chest, and his touch begins to do extraordinary things: he heals O'Brien's dislocated shoulder instantly, his contact leaves La Forge suddenly confident and at ease, and the crew grow fond of the quiet man in sickbay even as Crusher warns that the transformation is accelerating and she does not know where it ends.",
+   "Fearing what he is becoming, John tries to steal a shuttle and escape before he hurts anyone. Worf intercepts him in the shuttlebay, an energy flare throws Worf from a catwalk, and he lands with a broken neck, dead. John kneels, touches him, and brings him back to life. Whatever John is turning into, it is now clear his people will come looking for him, and that he was running from them when he crashed.",
+   "A Zalkonian vessel under Commander Sunad intercepts the Enterprise and demands John as a criminal facing execution. Sunad's government exterminates anyone showing the signs of the change, teaching its people that the transformation is a sickness. Picard refuses to hand over a man for execution for the crime of evolving, and Sunad answers with a weapon that begins suffocating the entire crew where they stand.",
+   "John stops the attack, heals the crew, and brings Sunad to the bridge by force. Now fully himself, he explains what his leaders have hidden for generations: his species stands at the edge of a transmutation into noncorporeal life, and he is among the first to approach it. Sunad refuses his invitation to witness it without fear and is returned to his ship. John completes the change, becoming a being of energy, thanks Crusher, and departs to carry the truth of the coming rebirth back to his people."
+  ],
+  "quotes": [
+   {
+    "speaker": "John Doe",
+    "line": "I am alive."
+   },
+   {
+    "speaker": "Beverly Crusher",
+    "line": "In just thirty-six hours, most of his major organ systems have regenerated themselves to the point where they can now function on their own."
+   },
+   {
+    "speaker": "John Doe",
+    "line": "My species is on the verge of a wondrous evolutionary change. A transmutation beyond our physical being."
+   }
+  ],
+  "trivia": [
+   "John Doe was played by Mark La Mura, and Commander Sunad by Charles Dennis.",
+   "Worf is killed by a broken neck in this episode and revived by John Doe, one of the few times a main character's death is shown and reversed on screen.",
+   "La Forge's subplot, in which John's touch leaves him confident enough to pursue a romance with Christy Henshaw, follows directly from the energy discharge during the rescue."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Miles O'Brien",
+   "John Doe",
+   "Sunad",
+   "Nurse Temple"
+  ],
+  "planets": [],
+  "species": [
+   "Zalkonian",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "Zalkonian Warship"
+  ],
+  "technology": [
+   "Neural Link"
+  ],
+  "locations": [
+   "Zeta Gelis Cluster",
+   "Sickbay"
+  ],
+  "arc": [],
+  "concepts": [
+   "Evolution",
+   "Persecution",
+   "Compassionate Care",
+   "Noninterference"
+  ],
+  "studyQuestions": [
+   "Picard refuses Sunad's lawful demand under Zalkonian law. When should a starship captain override another society's laws to protect one refugee?",
+   "John tries to leave the ship to protect the crew from himself. Was that his decision to make, or Crusher's and Picard's?",
+   "Zalkon's leaders call the transformation a sickness and kill to stop it. What real world fears about change does the episode map onto this story?"
+  ]
+ },
+ {
+  "code": "S03E26",
+  "summary": "The Borg return, years ahead of every prediction, and carve a colony out of the ground on Jouret Four. The Enterprise, carrying the ambitious Borg specialist Commander Shelby, fights a losing battle, and the Borg take the one prize they came for: Captain Picard, remade as their spokesman, Locutus.",
+  "plot": [
+   "The colony of New Providence on Jouret Four has gone silent. The away team finds a crater where the city stood, scooped out of the planet exactly as the Borg removed colonies along the Neutral Zone. Admiral Hanson and Lieutenant Commander Shelby, Starfleet's Borg expert, arrive with grim news: the Borg are coming years before Starfleet's defences will be ready, and Hanson confides to Picard that they are simply not prepared. Shelby is brilliant, driven and openly ambitious for Riker's job, while Riker himself is weighing the captaincy of the Melbourne against his place on the Enterprise.",
+   "The Borg cube intercepts the Enterprise and demands Picard personally. He refuses, the ship hides in a nebula's magnetic field, and when the Borg flush them out the Enterprise escapes at the cost of its position. Shelby pushes her plan for a modified deflector discharge as a weapon, friction with Riker sharpens into open rivalry, and Picard, walking the ship the night before battle, confesses to Guinan that he wonders whether his own command choices have brought them here. Guinan answers with the history of her own people, scattered by the Borg, and tells him not to give up his humanity cheaply.",
+   "The deflector weapon fails. The Borg adapt, cut into the ship, and take Picard from his own bridge. An away team beams to the cube to recover him and finds something worse than his death: Picard assimilated, his body rebuilt with Borg implants, his knowledge now working for the Collective. Crusher cannot free him without killing him, and the team escapes as the cube resumes its course for Earth, repairing itself as it goes.",
+   "Riker, told the captain is gone and the cube is coming, makes the decisions of a captain. He promotes Shelby to commander and first officer, refuses to let the crew's grief slow the work, and prepares the one attack left, separating the saucer and striking with everything the ship has. As the Enterprise moves in, the cube hails them, and Picard's face fills the screen, grey and wired into the machine.",
+   "He names himself Locutus of Borg, tells his crew that their lives as they have been are over, and that from this time forward they will service the Borg. Riker gives the order that ends the season: Mister Worf, fire."
+  ],
+  "quotes": [
+   {
+    "speaker": "Locutus",
+    "line": "I am Locutus of Borg. Resistance is futile. Your life, as it has been, is over. From this time forward, you will service us."
+   },
+   {
+    "speaker": "William Riker",
+    "line": "Mr. Worf... fire."
+   },
+   {
+    "speaker": "The Borg",
+    "line": "Strength is irrelevant. Resistance is futile. We wish to improve ourselves. We will add your biological and technological distinctiveness to our own. Your culture will adapt to service ours."
+   }
+  ],
+  "trivia": [
+   "The episode ends on the most famous cliffhanger in the series, with Riker ordering fire on the cube carrying Picard, and audiences waited a full summer for Part II.",
+   "Commander Shelby was played by Elizabeth Dennehy, and Admiral Hanson by George Murdock.",
+   "Writer Michael Piller also wrote Part II, and the two parts are regularly placed among the highest rated episodes of the entire series by viewers."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Guinan",
+   "Miles O'Brien",
+   "Locutus",
+   "Elizabeth Shelby",
+   "Admiral Hanson"
+  ],
+  "planets": [
+   "Jouret IV"
+  ],
+  "species": [
+   "Human",
+   "Borg"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "Borg Cube"
+  ],
+  "technology": [
+   "Main Deflector Dish",
+   "Assimilation Technology"
+  ],
+  "locations": [
+   "New Providence Colony"
+  ],
+  "arc": [
+   "The Borg Threat"
+  ],
+  "concepts": [
+   "Assimilation",
+   "Command Responsibility",
+   "Identity",
+   "Sacrifice"
+  ],
+  "studyQuestions": [
+   "Riker orders the ship to fire on a cube carrying his captain. At what point does Picard stop being a man to rescue and become a weapon to stop?",
+   "Shelby's ambition irritates Riker, yet she is right about the Borg more often than he is. How should a leader treat a subordinate who is both insubordinate and correct?",
+   "Guinan urges Picard to hold on to humanity because her people lost everything else. What does the episode suggest the Borg actually take from a person?"
+  ]
+ }
+]

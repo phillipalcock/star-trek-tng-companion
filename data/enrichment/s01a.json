@@ -1,0 +1,814 @@
+[
+ {
+  "code": "S01E02",
+  "summary": "Q puts humanity on trial and gives Picard a test: solve the mystery of Farpoint Station within a day. The crew discovers the station is built around a captive alien creature, and freeing it answers Q and earns a grudging reprieve.",
+  "plot": "Q returns the crew to his courtroom and presses his charge that humanity is a savage child race. Picard demands a fair test, and Q sets the terms. Solve the mystery of Farpoint Station, or humanity will be barred from space and the crew will die. The trial is suspended and the clock starts.\n\nOn Deneb IV, Riker and an away team explore Farpoint Station with its administrator, Groppler Zorn. The station can produce food, cloth and tools almost on request, yet the Bandi lack the technology to build anything like it. Underground passages beneath the station feel strangely alive, and Zorn grows evasive whenever the team presses him about how the station really works.\n\nAn unknown vessel arrives in orbit and begins firing on the old Bandi city rather than the station. Zorn admits the truth under pressure. Years earlier a wounded spaceborne creature came to Deneb IV, and the Bandi fed it energy and forced it to take the shape of the station and everything inside it. The attacker is the creature's mate, come to free it.\n\nPicard refuses to feed the captive any longer and instead beams energy down to it, giving it the strength to change back into its true form. The two creatures reunite and leave together, and Zorn faces what his people have done. Picard has answered exploitation with compassion rather than force.\n\nBack in the courtroom, Q complains that the test was too easy, but he accepts the result for now. Picard tells him that if humanity is going to be damned, it should be damned for what it really is. Q departs, warning that the trial is not truly over, and Picard takes the Enterprise onward with the order to see what is out there.",
+  "quotes": [
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "If we're going to be damned, let's be damned for what we really are."
+   },
+   {
+    "speaker": "Q",
+    "line": "It is an unknown, Captain. Isn't that enough?"
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "If you'd earned that uniform you're wearing, you'd know that the unknown is what brings us out here."
+   }
+  ],
+  "trivia": [
+   "Encounter at Farpoint was written as a one hour script by D. C. Fontana, and Gene Roddenberry expanded it to two hours by adding the Q trial storyline.",
+   "The episode shows a saucer separation and rejoining of the Enterprise-D, a capability built into the Galaxy class design that the series used only rarely.",
+   "John de Lancie appears as Q for the first time, setting up a character who would return across the whole run of the series."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Natasha Yar",
+   "Wesley Crusher",
+   "Q",
+   "Groppler Zorn"
+  ],
+  "planets": [
+   "Deneb IV"
+  ],
+  "species": [
+   "Bandi",
+   "Q"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Saucer Separation",
+   "Transporter"
+  ],
+  "locations": [
+   "Farpoint Station",
+   "Deneb IV"
+  ],
+  "arc": [
+   "Q's Trials"
+  ],
+  "concepts": [
+   "First Contact",
+   "Compassion for Alien Life",
+   "Judging Humanity"
+  ],
+  "studyQuestions": [
+   "Why does Picard choose to feed energy to the captive creature instead of fighting the attacking vessel, and what does that choice say about how he wants humanity to be judged?",
+   "Was Zorn's treatment of the creature different from keeping an animal, and where would you draw the line that makes it exploitation?",
+   "Picard accepts Q's test rather than refusing to take part. What does he gain and what does he risk by playing along?"
+  ]
+ },
+ {
+  "code": "S01E03",
+  "summary": "The Enterprise finds the science ship Tsiolkovsky dead in orbit around a collapsing star, its crew killed by a strange intoxication. The same infection spreads through the Enterprise, stripping away inhibitions while a fragment of the star bears down on the ship.",
+  "plot": "The Enterprise rendezvouses with the SS Tsiolkovsky, which has gone silent while studying a collapsing red supergiant. An away team finds the crew dead in bizarre circumstances, some frozen after an emergency hatch was blown, others caught mid celebration. Geordi La Forge returns feeling unwell, and Dr Crusher cannot find a physical cause.\n\nThe infection spreads by touch and behaves like alcohol. Geordi tries to tear out his VISOR so he can see with his own eyes, Yar pursues Data and draws him into a liaison he does not fully understand, and Wesley, intoxicated, seizes control of engineering and declares himself acting captain. Picard himself begins to slur and lose judgment as the ship drifts in the path of a huge stellar fragment.\n\nData finds the key in the historical records of an earlier Enterprise, whose crew suffered the same polywater intoxication a century before. Dr Crusher adapts the old cure, but it works slowly, and the fragment is almost on top of them. In engineering, Wesley has rigged the controls so no one can retake the ship easily.\n\nA young engineering assistant, Jim Shimoda, pulls isolinear chips like toys while Wesley, sobering under the antidote, works out a way to reverse a tractor beam and push the Enterprise off the Tsiolkovsky. The repulsor shove buys the seconds the warp engines need. The ship escapes, the cure takes hold across the crew, and Yar tells Data that what happened between them never happened.",
+  "quotes": [
+   {
+    "speaker": "Natasha Yar",
+    "line": "You are fully functional, aren't you?"
+   },
+   {
+    "speaker": "Data",
+    "line": "We are more alike than unlike, my dear Captain. I have pores. Humans have pores."
+   },
+   {
+    "speaker": "Natasha Yar",
+    "line": "Data, I'm only going to tell you this just once. It never happened."
+   }
+  ],
+  "trivia": [
+   "The episode is a deliberate sequel in spirit to the original series episode The Naked Time, and Data finds the cure by searching the records of Kirk's Enterprise.",
+   "The encounter between Data and Yar in this episode becomes important evidence years later in The Measure of a Man, where Data confirms she was special to him.",
+   "Wesley's takeover of engineering is the first time the character seizes the ship's systems, a pattern the early episodes return to several times."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Natasha Yar",
+   "Wesley Crusher",
+   "Jim Shimoda"
+  ],
+  "planets": [],
+  "species": [
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "SS Tsiolkovsky"
+  ],
+  "technology": [
+   "VISOR",
+   "Tractor Beam",
+   "Polywater"
+  ],
+  "locations": [
+   "Main Engineering",
+   "Sickbay"
+  ],
+  "arc": [
+   "Data's Search for Humanity"
+  ],
+  "concepts": [
+   "Loss of Inhibition",
+   "Duty Under Impairment",
+   "Learning from History"
+  ],
+  "studyQuestions": [
+   "Wesley endangers the ship while intoxicated, yet his quick thinking also saves it. How should Picard weigh the same act when judging him afterwards?",
+   "Yar tells Data their encounter never happened. Is that a fair request to make of someone who does not experience the event the way she does?",
+   "Dr Crusher keeps working while impaired herself. At what point does a professional have a duty to hand over to someone else?"
+  ]
+ },
+ {
+  "code": "S01E04",
+  "summary": "The Enterprise needs a vaccine from Ligon II, whose people live by a strict code of honor. When the Ligonian leader Lutan abducts Yar as a show of daring, Picard must win her back and secure the vaccine without breaking Ligonian custom or Federation law.",
+  "plot": "A plague is spreading on Styris IV, and the only source of the vaccine to treat it is Ligon II. The Ligonians are a proud people whose whole society runs on ritual and honor. Their leader, Lutan, beams aboard with his party, is impressed that the Enterprise security chief is a woman, and on leaving seizes Yar and carries her down to the planet.\n\nPicard cannot simply take her back. The vaccine matters to millions, and Ligonian custom treats the abduction as counting coup, a daring feat that raises Lutan's standing. On advice from Troi, Data and Riker, Picard goes down as an honored guest and formally asks for Yar's return, speaking to Ligonian pride rather than threatening force.\n\nAt a banquet, Lutan announces he wants Yar as his first one, his senior wife. That provokes his current first one, Yareena, who challenges Yar to a fight to the death for her position and her wealth. The code leaves no clean exit. If Yar refuses, there is no treaty and no vaccine. If she fights and wins, Yareena dies. If she loses, Yar dies.\n\nYar and Yareena fight with poison tipped weapons, and Yareena is scratched and falls. Crusher saves her with an antidote after she is beamed to the Enterprise and declared dead by Ligonian law, which frees Yar and strips Lutan of Yareena's wealth and status. Yareena, alive and now free to choose, takes Hagon as her husband instead. Lutan leaves with nothing, and the Enterprise leaves with the vaccine.",
+  "quotes": [
+   {
+    "speaker": "Lutan",
+    "line": "This is not an act of war, but of love! I want Lieutenant Yar to become my First One."
+   },
+   {
+    "speaker": "Yareena",
+    "line": "I challenge your right of supersedence!"
+   },
+   {
+    "speaker": "Lutan",
+    "line": "Then you shall have no treaty, no vaccine and no Lieutenant Yar!"
+   }
+  ],
+  "trivia": [
+   "Director Russ Mayberry was replaced during production, and Les Landau finished the episode without an on screen credit.",
+   "The episode is built around the Ligonian ritual of counting coup, which the script compares to a practice from some Native American cultures.",
+   "It is one of the few early episodes centred on Yar, giving Denise Crosby a fight scene and the story's deciding action."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Natasha Yar",
+   "Wesley Crusher",
+   "Lutan",
+   "Yareena",
+   "Hagon"
+  ],
+  "planets": [
+   "Ligon II",
+   "Styris IV"
+  ],
+  "species": [
+   "Ligonian"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Transporter",
+   "Antidote"
+  ],
+  "locations": [
+   "Ligon II",
+   "Centerplace"
+  ],
+  "arc": [],
+  "concepts": [
+   "Cultural Relativism",
+   "Honor Codes",
+   "Diplomacy Under Pressure"
+  ],
+  "studyQuestions": [
+   "Picard follows Ligonian custom even though it treats Yar as property. When does respecting another culture's rules become complicity in harm?",
+   "Yar agrees to a fight to the death to secure a vaccine for strangers on Styris IV. How do you weigh one volunteered life against a plague?",
+   "Crusher revives Yareena after Ligonian law declares her dead. Was using a legal technicality to save her honest dealing or a trick?"
+  ]
+ },
+ {
+  "code": "S01E05",
+  "summary": "Chasing a Ferengi ship that stole a Federation energy converter, the Enterprise is frozen in space above Delphi Ardu IV by a power drain that traps both vessels. On the surface, the two crews meet Portal, the ancient guardian of the long dead Tkon Empire.",
+  "plot": "The Enterprise is in pursuit of a Ferengi vessel that stole a T-9 energy converter from a Federation outpost. It is the first close contact Starfleet has had with the Ferengi, and everything the crew knows about them is rumor. Near Delphi Ardu IV, both ships lose power at once and hang helpless in orbit, each crew assuming the other has sprung a trap.\n\nPicard opens talks with DaiMon Tarr and discovers the Ferengi are just as trapped and just as frightened. Data identifies the planet below as a possible outpost of the Tkon Empire, a civilization that could move stars and went extinct hundreds of thousands of years ago. Picard proposes a joint landing, and both sides beam down to find the source of the drain.\n\nOn the surface the Ferengi ambush and bind the away team, then argue among themselves about profit while the Enterprise officers work at understanding them. The standoff is broken by the arrival of Portal, an aged guardian of the Tkon Empire who has slept through the fall of his civilization and still tests visitors who seek entry to it.\n\nPortal challenges Riker, who refuses to be provoked and answers the guardian's riddles with patience and honesty about fear and death. Portal judges humanity worth sparing, releases both ships and restores their power. Riker declines to have the Ferengi punished and instead leaves them a Chinese finger puzzle, a small lesson in how pulling harder makes a trap hold tighter.",
+  "quotes": [
+   {
+    "speaker": "Data",
+    "line": "The Ferengi are believed to conduct their affairs of commerce on the ancient principle caveat emptor. Let the buyer beware."
+   },
+   {
+    "speaker": "William Riker",
+    "line": "Fear is the true enemy. The only enemy."
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "It appears the Ferengi have us right where they want us. In their sights."
+   }
+  ],
+  "trivia": [
+   "This is the first on screen appearance of the Ferengi, who were originally intended to become the main recurring antagonists of the new series.",
+   "Armin Shimerman plays the Ferengi Letek here. He later became far better known as Quark, the Ferengi bartender in Star Trek: Deep Space Nine.",
+   "Portal was played by Darryl Henriques, and the Tkon Empire is never revisited as a living power in the series, only as a ruin."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Natasha Yar",
+   "Wesley Crusher",
+   "DaiMon Tarr",
+   "Letek",
+   "Mordoc",
+   "Kayron",
+   "Portal"
+  ],
+  "planets": [
+   "Delphi Ardu IV",
+   "Gamma Tauri IV"
+  ],
+  "species": [
+   "Ferengi",
+   "Tkon"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "T-9 Energy Converter",
+   "Transporter"
+  ],
+  "locations": [
+   "Delphi Ardu IV"
+  ],
+  "arc": [
+   "First Contact with the Ferengi"
+  ],
+  "concepts": [
+   "First Contact",
+   "Judging by Appearances",
+   "Profit and Greed"
+  ],
+  "studyQuestions": [
+   "Riker lets the Ferengi go without punishment after they ambushed his team. What does he gain by mercy here, and is it the right call?",
+   "The crew judges the Ferengi entirely from rumors before meeting them. How does the episode show prejudice forming on both sides?",
+   "Portal tests visitors with riddles and threats. Is passing a test set by a stronger power a fair way to decide who deserves to live?"
+  ]
+ },
+ {
+  "code": "S01E06",
+  "summary": "Propulsion expert Kosinski arrives to improve the warp drive, but his quiet assistant, a being called the Traveler, flings the Enterprise to a place where thought becomes reality. Only Wesley Crusher notices who is really doing the work, and the dying Traveler needs the crew's focused thoughts to get home.",
+  "plot": "The Enterprise takes aboard Kosinski, a Starfleet propulsion specialist whose formulas promise dramatic gains in engine efficiency, along with his silent assistant. Riker and Chief Engineer Argyle can make no sense of the equations, and Kosinski is arrogant and dismissive, especially of the teenage Wesley, who is watching the tests from an engineering station.\n\nDuring the first test the ship accelerates beyond every known limit and comes to rest in a distant galaxy, millions of light years from home. Kosinski is baffled. Only Wesley saw the assistant phase in and out of normal space at the moment of the jump, and when he tries to tell Riker, he is brushed aside. A second attempt to reverse the flight throws the Enterprise further still, to a region where the crew's thoughts begin to take physical form.\n\nPicard meets the assistant, who calls himself a Traveler. He explains that thought is the basis of reality in this place, that he focuses thought the way a lens focuses light, and that Kosinski's formulas are meaningless without him. He is also dying, exhausted by the effort, and fascinated by Wesley, whose mind grasped his work at a glance. He asks Picard to nurture the boy's gift.\n\nWith the Traveler's last strength and the whole crew concentrating on him and on home, the Enterprise makes the return journey. The Traveler vanishes as they arrive. Picard, remembering the warning not to let Wesley's talent wither, summons the boy to the bridge and makes him an acting ensign on the spot.",
+  "quotes": [
+   {
+    "speaker": "The Traveler",
+    "line": "You do understand, don't you, that thought is the basis of all reality?"
+   },
+   {
+    "speaker": "Wesley Crusher",
+    "line": "That space and time and thought aren't the separate things they appear to be?"
+   },
+   {
+    "speaker": "Data",
+    "line": "Where none have gone before."
+   }
+  ],
+  "trivia": [
+   "Eric Menyuk plays the Traveler, a role he returns to in two later episodes, Remember Me and Journey's End.",
+   "Picard makes Wesley an acting ensign at the end of this episode, which is why Wesley serves on the bridge in later stories.",
+   "The episode's title deliberately echoes the series mission statement, to boldly go where no one has gone before."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Natasha Yar",
+   "Wesley Crusher",
+   "Kosinski",
+   "The Traveler"
+  ],
+  "planets": [],
+  "species": [
+   "Traveler"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "USS Fearless"
+  ],
+  "technology": [
+   "Warp Drive",
+   "Holodeck"
+  ],
+  "locations": [
+   "Main Engineering",
+   "Bridge"
+  ],
+  "arc": [
+   "Wesley's Gift"
+  ],
+  "concepts": [
+   "Thought and Reality",
+   "Mentorship",
+   "Unrecognized Talent"
+  ],
+  "studyQuestions": [
+   "Riker brushes Wesley aside when the boy tries to explain what he saw. What does that cost the ship, and what should a good officer do with an unlikely report?",
+   "The Traveler lets Kosinski take credit for his work for years. Is that humility, exploitation, or both?",
+   "Picard promotes Wesley partly on a dying stranger's recommendation. What evidence in the episode justifies that leap of faith?"
+  ]
+ },
+ {
+  "code": "S01E07",
+  "summary": "Ferrying two feuding delegations, the Anticans and the Selay, the Enterprise passes through a strange energy cloud. A sentient energy being rides the ship's systems from crew member to crew member, kills an engineer, and finally takes over Picard himself.",
+  "plot": "The Enterprise is carrying delegates from Antica and Selay, two species who hate each other and both want Federation membership, to a conference on Parliament. The crew must keep the carnivorous Anticans from treating the reptilian Selay as food while the ship makes a close pass by a peculiar energy cloud for study.\n\nSomething from the cloud comes aboard. It travels through the ship's circuitry and through people, leaving Worf growling and out of control, then Dr Crusher confused and missing time. Assistant Chief Engineer Singh is found dead at his station, killed by an energy surge, and suspicion falls first on sabotage by one of the delegations. Data, deep in a Sherlock Holmes phase, argues the Holmes maxim that whatever remains, however improbable, must be the truth.\n\nThe being passes into the computer and then into Picard as he touches a console. The captain's manner changes completely. He orders the ship back to the cloud, dismisses the concerns of his officers, and sends Riker and Crusher for psychiatric evaluation when they challenge him. Troi senses that two minds now share Picard's body.\n\nAt the cloud, the being explains through Picard that it was torn from its home and only wants to return, merging with Picard to explore the universe as energy. Picard beams himself into the cloud as pure energy, leaving his body behind. Troi senses his pattern still exists, and the crew use the transporter records of his last beam out to rebuild him, restored and with no memory of the union.",
+  "quotes": [
+   {
+    "speaker": "Data",
+    "line": "When other contingencies fail, whatever remains, however improbable, must be the truth."
+   },
+   {
+    "speaker": "William Riker",
+    "line": "We no longer enslave animals for food purposes."
+   },
+   {
+    "speaker": "Data",
+    "line": "Elementary, my dear Riker... sir."
+   }
+  ],
+  "trivia": [
+   "Assistant Chief Engineer Singh, played by Kavi Raz, is the first Enterprise-D crew member to die in the series.",
+   "Data's Sherlock Holmes impersonation in this episode is expanded into a full holodeck story in Elementary, Dear Data in season two.",
+   "The Anticans and Selay were designed as two of the most elaborate alien makeups of the first season, and neither delegation's dispute is resolved on screen."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Natasha Yar",
+   "Wesley Crusher",
+   "Singh",
+   "Ssestar"
+  ],
+  "planets": [
+   "Antica",
+   "Selay",
+   "Parliament"
+  ],
+  "species": [
+   "Antican",
+   "Selay"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Transporter",
+   "Transporter Pattern Buffer"
+  ],
+  "locations": [
+   "Transporter Room",
+   "Main Engineering"
+  ],
+  "arc": [],
+  "concepts": [
+   "Possession and Identity",
+   "First Contact Diplomacy",
+   "The Needs of a Stranger"
+  ],
+  "studyQuestions": [
+   "The energy being kills Singh while trying to get home. Does its desperation change how the crew should judge what it did?",
+   "Riker must decide when his captain's orders stop being orders. What evidence should an officer need before defying a possessed commander?",
+   "Picard is rebuilt from his transporter pattern and remembers nothing. In what sense is the restored man the same person who beamed out?"
+  ]
+ },
+ {
+  "code": "S01E08",
+  "summary": "On Rubicun III, home of the gentle Edo, Wesley Crusher breaks a local rule by accident and is sentenced to death, the Edo punishment for every offence. Picard must save him without violating the Prime Directive, under the eye of the powerful entity the Edo worship as a god.",
+  "plot": "After planting a colony in a nearby system, the Enterprise stops at Rubicun III so the crew can rest. The Edo are a peaceful, affectionate people who report no crime at all, which puzzles the away team until the reason emerges. The Edo maintain order with punishment zones that change without warning, and every offence inside one is punished by immediate execution.\n\nWesley, playing with Edo teenagers, falls into a bed of protected plants and shatters a small greenhouse. Mediators arrive at once and move to inject him with a lethal dose. The away team stops them, but Edo law admits no exceptions and no appeal, and ignorance of the law is no defence. Crusher is frantic, and Picard faces a direct clash between a boy's life and the Prime Directive.\n\nIn orbit, a vast vessel appears, the being the Edo worship as their god. It speaks to Picard, warns him not to interfere with its children, and sends Data into a communion that floods him with its knowledge. The entity knows everything Data knows, including the Prime Directive, and Picard understands it will judge humanity by whether humanity keeps its own rules.\n\nPicard goes down and argues the case on principle rather than force. There can be no justice, he tells the Mediators, so long as laws are absolute, because life itself is an exercise in exceptions. When the entity blocks the transporter to test his resolve, Picard accepts the risk of its wrath and beams Wesley up anyway. The god lets them go, and the Enterprise departs, leaving the Edo to their own law.",
+  "quotes": [
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "There can be no justice so long as laws are absolute. Even life itself is an exercise in exceptions."
+   },
+   {
+    "speaker": "Edo God",
+    "line": "Do not interfere with my children below."
+   },
+   {
+    "speaker": "Data",
+    "line": "They know everything I know, sir."
+   }
+  ],
+  "trivia": [
+   "Justice was the first episode of the series built squarely around the Prime Directive as its central dilemma.",
+   "The Edo were written as a society with a single punishment for every crime, an idea the episode uses to test absolute law against circumstance.",
+   "The entity in orbit is never named in the episode. The Edo call it God, and it refers to the Edo as its children."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Natasha Yar",
+   "Wesley Crusher",
+   "Liator",
+   "Rivan"
+  ],
+  "planets": [
+   "Rubicun III"
+  ],
+  "species": [
+   "Edo"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Transporter",
+   "Lethal Injection"
+  ],
+  "locations": [
+   "Rubicun III"
+  ],
+  "arc": [],
+  "concepts": [
+   "The Prime Directive",
+   "Absolute Law",
+   "Justice and Mercy"
+  ],
+  "studyQuestions": [
+   "Picard breaks the Prime Directive to save Wesley. If the rule can be broken for a crew member's child, what is the rule actually for?",
+   "The Edo system works. There is no crime on Rubicun III. What, if anything, is wrong with a law that succeeds by being absolute?",
+   "Was Picard's argument about exceptions a principled stand, or a clever speech made because the life at stake was one he cared about?"
+  ]
+ },
+ {
+  "code": "S01E09",
+  "summary": "DaiMon Bok, a Ferengi commander, returns Picard's lost ship Stargazer as a gift. Hidden aboard Picard's belongings is a forbidden thought maker device that forces him to relive the Battle of Maxia, where Bok's son died, until he is ready to fire on his own ship.",
+  "plot": "The Enterprise waits three days in the Xendi Sabu system for a Ferengi vessel that requested a meeting. Picard is suffering blinding headaches that Dr Crusher cannot explain. When DaiMon Bok finally appears, he announces a gift for the hero of Maxia: a Constellation class starship the Ferengi found derelict. It is the Stargazer, Picard's first command, lost nine years earlier after a battle he barely survived.\n\nPicard beams over to his old ship and finds it preserved, down to a chest of his belongings in his quarters. Inside the chest sits a glowing sphere. Each time it pulses, his headaches worsen, and he begins to smell smoke and hear the battle again. Meanwhile Data finds a Stargazer log in which Picard appears to confess to an unprovoked attack, and Riker must decide whether to report a forgery he cannot yet prove.\n\nCrusher and Wesley connect Picard's brain scans to low power transmissions coming from the Ferengi ship. Bok is using a thought maker, an illegal device that can reach into a mind. Bok's son commanded the ship Picard destroyed at Maxia, and Bok has spent nine years planning to make Picard relive that battle and die in it, believing the Enterprise is the attacking Ferengi vessel.\n\nPicard, lost in the memory, takes the Stargazer into the Picard Maneuver against the Enterprise. Riker reaches him by hailing him as if from the enemy ship, then talks him back to himself long enough for Picard to destroy the sphere beside him. On the Ferengi ship, Bok's own first officer Kazago relieves him of command, since revenge brought no profit. The Stargazer is towed away to a starbase.",
+  "quotes": [
+   {
+    "speaker": "DaiMon Bok",
+    "line": "It is a gift from us. With which we honor the hero of Maxia."
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "Hello, old friend."
+   },
+   {
+    "speaker": "Beverly Crusher",
+    "line": "It may be true that headaches were once quite common. That was in the days before the brain was charted."
+   }
+  ],
+  "trivia": [
+   "The episode introduces the Picard Maneuver, a warp tactic named for Picard's victory at the Battle of Maxia, which Data counters here with a tractor beam and sensor timing.",
+   "The Stargazer is a Constellation class ship, and its bridge set was a redress of the Enterprise film era bridge set.",
+   "Frank Corsentino returns as Bok in the season seven episode Bloodlines, still pursuing his revenge against Picard."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Natasha Yar",
+   "Wesley Crusher",
+   "DaiMon Bok",
+   "Kazago",
+   "Rata"
+  ],
+  "planets": [],
+  "species": [
+   "Ferengi"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "USS Stargazer"
+  ],
+  "technology": [
+   "Thought Maker",
+   "Tractor Beam"
+  ],
+  "locations": [
+   "Xendi Sabu System",
+   "USS Stargazer Bridge"
+  ],
+  "arc": [
+   "Picard's Past"
+  ],
+  "concepts": [
+   "Revenge",
+   "Memory and Trauma",
+   "Forged Evidence"
+  ],
+  "studyQuestions": [
+   "Riker suspects the Stargazer log is forged but cannot prove it. Should he report his captain to Starfleet anyway, and what does loyalty require here?",
+   "Bok lost his son in a battle Picard did not start. How does the episode separate understanding his grief from excusing his revenge?",
+   "Picard's own memories are turned into a weapon against him. What does the story suggest about how much we should trust what we vividly remember?"
+  ]
+ },
+ {
+  "code": "S01E10",
+  "summary": "Q returns while the Enterprise races to aid a disaster colony, and offers Riker the powers of the Q Continuum. Riker swears he will never use them, breaks under the sight of a dead child, and learns what his friends actually want when he tries to give them their hearts' desires.",
+  "plot": "The Enterprise is hurrying to Quadra Sigma, where a methane explosion has buried colonists, when Q intercepts the ship and demands Picard abandon the rescue for a game. He whisks the bridge crew to a barren plain where they are attacked by uniformed animal soldiers, and sends Yar to a penalty box on the bridge, where she will vanish if the crew loses. Picard wagers with Q that Riker will refuse the Continuum's offer.\n\nTo save Worf and Wesley, who are killed in the fighting, Riker accepts the power of the Q and restores them, then sends everyone home. He is exhilarated and ashamed at once, and promises Picard he will never use the power again. At Quadra Sigma the rescue teams find a dead child in the rubble, and Riker, who could undo it with a thought, keeps his promise and hates himself for it.\n\nThe power begins to change him. He speaks to the crew as if from a great height, and Picard, guided by Q's wager, lets him try to use the gift for good. Riker grants each friend their deepest wish. Wesley becomes a grown man of twenty five, Geordi gains natural sight, and Worf is offered a Klingon mate.\n\nOne by one they refuse. Geordi hands back his sight because he wants to see as himself, Wesley wants to grow up in his own time, and Worf rejects a manufactured companion. Riker sees that the wishes were about his own need to give, not their needs, and he renounces the power completely. Q is recalled by the Continuum in disgrace, having lost his wager, and the Enterprise resumes its course.",
+  "quotes": [
+   {
+    "speaker": "William Riker",
+    "line": "I could have saved that child."
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "We're growing. Something about us compels us to learn, explore."
+   },
+   {
+    "speaker": "Q",
+    "line": "The redoubtable Commander Riker, whom I noticed before."
+   }
+  ],
+  "trivia": [
+   "The story credit for this episode went to Maurice Hurley under the pseudonym C. J. Holland, a pen name he also used on Hide and Q's predecessor in the writing credits of Encounter at Farpoint.",
+   "John de Lancie's second appearance as Q establishes the pattern of Q singling out one officer for a personal test, here Riker rather than Picard.",
+   "The wishes scene gives Geordi natural eyesight for the only time in the series run, an effect achieved by removing LeVar Burton's VISOR."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Natasha Yar",
+   "Wesley Crusher",
+   "Q"
+  ],
+  "planets": [
+   "Quadra Sigma III"
+  ],
+  "species": [
+   "Q"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Holodeck"
+  ],
+  "locations": [
+   "Quadra Sigma III"
+  ],
+  "arc": [
+   "Q's Trials"
+  ],
+  "concepts": [
+   "Absolute Power",
+   "Keeping a Promise",
+   "Knowing What Others Want"
+  ],
+  "studyQuestions": [
+   "Riker keeps his promise and lets a child stay dead. Was the promise worth that price, and who was the promise really protecting?",
+   "Each officer refuses a wish that seems purely good. What do their refusals show about the difference between wanting something and wanting to be given it?",
+   "Picard gambles on Riker's character in a wager with Q. Is it right for a captain to stake so much on one officer's self control?"
+  ]
+ },
+ {
+  "code": "S01E11",
+  "summary": "The Enterprise calls at Haven, a world famed for healing, where Deanna Troi's arranged marriage to Wyatt Miller is suddenly due to be honoured. Her mother Lwaxana arrives in full splendour, Wyatt dreams of another woman, and a plague ship approaches the planet.",
+  "plot": "The Enterprise arrives at Haven, a beautiful world said to heal broken hearts, and a strange message box delivers wedding gifts to Troi. Her mother Lwaxana and the Miller family are coming to collect on an old promise. Troi was genetically bonded as a child to Wyatt Miller, the son of her father's closest friend, and the marriage is now to go ahead, which means she must leave Starfleet and Riker behind.\n\nThe Millers beam aboard, followed by Lwaxana Troi, daughter of the Fifth House and holder of the Sacred Chalice of Rixx, with her silent valet Mr Homn and a talent for saying exactly what everyone is thinking. The two families clash over the ceremony at once, Lwaxana insisting on Betazoid tradition, including a nude wedding, while the Millers recoil. Underneath the comedy, Wyatt confesses a problem. All his life he has dreamed of a woman he believes is his true partner, and she is not Deanna.\n\nA Tarellian ship is detected approaching Haven. The Tarellians were thought extinct, wiped out by their own engineered plague, and Haven demands the Enterprise destroy the vessel before it can bring the disease down on the planet. Picard will not fire on a ship of sick refugees without attempting contact.\n\nWhen contact is made, the woman from Wyatt's dreams is aboard the plague ship, calling to him as he has called to her. Wyatt, a doctor, beams over with medical supplies, knowing he can never return without risking Haven and the Enterprise. The wedding is off, both families are released from the old promise, and Lwaxana departs with a parting observation about the captain's thoughts.",
+  "quotes": [
+   {
+    "speaker": "Lwaxana Troi",
+    "line": "I am Lwaxana Troi. Daughter of the Fifth House, Holder of the Sacred Chalice of Rixx, Heir to the Holy Rings of Betazed."
+   },
+   {
+    "speaker": "Data",
+    "line": "Please continue the petty bickering."
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "Such a beautiful world. Legends say it has been known to mend souls and heal broken hearts."
+   }
+  ],
+  "trivia": [
+   "Haven is the first appearance of Lwaxana Troi, played by Majel Barrett, who also voiced the ship's computer throughout the series.",
+   "Mr Homn, Lwaxana's towering and almost silent valet, also makes his first appearance here, played by Carel Struycken.",
+   "Wyatt Miller was played by Robert Knepper, and the Tarellian plague ship storyline was carried in the background of the wedding plot rather than resolved by battle."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Natasha Yar",
+   "Wesley Crusher",
+   "Lwaxana Troi",
+   "Wyatt Miller",
+   "Steven Miller",
+   "Victoria Miller",
+   "Mr. Homn"
+  ],
+  "planets": [
+   "Haven",
+   "Betazed"
+  ],
+  "species": [
+   "Betazoid",
+   "Tarellian"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "Tarellian Plague Ship"
+  ],
+  "technology": [
+   "Transporter"
+  ],
+  "locations": [
+   "Haven",
+   "Ten Forward"
+  ],
+  "arc": [
+   "Troi Family"
+  ],
+  "concepts": [
+   "Arranged Marriage",
+   "Duty to Family",
+   "Quarantine and Compassion"
+  ],
+  "studyQuestions": [
+   "Troi is prepared to give up her career for a promise her parents made when she was a child. What do adult children owe to promises made on their behalf?",
+   "Wyatt beams to the plague ship knowing he cannot come back. Is his choice romantic, professional duty, or an escape from a marriage he did not want?",
+   "Picard refuses to destroy the Tarellian ship on Haven's demand. How should a captain balance a host world's safety against the lives of the sick approaching it?"
+  ]
+ },
+ {
+  "code": "S01E12",
+  "summary": "Picard escapes the strain of rehearsing an exacting Jaradan greeting by trying the new holodeck's Dixon Hill detective program. A Jaradan probe scrambles the ship, the holodeck safeties fail, and Picard, Data and Crusher are trapped with gangsters whose bullets can now kill.",
+  "plot": "The Enterprise is two days from a rendezvous with the Jarada, an insectoid species obsessed with protocol, who demand a greeting in their own language delivered perfectly by the captain himself. Picard drills the tongue twisting formula for hours until Troi orders him to rest. The upgraded holodeck has a program he has loved since boyhood, Dixon Hill, a 1940s San Francisco private detective, and Picard steps into the rain slick streets in character.\n\nAs Hill, Picard takes a case from Jessica Bradley, who fears the gangster Cyrus Redblock wants her dead over an object he believes she holds. Data joins him, delighted with period slang, and ship's historian Whalen and Dr Crusher follow in costume. Then a Jaradan probe scans the Enterprise, systems glitch across the ship, and inside the holodeck the exits vanish and the safeties fail.\n\nRedblock and his henchman Leech become genuinely dangerous. Whalen is shot and begins bleeding out with no way to reach sickbay, and Picard must keep playing Hill while negotiating with men who think he is a rival thief. Outside, Wesley and Geordi work through the damaged holodeck controls, afraid that switching the program off could erase the people inside it.\n\nControl is restored at last and the doors open. Redblock and Leech step out into the corridor and dissolve as they leave the holodeck's range, with Leech's companion McNary, a policeman who has glimpsed the truth about his world, choosing to stay behind in his own reality. Whalen is rushed to sickbay and survives. Picard then delivers the Jaradan greeting flawlessly, and the Jarada declare that a new day dawns between their peoples.",
+  "quotes": [
+   {
+    "speaker": "McNary",
+    "line": "So... this is the big good-bye."
+   },
+   {
+    "speaker": "Data",
+    "line": "It was raining in the city by the Bay, a hard rain."
+   },
+   {
+    "speaker": "Cyrus Redblock",
+    "line": "One look at you, sir, is proof that nothing is impossible."
+   }
+  ],
+  "trivia": [
+   "The Big Goodbye won a Peabody Award, the first episode of a syndicated drama series to receive that honour.",
+   "It is the first holodeck centred episode of the series and introduces Picard's Dixon Hill program, which returns in later episodes and in Star Trek: First Contact.",
+   "The Jaradan greeting Picard performs at the end was written as a long string of alien sounds that Patrick Stewart had to deliver exactly, mirroring Picard's own rehearsal problem."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Natasha Yar",
+   "Wesley Crusher",
+   "Cyrus Redblock",
+   "Felix Leech",
+   "Jessica Bradley",
+   "McNary",
+   "Dan Bell",
+   "Whalen"
+  ],
+  "planets": [
+   "Torona IV"
+  ],
+  "species": [
+   "Jaradan"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Holodeck",
+   "Holodeck Safeties"
+  ],
+  "locations": [
+   "Holodeck",
+   "San Francisco 1941"
+  ],
+  "arc": [
+   "Dixon Hill"
+  ],
+  "concepts": [
+   "Simulated Reality",
+   "Play and Identity",
+   "When Fiction Turns Real"
+  ],
+  "studyQuestions": [
+   "McNary begins to understand his world is artificial and chooses to stay in it. If a simulated person can reason and choose, what does the crew owe him?",
+   "Picard treats the Dixon Hill program as harmless rest until it turns lethal. Where should the line sit between recreation and a tool too dangerous to relax with?",
+   "Redblock dissolves the moment he leaves the holodeck. Was anything lost when he ceased to exist, and does the episode treat his end as a death?"
+  ]
+ },
+ {
+  "code": "S01E13",
+  "summary": "On Omicron Theta, the dead colony world where Data was found, the crew discovers a second Soong android in pieces: Data's brother Lore. Reassembled, Lore is charming, emotional and dangerous, and he summons the Crystalline Entity that destroyed the colony.",
+  "plot": "The Enterprise visits Omicron Theta, the farming colony wiped out years earlier by an unknown attacker, where a landing party found the android Data among the ruins. Data carries the memories of the 411 colonists inside him, placed there by Dr Noonien Soong before the end. In Soong's hidden laboratory the away team finds a second android in pieces, nearly identical to Data but for a few design differences.\n\nThe parts are brought aboard and assembled. The android wakes, calls himself Lore, and explains that he was built first, with full emotions, and that the colonists grew afraid of his perfection and begged Soong to make a simpler, less human model. Data, he says, was the result. Lore is warm and witty where Data is flat, and much of the crew is charmed, while Wesley notices the new android using contractions Data cannot manage.\n\nWesley's warnings are brushed aside, most sharply by Picard and Crusher, who both tell him to shut up when he presses the point. Lore shuts Data down with his hidden off switch, takes his brother's place in uniform, and contacts the Crystalline Entity, the vast spaceborne predator that killed the colonists, offering it the Enterprise as a meal in exchange for partnership.\n\nCrusher finally listens to Wesley and revives the real Data. The brothers fight in the cargo bay as Lore prepares to beam a tree out as a demonstration for the Entity, and Data turns the trick on him, beaming Lore into space instead. The Entity withdraws. Picard, told how often Wesley was silenced, apologises by implication and asks that the boy's alerts be heard in future.",
+  "quotes": [
+   {
+    "speaker": "Data",
+    "line": "If you had an off switch, Doctor, would you not keep it a secret?"
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "Shut up, Wesley!"
+   },
+   {
+    "speaker": "Data",
+    "line": "How sad, dear brother. You make me wish I were an only child."
+   }
+  ],
+  "trivia": [
+   "Brent Spiner plays both Data and Lore, often in the same scene, using split screen and a double for over the shoulder shots.",
+   "The episode introduces both Lore and the Crystalline Entity. Lore returns in Brothers and the two part Descent, and the Entity returns in Silicon Avatar.",
+   "Picard's line telling Wesley to shut up became one of the most quoted jokes of the first season, and the episode itself frames it as a mistake the adults must answer for."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Natasha Yar",
+   "Wesley Crusher",
+   "Lore"
+  ],
+  "planets": [
+   "Omicron Theta"
+  ],
+  "species": [
+   "Crystalline Entity"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Positronic Brain",
+   "Off Switch",
+   "Transporter"
+  ],
+  "locations": [
+   "Omicron Theta",
+   "Cargo Bay"
+  ],
+  "arc": [
+   "Data's Search for Humanity",
+   "Lore and the Crystalline Entity"
+  ],
+  "concepts": [
+   "Sibling Rivalry",
+   "Being Believed",
+   "Emotion and Morality"
+  ],
+  "studyQuestions": [
+   "Wesley is right about Lore from the start and is repeatedly silenced. What failed in the crew's judgment, his age, his record, or their wish to like Lore?",
+   "Lore argues he was dismantled for being too human. If his account is true, what did Soong owe his first creation?",
+   "Data beams Lore into space rather than capturing him. Was that the only option, and does Data's lack of emotion make the act easier or harder to judge?"
+  ]
+ }
+]

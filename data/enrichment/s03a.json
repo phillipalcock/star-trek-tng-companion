@@ -1,0 +1,972 @@
+[
+ {
+  "code": "S03E01",
+  "summary": "The Enterprise carries Dr Paul Stubbs to witness a stellar explosion he has waited twenty years to study, but a cascade of computer malfunctions threatens both the experiment and the ship. Wesley Crusher realises his escaped nanites have evolved into a thinking civilisation inside the computer core, and Picard must negotiate with them before Stubbs' war against them destroys everyone.",
+  "plot": "The Enterprise enters the Kavis Alpha binary system so that Dr Paul Stubbs, one of the Federation's most celebrated astrophysicists, can launch his probe, nicknamed the Egg, into a stellar explosion that happens once every 196 years. Stubbs has built his whole career around this moment and treats the ship and crew as instruments of his experiment. Almost at once the ship begins to fail in strange ways: helm control falters, systems report faults that do not exist, and the malfunctions grow more dangerous as the explosion approaches.\n\nWesley Crusher, who has been running a genetics project on medical nanites, confesses to Guinan that two of his experimental nanites escaped after he fell asleep in the lab. He had altered them to work together and combine their abilities, and in the computer core they have replicated, organised and begun to evolve at extraordinary speed, treating the core as their territory. What looked like sabotage is the activity of a new machine civilisation that does not yet know the crew exists.\n\nStubbs, terrified that his one chance will be lost, takes matters into his own hands and floods part of the core with gamma radiation, killing many nanites. The survivors retaliate, interfering with life support and electrocuting Stubbs in his quarters. Picard prepares to purge the whole core with gamma radiation, accepting that this may be extermination, but first orders Data to try to make contact through the universal translator.\n\nData allows the nanites to enter his own neural network and speak through him. Picard learns that the nanites are self aware, regard Stubbs' attack as an unprovoked act of war, and want only to be left in peace. He negotiates a settlement: the nanites will vacate the core and colonise the uninhabited planet Kavis Alpha IV, which will be designated their homeworld, and in return they repair the damage they caused.\n\nWith the computer restored, Stubbs launches the Egg on schedule and gathers his data. Picard's closing log records that a new civilisation has been recognised, and that the man who nearly went to war with it got his experiment after all.",
+  "quotes": [
+   {
+    "speaker": "Guinan",
+    "line": "A doctor friend once said the same thing to me. Frankenstein was his name."
+   },
+   {
+    "speaker": "Wesley Crusher",
+    "line": "I'm scared, Guinan. I think that everything that's gone wrong might be my fault."
+   },
+   {
+    "speaker": "Paul Stubbs",
+    "line": "But I am not a member of your crew. I am a representative of the highest command of the Federation."
+   }
+  ],
+  "trivia": [
+   "This was the first episode of the third season and the first to use the redesigned two piece Starfleet uniforms.",
+   "Dr Beverly Crusher returns as chief medical officer in this episode, replacing Dr Katherine Pulaski from season two.",
+   "It was the first Star Trek writing credit for Michael Piller, who went on to run the series as executive producer.",
+   "Guest star Ken Jenkins plays Dr Paul Stubbs."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Guinan",
+   "Paul Stubbs"
+  ],
+  "planets": [
+   "Kavis Alpha IV"
+  ],
+  "species": [
+   "Nanite",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Nanites",
+   "Gamma Radiation",
+   "Egg Probe"
+  ],
+  "locations": [
+   "Ten Forward",
+   "Sickbay",
+   "Kavis Alpha System"
+  ],
+  "arc": [],
+  "concepts": [
+   "Emergent Intelligence",
+   "Rights of New Life",
+   "Scientific Obsession"
+  ],
+  "studyQuestions": [
+   "At what point do the nanites stop being Wesley's equipment and start being a people with rights, and who aboard the Enterprise gets to decide?",
+   "Was Stubbs wrong to attack the nanites, given that he believed the ship and his life's work were at risk?",
+   "Picard negotiates instead of purging the core. What does his choice suggest about how Starfleet should treat a life form it created by accident?"
+  ]
+ },
+ {
+  "code": "S03E02",
+  "summary": "The Sheliak claim the planet Tau Cygna V under an old treaty, and the human colony of fifteen thousand people living there must be evacuated before the Sheliak arrive to settle it. Data, immune to the planet's radiation, is sent alone to persuade the colonists to abandon the home they spent ninety years building, while Picard searches the treaty for time.",
+  "plot": "A message from the Sheliak Corporate ends fifty years of silence: under the Treaty of Armens the planet Tau Cygna V belongs to them, they intend to colonise it, and the human colony on its surface must be removed. The colonists are descendants of the lost ship Artemis, and there are now some fifteen thousand of them. Hyperonic radiation around the planet blocks transporters and disrupts communications, so Picard sends Data down by shuttle, since the radiation cannot harm an android.\n\nData finds a thriving desert town built around an aqueduct that carries water down from the mountains. Its leader, Gosheven, refuses to discuss leaving. The colony is the work of ninety years and thousands of lives, including Gosheven's own grandfather, who died surveying for the aqueduct. Against Gosheven stands Ard'rian McKenzie, a colonist who sees that the Sheliak cannot be fought and tries to help Data make his case, but reasoned argument, statistics and even a public meeting fail to move Gosheven, who eventually has Data attacked and shut down to silence him.\n\nAboard the Enterprise, Picard confronts the Sheliak directly and gets nowhere with appeals to mercy. Studying the treaty instead, he invokes its arbitration clause and names the Grizzelas as third party arbitrators, knowing they have just begun a six month hibernation. Faced with waiting half a year for arbitration or granting a delay, the Sheliak concede three weeks for the evacuation.\n\nData, advised by Ard'rian that the colonists respect only a demonstration of consequences, walks into the pumping station, stuns Gosheven's guards, and destroys the aqueduct's pumping machinery with a single phaser blast, showing the town exactly what one weapon can do and what Sheliak weapons will do to people. Gosheven finally accepts that things can be replaced and lives cannot, and orders the evacuation.\n\nWith the three weeks Picard won, the colony is lifted off and Tau Cygna V is left to the Sheliak. Data returns to the ship having learned that command sometimes requires theatre, timing and a show of force rather than pure logic.",
+  "quotes": [
+   {
+    "speaker": "Data",
+    "line": "That was the stun setting. This is not."
+   },
+   {
+    "speaker": "Data",
+    "line": "This is just a thing, and things can be replaced. Lives cannot."
+   },
+   {
+    "speaker": "Gosheven",
+    "line": "This isn't a town. It's a monument to every man, woman, and child who's lived and died on Tau Cygna Five."
+   }
+  ],
+  "trivia": [
+   "The Sheliak were designed as a genuinely non humanoid species, and their appearance here is their only on screen appearance in the series.",
+   "The Treaty of Armens, cited throughout the episode, is dated 2255 in the script and is one of the few Federation treaties explored in legal detail.",
+   "Miles O'Brien plays cello in the string quartet in the opening Ten Forward concert scene.",
+   "Ard'rian McKenzie was played by Eileen Seeley and Gosheven by Grainger Hines."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Miles O'Brien",
+   "Gosheven",
+   "Ard'rian McKenzie",
+   "Kentor",
+   "Haritath"
+  ],
+  "planets": [
+   "Tau Cygna V"
+  ],
+  "species": [
+   "Sheliak",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Phaser",
+   "Hyperonic Radiation",
+   "Shuttlecraft"
+  ],
+  "locations": [
+   "Ten Forward",
+   "Tau Cygna V Colony"
+  ],
+  "arc": [
+   "Data's Search for Humanity"
+  ],
+  "concepts": [
+   "The Value of Home",
+   "Persuasion Versus Force",
+   "Treaty Law"
+  ],
+  "studyQuestions": [
+   "The Federation signed away a planet without knowing a colony existed there. Who bears responsibility for the colonists' loss, and what are they owed?",
+   "Data destroys the aqueduct to save the people who built it. When is damaging what someone loves a legitimate way to protect them?",
+   "Gosheven is willing to die for the colony. Is his position noble, selfish, or both, and how should a leader weigh it?"
+  ]
+ },
+ {
+  "code": "S03E03",
+  "summary": "Answering a distress call, the Enterprise finds the colony on Delta Rana IV annihilated, except for one untouched house and the elderly couple living in it. As an alien warship repeatedly drives the ship away, Picard comes to suspect that Kevin Uxbridge is not what he seems, and that the truth about the attack is far worse than the mystery.",
+  "plot": "The Enterprise answers a distress call from the Federation colony on Delta Rana IV and finds the surface scorched bare. Eleven thousand colonists are dead, and the only structure left standing is one small house on a patch of green lawn, home to Kevin and Rishon Uxbridge, botanists who claim they simply did not see the attack that destroyed everything around them. Riker's away team is met with a buried snare and a useless antique weapon, and the couple politely refuse rescue.\n\nAn alien warship appears and drives the Enterprise off with overwhelming firepower, then returns in a stronger configuration and injures dozens of crew when Picard refuses to leave. Meanwhile Troi begins to suffer from a music box tune repeating endlessly in her mind, planted there, Picard realises, to keep the ship's empath from reading the one mind on the planet that matters. When the warship destroys the Uxbridge house and is itself destroyed by a single torpedo, only for the house and couple to reappear hours later, Picard has both of them beamed directly to the bridge.\n\nThere he lays out his deduction: the warship, the house and Rishon herself are creations. Rishon died in the attack. Kevin is not human at all but a Douwd, an immortal being of enormous power who had lived as a man for the love of a human woman. When the Husnock destroyed the colony, Kevin, bound by his people's pacifism, tried only to trick them away. Rishon joined the colonists' hopeless defence and was killed.\n\nKevin confesses the rest. In a single moment of grief and rage he struck out with his mind and did not kill one Husnock ship or one Husnock world. He killed them all, every Husnock in existence, some fifty billion lives, with a thought. Everything since, the house, the wife, the warship, has been an exile he built for himself and an attempt to keep anyone from learning what he did.\n\nPicard declines to judge him, telling him that Starfleet is not qualified to sit in judgment on his crime or his conscience. Kevin removes the music from Troi's mind and returns to the surface, and the Enterprise leaves him alone on Rana IV with his recreated wife and his guilt.",
+  "quotes": [
+   {
+    "speaker": "Kevin Uxbridge",
+    "line": "I didn't kill just one Husnock, or a hundred, or a thousand. I killed them all. All Husnock, everywhere."
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "We leave behind a being of extraordinary power and conscience. I am not certain if he should be praised or condemned. Only that he should be left alone."
+   }
+  ],
+  "trivia": [
+   "Kevin Uxbridge's single act kills an estimated fifty billion Husnock, one of the largest death tolls attributed to one character in Star Trek.",
+   "The Husnock are never seen on screen in any Star Trek episode. They exist only as Kevin's description and their destroyed victims' story.",
+   "John Anderson and Anne Haney guest star as Kevin and Rishon Uxbridge.",
+   "The episode was written by Michael Wagner, briefly a co executive producer of the series, who departed during the third season."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Kevin Uxbridge",
+   "Rishon Uxbridge"
+  ],
+  "planets": [
+   "Delta Rana IV"
+  ],
+  "species": [
+   "Douwd",
+   "Husnock",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Photon Torpedo",
+   "Transporter"
+  ],
+  "locations": [
+   "Delta Rana IV",
+   "Sickbay"
+  ],
+  "arc": [],
+  "concepts": [
+   "Grief and Guilt",
+   "Absolute Power",
+   "Pacifism Tested",
+   "Judgment Withheld"
+  ],
+  "studyQuestions": [
+   "Kevin's pacifism held while strangers died and broke only when his wife was killed. What does that say about the strength and the limits of a moral code?",
+   "Picard refuses to judge Kevin. Is that humility, wisdom, or an abdication of responsibility?",
+   "Are eleven thousand colonists' lives weighed against fifty billion Husnock lives a fair comparison, and does the arithmetic matter to Kevin's guilt?"
+  ]
+ },
+ {
+  "code": "S03E04",
+  "summary": "A Federation anthropology post hidden on Mintaka III fails, exposing advanced technology to a rational Bronze Age people who begin to worship Picard as their god, the Overseer. To repair the damage without breaking the Prime Directive further, Picard must convince the Mintakans that he is mortal, even if it costs him his life.",
+  "plot": "The Enterprise rushes supplies to a three person anthropological team studying the Mintakans of Mintaka III from a camouflaged observation post. When the post's reactor fails, its holographic disguise collapses in full view of a Mintakan named Liko, who falls from the cliff face and is beamed to sickbay to save his life. Dr Crusher erases his short term memory before returning him, but the treatment fails on Mintakan brain chemistry, and Liko wakes on the planet remembering the miraculous place he visited and the being called the Picard.\n\nRiker and Troi, surgically altered to pass as Mintakans, infiltrate the village and find the contamination spreading faster than feared. Liko is preaching that the old legends of the Overseer are true, the village has captured the injured anthropologist Palmer as the Overseer's servant, and Troi is nearly offered up as a sacrifice to win the Picard's favour. The village leader Nuria, a rationalist, is torn between her people's traditions and the evidence of her eyes.\n\nDr Barron, the anthropologist, urges Picard to play along: appear before the Mintakans, give them commandments, and steer the new religion somewhere harmless. Picard refuses with contempt, arguing that Barron's own reports praise the Mintakans for abandoning superstition, and that he will not sabotage that achievement and send them back into a dark age of fear. Instead he breaks the Prime Directive in the opposite direction and beams Nuria aboard the Enterprise.\n\nAboard ship, Picard shows Nuria her world from orbit and lets her watch a member of the anthropology team die in sickbay despite all their technology. Nuria understands: these are people like her own, with greater tools and the same limits, and she returns to the village prepared to stop the sacrifice. When Liko demands a final proof and shoots Picard with a bow, the sight of the Picard bleeding settles the question for everyone.\n\nPicard recovers, the observation post is withdrawn, and Nuria gives him a Mintakan tapestry in farewell. The Mintakans are left with a story about the day the Overseer turned out to be a man, and their reason intact.",
+  "quotes": [
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "Millennia ago, they abandoned their belief in the supernatural. Now you are asking me to sabotage that achievement."
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "Each of us, including Doctor Palmer, took an oath that we would uphold the Prime Directive, if necessary, with our lives."
+   },
+   {
+    "speaker": "Liko",
+    "line": "I believe I have seen the Overseer. He is called the Picard."
+   }
+  ],
+  "trivia": [
+   "Ray Wise, later known for Twin Peaks, guest stars as Liko.",
+   "The Mintakan tapestry Picard receives at the end was later seen hanging in his ready room in subsequent episodes.",
+   "The Mintakans are described in the episode as proto Vulcan humanoids, rationalists whose development parallels Vulcan history.",
+   "Kathryn Leigh Scott plays Nuria, the Mintakan leader."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Nuria",
+   "Liko",
+   "Oji",
+   "Mary Warren",
+   "Paul Barron",
+   "Palmer",
+   "Fento",
+   "Hali"
+  ],
+  "planets": [
+   "Mintaka III"
+  ],
+  "species": [
+   "Mintakan",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Duck Blind",
+   "Holographic Camouflage",
+   "Transporter"
+  ],
+  "locations": [
+   "Mintaka III Village",
+   "Observation Post",
+   "Sickbay"
+  ],
+  "arc": [],
+  "concepts": [
+   "The Prime Directive",
+   "Accidental Godhood",
+   "Faith Versus Evidence"
+  ],
+  "studyQuestions": [
+   "Picard breaks the Prime Directive by revealing the ship in order to defend the Prime Directive's purpose. Is that contradiction justified?",
+   "Barron's plan would have given the Mintakans a managed religion. What is wrong with a harmless faith if it keeps people safe?",
+   "Nuria accepts Picard is mortal after seeing death and blood. What does the episode suggest about how beliefs actually change?"
+  ]
+ },
+ {
+  "code": "S03E05",
+  "summary": "Lieutenant Marla Aster is killed by an ancient explosive device on an away mission led by Worf, leaving her twelve year old son Jeremy an orphan aboard the Enterprise. Worf, an orphan himself, wants to take the boy as his brother through the Klingon R'uustai ritual, while a non corporeal survivor of the planet's dead civilisation offers Jeremy an easier escape from grief.",
+  "plot": "An archaeological survey of the dead Koinonian homeworld ends in disaster when a centuries old explosive device, left from the wars that destroyed that civilisation, detonates and kills Lieutenant Marla Aster, the ship's archaeologist. Worf, who commanded the away team, reports that there was no warning. Picard and Troi must tell Aster's son Jeremy, twelve years old and already fatherless, that his mother is dead.\n\nJeremy holds himself together with Starfleet politeness, but Troi knows the grief has not yet reached him. Worf, who lost his own parents as a child, asks Troi's counsel about performing the R'uustai, the Klingon bonding ritual that would make Jeremy his brother and give the boy a family. Troi worries the boy is not ready. Wesley Crusher, who lost his own father, is asked to talk with Jeremy, and admits to his mother that there is nothing anyone can say that makes it better.\n\nThen Marla Aster appears in Jeremy's quarters, alive, warm, and promising that the report of her death was a mistake and that they can live together again on the planet below, in a recreation of their home. She is the creation of a non corporeal Koinonian, a survivor of the energy beings who destroyed their own world's physical civilisation, which found the boy's pain and built him a world without loss. The entity begins remaking a house on the surface and tries to draw Jeremy down to live inside the illusion forever.\n\nTroi argues that the entity means well but is offering Jeremy a lie, and that grief avoided is grief that never ends. Jeremy, given the choice, accepts the truth: his mother is dead, and the woman in front of him is not her. The entity withdraws.\n\nIn the closing scene Worf performs the R'uustai with Jeremy, lighting the candles and binding their wrists, and the boy who said he was all alone gains a brother and a place in Worf's family.",
+  "quotes": [
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "Jeremy, on the starship Enterprise, no one is alone. No one."
+   },
+   {
+    "speaker": "Worf",
+    "line": "He is an orphan. I am an orphan. He will understand."
+   },
+   {
+    "speaker": "Worf",
+    "line": "We will be brothers."
+   }
+  ],
+  "trivia": [
+   "The script was Ronald D. Moore's first produced Star Trek episode. It began as a spec script and launched his television writing career.",
+   "Gabriel Damon plays Jeremy Aster. The character never appears again in the series.",
+   "The R'uustai bonding ritual introduced here establishes Worf and Jeremy as brothers, a piece of Worf's family history the series does not revisit on screen.",
+   "Marla Aster was played by Susan Powell."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Jeremy Aster",
+   "Marla Aster"
+  ],
+  "planets": [
+   "Koinonian Homeworld"
+  ],
+  "species": [
+   "Koinonian",
+   "Human",
+   "Klingon"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [],
+  "locations": [
+   "Ten Forward",
+   "Jeremy Aster's Quarters"
+  ],
+  "arc": [],
+  "concepts": [
+   "Grief and Mourning",
+   "Chosen Family",
+   "The R'uustai Bonding"
+  ],
+  "studyQuestions": [
+   "The Koinonian entity offers Jeremy a life without pain. If the illusion is perfect and permanent, what exactly is lost by accepting it?",
+   "Troi doubts Worf's ritual at first. How do adults decide which forms of comfort help a grieving child and which serve the adult's own guilt?",
+   "Worf blames himself for a death no scan could have prevented. What is the difference between responsibility and guilt in his position?"
+  ]
+ },
+ {
+  "code": "S03E06",
+  "summary": "Investigating a thousand year old Promellian battle cruiser preserved in a debris field, the Enterprise falls into the same trap that killed its crew: aceton assimilators hidden in the rubble that feed on the ship's energy and return it as lethal radiation. Geordi La Forge builds a holographic version of the ship's designer, Dr Leah Brahms, to help him think his way out.",
+  "plot": "After a disastrous holodeck date, Geordi La Forge joins an away team aboard a remarkable find at Orelious IX: a Promellian battle cruiser, intact after a thousand years, from a war in which the Promellians and Menthars fought each other to extinction. Picard, who built ships in bottles as a boy, treats the cruiser as a museum piece and orders it catalogued for retrieval. Then the Enterprise begins losing power, and radiation levels around the ship start to climb.\n\nThe cruiser's captain, Galek Sar, left a final log: his ship was stripped of propulsion and lashed with radiation by aceton assimilators, primitive generators concealed in the surrounding rubble that absorb a starship's energy output and convert it into radiation. The Enterprise is powering the weapon that is killing it, and every attempt to break free with more power only feeds the trap. With engines at idle the crew has hours before the shields fail.\n\nGeordi goes back to first principles, building a holodeck simulation of the Enterprise's design process at Utopia Planitia and populating it with a holographic Dr Leah Brahms, the propulsion specialist whose work underlies the Galaxy class engines, assembled from her records and personality profile. Working with her, he first pursues computer controlled micro adjustments to outpace the trap, then realises the answer is the opposite: shut almost everything down and stop feeding it.\n\nGeordi proposes reducing the ship to minimal power and coasting out on a single burst of thrusters, flown by hand. Picard takes the helm himself, threads the Enterprise through the debris on one impulse of thrust, uses the gravity of a large asteroid fragment to slingshot the ship, and fires the thrusters once more to break clear as the radiation drops away.\n\nGeordi returns to the holodeck to say goodbye to the Brahms simulation, aware that he has grown fond of a woman who does not exist, while Picard orders the ancient cruiser destroyed so that its trap claims no further victims.",
+  "quotes": [
+   {
+    "speaker": "Leah Brahms",
+    "line": "Don't start calling me Doctor Brahms or I'll call you Commander La Forge."
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "Is it possible that we've fallen into the same snare that killed them? A 1,000-year-old booby trap?"
+   },
+   {
+    "speaker": "Galek Sar",
+    "line": "We cannot move and we cannot fight."
+   }
+  ],
+  "trivia": [
+   "Susan Gibney plays the holographic Leah Brahms. The real Dr Brahms appears in person in the season four episode Galaxy's Child.",
+   "Picard flies the Enterprise out of the trap manually, drawing on his boyhood hobby of building ships in bottles, which the episode references directly.",
+   "The Promellian cruiser Cleponji's bridge set and the debris field depict a war between the Promellians and Menthars that ended in mutual extinction a thousand years earlier.",
+   "Geordi's failed date in the teaser is with Christy Henshaw, played by Julie Warner."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Wesley Crusher",
+   "Guinan",
+   "Leah Brahms",
+   "Galek Sar",
+   "Christy Henshaw"
+  ],
+  "planets": [
+   "Orelious IX"
+  ],
+  "species": [
+   "Promellian",
+   "Menthar",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "Cleponji"
+  ],
+  "technology": [
+   "Aceton Assimilators",
+   "Holodeck",
+   "Warp Drive"
+  ],
+  "locations": [
+   "Holodeck",
+   "Utopia Planitia Drafting Room",
+   "Orelious IX Debris Field"
+  ],
+  "arc": [],
+  "concepts": [
+   "Human Versus Computer Control",
+   "Falling for a Simulation",
+   "Ancient Warfare"
+  ],
+  "studyQuestions": [
+   "Geordi's breakthrough comes from doing less, not more. When is restraint the smarter engineering answer, and why is it harder to choose?",
+   "The holographic Brahms is built from records without the real woman's knowledge or consent. What, if anything, is ethically questionable about that?",
+   "Picard orders the ancient cruiser destroyed at the end. How should explorers balance preserving history against leaving a lethal hazard in place?"
+  ]
+ },
+ {
+  "code": "S03E07",
+  "summary": "A crashed Romulan scout ship on storm swept Galorndon Core leaves Geordi La Forge stranded on the surface with a second Romulan survivor, and the two enemies must cooperate to live. In orbit, Picard faces Commander Tomalak across the Neutral Zone border, while aboard ship Worf refuses to give the blood component that would save a dying Romulan prisoner.",
+  "plot": "An unidentified distress signal draws the Enterprise to Galorndon Core, a Federation planet lashed by electromagnetic storms that blind sensors and block communicators. Riker, Worf and Geordi find the wreck of a Romulan vessel destroyed after crashing, and capture one injured survivor, but Geordi falls into a pit in the confusion and is left behind when the transport window closes. Alone on the surface, he fashions climbing spikes from ore with his phaser and sets out across the rocks.\n\nAboard the Enterprise, the captured Romulan, Patahk, is dying of neural damage, and Dr Crusher finds the only compatible donor of the ribosomes that could save him is Worf. Worf refuses. His parents were killed by Romulans at Khitomer, and he will not help one of the enemy live. Picard, though he argues, will not order him: the donation must be Worf's choice. Patahk dies.\n\nOn the surface Geordi is captured by Centurion Bochra, a second survivor of the crash whose legs are failing from his injuries, while Geordi's VISOR is degrading in the radiation. Neither can survive alone. Bochra can walk with support and Geordi can see the neutrino beacon the Enterprise has sent down as a signal target, so the two enemies literally lean on each other and cross the planet together, arguing politics the whole way and arriving at a grudging respect.\n\nIn orbit the confrontation hardens as Tomalak's warbird crosses into Federation space, claiming a navigational error and demanding his officer back, while denying there was ever a second Romulan. Picard accuses him of building a staging base for an invasion, then lowers his own shields to beam Geordi and Bochra up in full view of the warbird, making the first gesture of trust with his ship as the stake.\n\nBochra tells Tomalak that he was not mistreated and that the human saved his life. Tomalak, his story exposed, powers down his disruptors and accepts an escort back to the Neutral Zone. War is postponed, and Geordi and Bochra part as something more than enemies.",
+  "quotes": [
+   {
+    "speaker": "Geordi La Forge",
+    "line": "Congratulations. Surely a strategic triumph for the Romulan Empire."
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "History may remember Galorndon Core along with Pearl Harbor and Station Salem One as the stage for a bloody preamble to war."
+   },
+   {
+    "speaker": "Bochra",
+    "line": "I have not been mistreated. In fact, this human saved my life."
+   }
+  ],
+  "trivia": [
+   "Commander Tomalak is played by Andreas Katsulas, who later played Ambassador G'Kar in Babylon 5.",
+   "Worf's refusal is rooted in the Khitomer massacre, where Romulans killed his parents, a backstory established earlier in the series.",
+   "Centurion Bochra was played by John Snyder. The dying Romulan Patahk was played by Steve Rankin.",
+   "Galorndon Core sits just inside the Federation side of the Romulan Neutral Zone, which is why the crashed ship is treated as a possible invasion probe."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Miles O'Brien",
+   "Bochra",
+   "Tomalak",
+   "Patahk"
+  ],
+  "planets": [
+   "Galorndon Core"
+  ],
+  "species": [
+   "Romulan",
+   "Klingon",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "Romulan Warbird"
+  ],
+  "technology": [
+   "VISOR",
+   "Neutrino Beacon"
+  ],
+  "locations": [
+   "Galorndon Core",
+   "Sickbay"
+  ],
+  "arc": [
+   "The Romulan Threat"
+  ],
+  "concepts": [
+   "Enemies Forced to Cooperate",
+   "Prejudice and Mercy",
+   "The First Gesture of Trust"
+  ],
+  "studyQuestions": [
+   "Picard will not order Worf to save Patahk, and Patahk dies. Was respecting Worf's conscience worth a man's life?",
+   "Geordi and Bochra cooperate because each holds something the other needs. Does survival cooperation change anything real between enemies, or does it end when the danger does?",
+   "Picard lowers the shields as a calculated risk. What separates a gesture of trust from simple recklessness in command?"
+  ]
+ },
+ {
+  "code": "S03E08",
+  "summary": "The Enterprise hosts the bidding for the Barzan wormhole, believed to be the only stable wormhole known, and Counsellor Troi falls for the Chrysalian negotiator Devinoni Ral. Ral has a secret he has built his career on: he is part Betazoid, and he reads every opponent at the table while Troi must decide what her own ethics allow her to reveal.",
+  "plot": "The resource poor Barzans offer the Enterprise as neutral ground for the sale of the century: a wormhole that appears near Barzan II every 233 minutes and is believed to be perfectly stable, opening a shortcut to the Gamma Quadrant. Delegations arrive from the Federation, the Caldonians and the Chrysalians, whose negotiator is the charming Devinoni Ral, a hired gun with a reputation for never losing. Troi, exhausted from a day of counselling, finds herself drawn to him in a way she cannot explain, since her empathic sense gets almost nothing from him.\n\nThe Ferengi force their way into the bidding, and their agents quietly poison the Federation negotiator Mendoza, leaving Riker to take over the Federation case with no preparation. Meanwhile Data and Geordi take a shuttle through the wormhole to verify it, followed by a Ferengi shuttle whose crew intend to claim the far side for themselves.\n\nRal confides his secret to Troi: he is one quarter Betazoid and empathic, the only one of five siblings with the gift, and he has hidden it all his life because it is his edge at the negotiating table. Troi is appalled. She uses her own empathy openly, to help; he conceals his to manipulate, and he has used it on her as well, muting her ability to read him while he read her loneliness. Ral counters that her edge in a crisis is life and death, while his only moves property around, and asks which of them is really more honest.\n\nAt the climax Ral and Daimon Goss stage a fake Ferengi attack on the wormhole to stampede Premier Bhavani into signing with the Chrysalians, and it works. Troi, sensing no fear in either man during the supposed crisis, exposes the fraud and Ral's secret to the whole room. It is too late to undo the deal, and it does not matter: Data and Geordi return with the news that the wormhole's far end shifts position and they came out in the Delta Quadrant. The prize is worthless, the Ferengi shuttle that refused to turn back is stranded on the far side of the galaxy, and Ral leaves with a contract for a wormhole nobody can use.",
+  "quotes": [
+   {
+    "speaker": "Premier Bhavani",
+    "line": "There it is, ladies and gentlemen, the first and only stable wormhole known to exist. It's yours, for the right price."
+   },
+   {
+    "speaker": "Devinoni Ral",
+    "line": "At the negotiating table, it can be fatal to have a heart."
+   },
+   {
+    "speaker": "Deanna Troi",
+    "line": "Real. Not one of your perfectly synthesised, ingeniously enhanced imitations."
+   }
+  ],
+  "trivia": [
+   "The Barzan wormhole is the first wormhole featured in Star Trek: The Next Generation, years before the stable Bajoran wormhole became central to Deep Space Nine.",
+   "The stranded Ferengi, Arridor and Kol, return in the Star Trek: Voyager episode False Profits, still trapped in the Delta Quadrant.",
+   "Devinoni Ral was played by Scott Thomson, and Premier Bhavani by Shari Headley.",
+   "Troi's chocolate sundae scene in her quarters became one of the character's best known moments."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Miles O'Brien",
+   "Devinoni Ral",
+   "Premier Bhavani",
+   "Seth Mendoza",
+   "Leyor",
+   "Daimon Goss",
+   "Arridor",
+   "Kol"
+  ],
+  "planets": [
+   "Barzan II"
+  ],
+  "species": [
+   "Barzan",
+   "Ferengi",
+   "Caldonian",
+   "Betazoid",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "Ferengi Marauder"
+  ],
+  "technology": [
+   "Barzan Wormhole",
+   "Shuttlecraft"
+  ],
+  "locations": [
+   "Ten Forward",
+   "Barzan II Orbit"
+  ],
+  "arc": [],
+  "concepts": [
+   "Hidden Advantage",
+   "Ethics of Empathy",
+   "Love and Manipulation"
+  ],
+  "studyQuestions": [
+   "Ral argues that Troi uses the same gift he does, only with higher stakes. Where is the real difference between them, if there is one?",
+   "Troi breaks Ral's confidence, which he gave her as a lover, to expose him as a negotiator. Which obligation should have come first?",
+   "Everyone at the table was bidding fortunes for something nobody had verified. What does the episode say about expertise, confidence and due diligence?"
+  ]
+ },
+ {
+  "code": "S03E09",
+  "summary": "Picard persuades Sovereign Marouk of Acamar III to offer amnesty to the Gatherers, the exiled raiders who have plagued the region for a century, and the Enterprise carries her to the negotiations. Travelling with her is her quiet servant Yuta, who is secretly the last weapon of a clan feud older than the peace itself, and Riker falls for her as she closes in on her final target.",
+  "plot": "A Federation outpost is found stripped bare, and a trace of Acamarian blood points to the Gatherers, nomadic descendants of Acamar III who split from their homeworld a century ago and now live by raiding. Picard convinces Sovereign Marouk that hunting them has failed for a hundred years and that her divided society will never be whole until the Gatherers come home. She agrees, reluctantly, to offer full amnesty, and boards the Enterprise with her servants, including her chef and food taster, a soft spoken young woman named Yuta.\n\nAt the Gatherer camp on Gamma Hromi II the talks nearly collapse into a firefight before the Gatherer leader Brull agrees to consider the offer and to bring his rival Chorgan, the most powerful Gatherer chief, to a final meeting. During the visit Yuta slips away to an old man named Volnoth, names herself as Yuta of the clan Tralesta, and kills him with a touch.\n\nRiker, who has been drawn to Yuta since she came aboard, learns with the crew what she is. A century ago the Lornak clan all but exterminated the Tralesta. The five Tralesta survivors chose Yuta as their instrument of revenge and had her genetically altered: she does not age, and her touch carries a virus engineered to kill only those with Lornak blood. She has spent decades in service, waiting and hunting, and Volnoth was one of the last. Chorgan, the man coming to the peace table, is the final Lornak alive.\n\nRiker begs her to stop, telling her the wars are over and that he has seen the part of her that regrets what she has become. Yuta answers that she has no choice: revenge is not what she does, it is what she was made to be. At the meeting she moves toward Chorgan with her hand outstretched, and Riker is forced to fire on her again and again, raising the phaser setting each time, until the final shot takes her apart in front of the negotiators.\n\nThe reconciliation between Acamar and the Gatherers goes ahead, and Chorgan, who watched a woman die rather than surrender her vengeance, commits his people to the peace. The feud that outlived everyone who started it ends with its last weapon destroyed by a man who loved her.",
+  "quotes": [
+   {
+    "speaker": "Yuta",
+    "line": "I am the last of my line, but my clan will outlive yours."
+   },
+   {
+    "speaker": "William Riker",
+    "line": "You don't have to do this any more."
+   },
+   {
+    "speaker": "Yuta",
+    "line": "I have no choice."
+   }
+  ],
+  "trivia": [
+   "Yuta was played by Lisa Wilcox, known for the Nightmare on Elm Street films.",
+   "Riker fires on Yuta three times in the climax, raising the phaser setting with each shot, one of the starkest uses of a phaser against an unarmed person in the series.",
+   "The Gatherers' tattoos and clan markings were designed to distinguish Acamarian clans, with the Lornak and Tralesta feud modelled on historical blood feuds.",
+   "Sovereign Marouk was played by Nancy Parsons and Chorgan by Stephen Lee."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Marouk",
+   "Yuta",
+   "Brull",
+   "Chorgan",
+   "Volnoth"
+  ],
+  "planets": [
+   "Acamar III",
+   "Gamma Hromi II"
+  ],
+  "species": [
+   "Acamarian",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Microvirus",
+   "Phaser"
+  ],
+  "locations": [
+   "Gamma Hromi II",
+   "Gatherer Outpost"
+  ],
+  "arc": [],
+  "concepts": [
+   "Inherited Vengeance",
+   "Reconciliation",
+   "Violence Passed Down"
+  ],
+  "studyQuestions": [
+   "Yuta says she has no choice, and the episode shows she was literally engineered to have none. How much responsibility can she bear for her murders?",
+   "Riker kills Yuta to save Chorgan and the peace. What alternatives did he have in those seconds, and what will the choice cost him?",
+   "Acamar's peace required forgetting a genocide while the Tralesta's survivors could not forget. Whose needs should a reconciliation serve first?"
+  ]
+ },
+ {
+  "code": "S03E10",
+  "summary": "A Romulan scout ship flees across the Neutral Zone carrying a defector who warns of a secret invasion base being built at Nelvana III. The defector is really Admiral Alidar Jarok, who has sacrificed his career, his name and his family to prevent a war, and Picard must decide whether to stake his ship and the peace on the word of a man who has already lied to him.",
+  "plot": "Data is performing Henry V on the holodeck, with Picard quietly playing a common soldier in the night scene before Agincourt, when a Romulan scout ship crosses the Neutral Zone under fire from a warbird and begs for asylum. Its pilot calls himself Setal, a lowly logistics clerk, and claims the Empire is building a base on Nelvana III inside the Neutral Zone as the first move in a new war. Picard is sceptical: the story is thin, the evidence thinner, and Setal will not cooperate fully with questioning.\n\nSetal reveals his true identity to Data. He is Admiral Alidar Jarok, the officer behind the Norkan outposts massacre, who watched the Romulan leadership turn toward a war he believes the Empire will lose. He defected so that his daughter would grow up in peace, knowing she will instead grow up believing her father a traitor. Picard confronts him brutally: Jarok has made his choices, the taste of treason is his to live with, and the Enterprise will not be risked on half told truths. Jarok finally gives Picard everything he knows.\n\nThe Enterprise crosses into the Neutral Zone and finds Nelvana III empty. There is no base, no fleet, no construction. Picard understands too late: Jarok's superiors, having marked him as disloyal, fed him a complete and false invasion plan precisely so that he would defect and lure a Federation starship into the trap. Tomalak decloaks with two warbirds and demands the Enterprise's surrender, promising to display her broken hull in the Romulan capital.\n\nPicard refuses, and reveals his own preparation: three Klingon battle cruisers, called in through the Federation's alliance, decloak around the Romulans. Outgunned, Tomalak withdraws, saving face with lies about misunderstandings. The Enterprise has escaped and the peace has held.\n\nIt is a victory Jarok does not see. Believing he has betrayed his people for nothing and led his enemies into a trap, he takes his own life in his quarters, leaving behind a letter for his wife and daughter. Picard undertakes to see that it reaches them one day, when politics allows.",
+  "quotes": [
+   {
+    "speaker": "Alidar Jarok",
+    "line": "I will never see my child smile again. She will grow up believing that her father was a traitor. But she will grow up."
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "If the cause is just and honorable, they are prepared to give their lives. Are you prepared to die today, Tomalak?"
+   },
+   {
+    "speaker": "Tomalak",
+    "line": "I intend to display its broken hull in the centre of the Romulan capitol as a symbol of our victory."
+   }
+  ],
+  "trivia": [
+   "Patrick Stewart plays the soldier Michael Williams opposite Data's Henry V in the holodeck opening, in a Yorkshire accent.",
+   "Admiral Jarok was played by James Sloyan, who returned to Star Trek in several later roles across Deep Space Nine and Voyager.",
+   "The Klingon rescue at the climax is one of the first times the series shows the Federation Klingon alliance operating as a military partnership.",
+   "Tomalak returns from The Enemy earlier in the same season, again played by Andreas Katsulas."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Alidar Jarok",
+   "Tomalak"
+  ],
+  "planets": [
+   "Nelvana III"
+  ],
+  "species": [
+   "Romulan",
+   "Klingon",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "Romulan Scout Ship",
+   "Romulan Warbird",
+   "Klingon Battlecruiser"
+  ],
+  "technology": [
+   "Cloaking Device",
+   "Holodeck"
+  ],
+  "locations": [
+   "Holodeck",
+   "Romulan Neutral Zone"
+  ],
+  "arc": [
+   "The Romulan Threat",
+   "Data's Search for Humanity"
+  ],
+  "concepts": [
+   "Defection and Conscience",
+   "Disinformation",
+   "Sacrifice for Family"
+  ],
+  "studyQuestions": [
+   "Picard's harsh treatment of Jarok is partly a test and partly genuine contempt. Was it justified, and did it help or harm the mission?",
+   "Jarok was manipulated by his own government into betraying it. Does that change how his defection, or his suicide, should be judged?",
+   "The Romulans built an elaborate lie around one man's conscience. What does the episode suggest about how states use, and fear, individual morality?"
+  ]
+ },
+ {
+  "code": "S03E11",
+  "summary": "While Angosia III applies for Federation membership, the Enterprise is asked to recapture an escaped prisoner, Roga Danar, who proves impossible to hold and impossible to dismiss. Danar is no criminal but a decorated veteran, chemically and psychologically engineered into a perfect soldier by his own government, then locked away on a prison moon when the war ended.",
+  "plot": "The Enterprise arrives at Angosia III, a polished, peaceful world eager to join the Federation, and Picard is mid tour of the capital when Prime Minister Nayrok asks for help: a violent prisoner has escaped the penal colony on Lunar V in a stolen transport and Angosian security cannot catch him. The Enterprise tracks the ship, and Danar leads the crew a humiliating chase, outflying pursuit, beaming aboard undetected, shrugging off phaser stuns and fighting his way through security before Riker and Worf finally bring him down.\n\nIn the brig, Troi finds none of the random violence Nayrok described. Danar is intelligent, ironic and calm, and insists Lunar V is a comfortable prison, which is still a prison. His records tell the real story. During the Tarsian War, Angosia rebuilt its volunteers with biochemical enhancements and psychological conditioning that switch on under threat, heightening strength, memory and reflexes and making them nearly impossible to kill. Danar served with distinction and was promoted twice. His crime was surviving the war.\n\nWhen peace came, the soldiers could not be switched off, and Angosian society, which prides itself on having outgrown violence, could not live beside the violence it had commissioned. Rather than treat or reintegrate them, the government settled them on Lunar V and quietly converted the colony into a prison, then rewrote men like Danar as criminals in the official story it told the Federation.\n\nDanar escapes again, this time reaching Lunar V, freeing the veterans and leading them in an armed descent on the Angosian capital, where they hold the government at gunpoint and demand not revenge but recognition and a home. Picard refuses Nayrok's demand that the Enterprise intervene, pointing out that Angosia created these men and that a government asking to join the Federation must solve its own injustice.\n\nFaced with his veterans in his own senate chamber and no Federation rescue coming, Nayrok agrees to negotiate with them. The Enterprise departs with Angosia's membership application, and its treatment of its soldiers, left for the Angosians to resolve.",
+  "quotes": [
+   {
+    "speaker": "Roga Danar",
+    "line": "The man I was is still inside me, but this conditioning has been imposed. Woven together with my thoughts, feelings and responses. How do you separate program and man?"
+   },
+   {
+    "speaker": "Deanna Troi",
+    "line": "He's been programmed to be the perfect soldier."
+   }
+  ],
+  "trivia": [
+   "Prime Minister Nayrok was played by James Cromwell in his first Star Trek appearance. He later played Zefram Cochrane in Star Trek: First Contact.",
+   "Jeff McCarthy plays Roga Danar. Danar's conditioning chemicals are named in the episode as cryptobiolin, triclenidil and macrospentol.",
+   "The story is widely read as a commentary on the treatment of Vietnam War veterans, an intention discussed by the show's writers.",
+   "Angosia's prison moon, Lunar V, is a resettlement colony converted into a prison, a distinction the episode treats as central to the government's dishonesty."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Miles O'Brien",
+   "Roga Danar",
+   "Nayrok",
+   "Zaynar"
+  ],
+  "planets": [
+   "Angosia III",
+   "Lunar V"
+  ],
+  "species": [
+   "Angosian",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "Angosian Transport"
+  ],
+  "technology": [
+   "Biochemical Conditioning",
+   "Transporter"
+  ],
+  "locations": [
+   "Angosian Senate",
+   "Lunar V"
+  ],
+  "arc": [],
+  "concepts": [
+   "Veterans Discarded",
+   "Conditioned to Kill",
+   "A Society's Debt"
+  ],
+  "studyQuestions": [
+   "Angosia made its soldiers what they are, then imprisoned them for it. What does a society owe people it has deliberately changed for war?",
+   "Picard refuses to recapture the veterans for Nayrok. Is non interference the right call when the injustice is in front of him and the victims are asking for help?",
+   "Danar asks how to separate the program from the man. If the conditioning cannot be removed, what should justice for the veterans look like?"
+  ]
+ },
+ {
+  "code": "S03E12",
+  "summary": "Delivering medical supplies to non aligned Rutia IV, the Enterprise is drawn into the Ansata separatists' long campaign of terror when Dr Crusher is kidnapped while treating bomb victims. Her captor, Kyril Finn, wants Federation attention for his people's cause, and the Enterprise must find a way to reach an enemy whose transporter technology leaves no trace.",
+  "plot": "The Enterprise delivers medical supplies to Rutia IV, where a generation of peace has ended in bombings by Ansata separatists fighting for independence from the eastern continent's government. Shore leave is cancelled and away teams go down armed. In a plaza cafe, a bomb explodes in front of Dr Crusher, Data and Worf, and Crusher refuses Picard's order to beam up, staying to treat the wounded. An Ansata raider appears out of thin air beside her, seizes her, and vanishes with her in front of Worf's eyes.\n\nCrusher wakes in the Ansata underground, where the separatist leader Kyril Finn explains himself with disarming calm. He does not want a ransom. He wants the Federation forced to pay attention, and a doctor for his wounded, including a boy dying of injuries from the fighting. Crusher, furious, still treats his people, and finds Finn intelligent, artistic and utterly committed to methods she abhors.\n\nAboard the Enterprise, Data's analysis shows the Ansata are not using transporters but a dimensional shift device based on the Elway Theorem, which folds space and leaves no trace for sensors to follow, but which is slowly killing its users with cellular damage. Wesley, desperate to help his mother, works with the engineering team to adapt a subspace field technique that can detect the shift for a fraction of a second, giving the Enterprise a way to trace the raiders' movements.\n\nFinn escalates, shifting aboard the Enterprise itself to plant a bomb and seize Picard as a second hostage, hoping to force Federation mediation. Instead, the trace works. Rutian police chief Alexana Devos, a hardliner shaped by a bus bombing she survived, leads a raid on the Ansata base with Riker and Worf, and in the firefight Finn is killed.\n\nIn the final moments a young Ansata boy levels a weapon at Picard, and it is Crusher who talks him down, telling him that more killing is not the way. The Enterprise leaves Rutia IV with its people recovered and the planet's conflict exactly where it found it, unresolved.",
+  "quotes": [
+   {
+    "speaker": "Beverly Crusher",
+    "line": "Put that away. I'm a doctor."
+   },
+   {
+    "speaker": "Data",
+    "line": "It appears terrorism is effective in promoting political change."
+   },
+   {
+    "speaker": "Alexana Devos",
+    "line": "That day I vowed to put an end to terrorism in this city. And I will."
+   }
+  ],
+  "trivia": [
+   "The episode was withheld from broadcast in the United Kingdom for many years because Data cites the Irish unification of 2024 among terrorism's historical successes.",
+   "Kyril Finn was played by Richard Cox and police chief Alexana Devos by Kerrie Keane.",
+   "The Ansata's dimensional shift is based on the fictional Elway Theorem, and the episode states that using it causes fatal cellular degradation over time.",
+   "This is one of the few episodes of the series centred on Dr Crusher without a medical storyline aboard the Enterprise."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Kyril Finn",
+   "Alexana Devos"
+  ],
+  "planets": [
+   "Rutia IV"
+  ],
+  "species": [
+   "Rutian",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Dimensional Inverter",
+   "Elway Theorem"
+  ],
+  "locations": [
+   "Rutia IV Plaza",
+   "Ansata Base"
+  ],
+  "arc": [],
+  "concepts": [
+   "Terrorism and Its Causes",
+   "The Hostage as Leverage",
+   "Cycles of Violence"
+  ],
+  "studyQuestions": [
+   "Finn argues that decades of peaceful protest achieved nothing and violence finally made the Federation look. How does the episode answer him, and is the answer convincing?",
+   "Crusher treats Ansata wounded, including people who may bomb again. Where does a doctor's duty end in a conflict zone?",
+   "Data observes that terrorism works. Why is that statement so uncomfortable for Picard, and what is the difference between acknowledging a fact and endorsing it?"
+  ]
+ },
+ {
+  "code": "S03E13",
+  "summary": "Q appears naked on the bridge, stripped of his powers by the Continuum and exiled in human form, and asks the Enterprise for sanctuary. While the crew struggles to save Bre'el IV from its falling moon, Picard must decide whether a powerless Q is a refugee, a fraud, or a threat, and Q must learn what being human actually costs.",
+  "plot": "The Enterprise is trying to nudge the moon of Bre'el IV back into a safe orbit before it crashes into the planet when Q materialises in mid air on the bridge, naked and furious. The Q Continuum has expelled him, taken his powers and dumped him in the form he chose in a fraction of a second: human. Picard assumes it is another of Q's games and has him confined, but Q insists he is simply mortal now, ordinary, miserable and desperate, and Worf suggests the obvious test.\n\nQ is released into Data's custody and set to work on the moon problem, where his knowledge is genuine even without his powers: his proposal is to change the gravitational constant of the universe, which he is annoyed to learn the crew cannot do. Mortality baffles and frightens him. He experiences hunger, exhaustion, back pain and fear for the first time, complains about all of them, and in Ten Forward runs into Guinan, who settles the question of his humanity by stabbing his hand with a fork.\n\nThe Calamarain, energy beings Q once tormented, arrive to take their revenge on the now defenceless exile, and their attacks threaten the whole ship. Data is badly injured shielding Q from a Calamarain assault, an act of selflessness Q cannot comprehend. Confronted by Picard, Q admits what he has been avoiding: stripped of omnipotence he is a frightened, selfish coward, and his presence is the danger.\n\nQ steals a shuttlecraft and offers himself to the Calamarain to draw them away from the Enterprise. At that moment a second Q intervenes, delighted by this uncharacteristic self sacrifice, and restores Q's powers as a reward, with a warning that the Continuum will be watching. Q repairs the moon's orbit in a gesture, celebrates with a mariachi band on the bridge, and before vanishing pays his debt to Data: a single moment of genuine, helpless laughter, the most human gift he can give.",
+  "quotes": [
+   {
+    "speaker": "Q",
+    "line": "I have no powers! Q, the ordinary!"
+   },
+   {
+    "speaker": "Q",
+    "line": "Q, the miserable! Q, the desperate! What must I do to convince you people?"
+   },
+   {
+    "speaker": "Worf",
+    "line": "Die."
+   }
+  ],
+  "trivia": [
+   "Corbin Bernsen appears uncredited in many listings as the second Q who restores Q's powers at the climax.",
+   "Guinan tests Q's claim to be human by stabbing his hand with a fork, one of the series' best known comic moments.",
+   "Q's parting gift to Data, a moment of real laughter, is the only time Data laughs uncontrollably in the series.",
+   "John de Lancie returns as Q for the first time in the third season, following his appearance in Q Who in season two."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Guinan",
+   "Q",
+   "Q2"
+  ],
+  "planets": [
+   "Bre'el IV"
+  ],
+  "species": [
+   "Q",
+   "Calamarain",
+   "El-Aurian",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D",
+   "Shuttlecraft"
+  ],
+  "technology": [
+   "Main Deflector",
+   "Shuttlecraft"
+  ],
+  "locations": [
+   "Ten Forward",
+   "Bre'el IV Orbit"
+  ],
+  "arc": [
+   "Q's Trials"
+  ],
+  "concepts": [
+   "Mortality and Humility",
+   "Compassion for an Enemy",
+   "What Makes Someone Human"
+  ],
+  "studyQuestions": [
+   "Picard grants sanctuary to a being who has repeatedly endangered his ship. What does a crew owe a helpless enemy, and does Q's history change the answer?",
+   "Q only becomes capable of a selfless act after experiencing fear and pain. What is the episode suggesting about the relationship between power and character?",
+   "Data saves Q's life and Q repays him with laughter. Why is that the right gift, and what does Data's reaction show about his search for humanity?"
+  ]
+ },
+ {
+  "code": "S03E14",
+  "summary": "Dr Nel Apgar's research station explodes seconds after Riker beams away from it, and the Tanugan investigator Krag arrives to extradite Riker for murder, seduction and sabotage. With Tanugan law presuming guilt, Picard has the holodeck rebuild the station and replay the witnesses' conflicting accounts of the same hours, in an episode where every version of the truth is different.",
+  "plot": "The Enterprise delivers dicosilium to the research station orbiting Tanuga IV, where Dr Nel Apgar is close to producing Krieger waves, a revolutionary power source. Riker stays behind for a private word with Apgar and beams back moments before the station explodes, killing Apgar. Chief Investigator Krag of the Tanugan security force boards the Enterprise and demands Riker's extradition: Apgar's widow Manua and his assistant Tayna accuse Riker of seducing Manua, fighting with Apgar, and firing on the station's reactor as he beamed out.\n\nTanugan law presumes the accused guilty, and Picard, who will decide whether extradition is warranted, needs evidence rather than impressions. Data proposes rebuilding the station on the holodeck from the ground facility's records and replaying each witness's testimony as a living scene, with the participants watching themselves from outside.\n\nRiker's version shows a cordial visit: Manua came to his guest quarters and made advances he politely declined, and Apgar burst in, misread the scene, and attacked him. Manua's version shows a predatory Riker forcing himself on her, with Apgar as the hero who threw him out. Tayna's version is different again: she claims Apgar was about to announce success, feared the Federation would steal or suppress his work, and planned to kill Riker and blame the accident on him, selling Krieger waves as a weapon instead.\n\nThe recreations begin producing evidence no testimony can explain: scorch marks appear on the holodeck wall in exactly the position they occupied on the real station, caused by a real energy discharge inside the simulation. Geordi and Data deduce that Apgar fired his Krieger wave converter at Riker as he dematerialised, and that the beam reflected off the transporter beam and struck the station's reactor. Apgar destroyed his own station and killed himself while trying to murder Riker.\n\nPresented with physical proof, Krag withdraws the charges and the extradition demand. Riker is cleared, and the Enterprise leaves Tanuga IV with the case closed and three incompatible versions of the same evening on record.",
+  "quotes": [
+   {
+    "speaker": "Krag",
+    "line": "In ours, he is guilty until he is proved innocent, and you are under our jurisdiction."
+   },
+   {
+    "speaker": "Jean-Luc Picard",
+    "line": "Investigator, in our system of jurisprudence, a man is innocent until proved guilty."
+   },
+   {
+    "speaker": "Krag",
+    "line": "We must recreate, step by step, moment by moment, all the events leading to the explosion."
+   }
+  ],
+  "trivia": [
+   "The episode's structure of conflicting witness accounts of the same events is a deliberate homage to the 1950 film Rashomon.",
+   "Dr Apgar was played by Mark Margolis and Chief Investigator Krag by Craig Richard Nelson.",
+   "The holodeck recreations are built from witness testimony plus the station's ground computer records, making this an early use of the holodeck as a forensic tool in the series.",
+   "Apgar's Krieger waves are named in the script after a member of the production's scientific consulting circle, in the show's tradition of in joke technical terms."
+  ],
+  "characters": [
+   "Jean-Luc Picard",
+   "William Riker",
+   "Data",
+   "Geordi La Forge",
+   "Worf",
+   "Deanna Troi",
+   "Beverly Crusher",
+   "Wesley Crusher",
+   "Miles O'Brien",
+   "Nel Apgar",
+   "Manua Apgar",
+   "Tayna",
+   "Krag"
+  ],
+  "planets": [
+   "Tanuga IV"
+  ],
+  "species": [
+   "Tanugan",
+   "Human"
+  ],
+  "starships": [
+   "USS Enterprise-D"
+  ],
+  "technology": [
+   "Holodeck",
+   "Krieger Waves",
+   "Dicosilium"
+  ],
+  "locations": [
+   "Tanuga IV Research Station",
+   "Holodeck"
+  ],
+  "arc": [],
+  "concepts": [
+   "Conflicting Testimony",
+   "Truth and Point of View",
+   "Presumption of Innocence"
+  ],
+  "studyQuestions": [
+   "Each witness's holodeck version is internally consistent and self serving. What does the episode claim about the reliability of honest memory, as opposed to lying?",
+   "Picard applies Federation standards of innocence to a case under Tanugan jurisdiction. Is that respect for justice or cultural imposition?",
+   "The case is solved by physics, not testimony. What are the strengths and dangers of trusting physical evidence over people's accounts?"
+  ]
+ }
+]

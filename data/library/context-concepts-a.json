@@ -1,0 +1,602 @@
+[
+ {
+  "name": "Absolute Power",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S01E10",
+  "lastEpisode": "S03E03",
+  "episodes": [
+   {
+    "code": "S01E10",
+    "title": "Hide and Q"
+   },
+   {
+    "code": "S03E03",
+    "title": "The Survivors"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Addiction",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S01E22",
+  "lastEpisode": "S05E06",
+  "episodes": [
+   {
+    "code": "S01E22",
+    "title": "Symbiosis"
+   },
+   {
+    "code": "S05E06",
+    "title": "The Game"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Being Believed",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S01E13",
+  "lastEpisode": "S06E02",
+  "episodes": [
+   {
+    "code": "S01E13",
+    "title": "Datalore"
+   },
+   {
+    "code": "S06E02",
+    "title": "Realm of Fear"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Belonging",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S01E20",
+  "lastEpisode": "S05E10",
+  "episodes": [
+   {
+    "code": "S01E20",
+    "title": "Heart of Glory"
+   },
+   {
+    "code": "S05E10",
+    "title": "New Ground"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Bodily Autonomy",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S02E01",
+  "lastEpisode": "S06E05",
+  "episodes": [
+   {
+    "code": "S02E01",
+    "title": "The Child"
+   },
+   {
+    "code": "S06E05",
+    "title": "Schisms"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Cause and Effect",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S06E25",
+  "lastEpisode": "S07E25",
+  "episodes": [
+   {
+    "code": "S06E25",
+    "title": "Timescape"
+   },
+   {
+    "code": "S07E25",
+    "title": "All Good Things... (1)"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Consent",
+  "category": "concept",
+  "count": 4,
+  "firstEpisode": "S01E15",
+  "lastEpisode": "S06E03",
+  "episodes": [
+   {
+    "code": "S01E15",
+    "title": "11001001"
+   },
+   {
+    "code": "S03E24",
+    "title": "M\u00e9nage \u00e0 Troi"
+   },
+   {
+    "code": "S05E12",
+    "title": "Violations"
+   },
+   {
+    "code": "S06E03",
+    "title": "Man of the People"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Cultural Relativism",
+  "category": "concept",
+  "count": 3,
+  "firstEpisode": "S01E04",
+  "lastEpisode": "S04E22",
+  "episodes": [
+   {
+    "code": "S01E04",
+    "title": "Code of Honor"
+   },
+   {
+    "code": "S01E14",
+    "title": "Angel One"
+   },
+   {
+    "code": "S04E22",
+    "title": "Half a Life"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Cultural Survival",
+  "category": "concept",
+  "count": 4,
+  "firstEpisode": "S01E17",
+  "lastEpisode": "S07E13",
+  "episodes": [
+   {
+    "code": "S01E17",
+    "title": "When the Bough Breaks"
+   },
+   {
+    "code": "S02E18",
+    "title": "Up the Long Ladder"
+   },
+   {
+    "code": "S06E17",
+    "title": "Birthright, Part II"
+   },
+   {
+    "code": "S07E13",
+    "title": "Homeward"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Curiosity",
+  "category": "concept",
+  "count": 3,
+  "firstEpisode": "S05E26",
+  "lastEpisode": "S06E22",
+  "episodes": [
+   {
+    "code": "S05E26",
+    "title": "Time's Arrow"
+   },
+   {
+    "code": "S06E20",
+    "title": "The Chase"
+   },
+   {
+    "code": "S06E22",
+    "title": "Suspicions"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Deception",
+  "category": "concept",
+  "count": 3,
+  "firstEpisode": "S03E22",
+  "lastEpisode": "S05E15",
+  "episodes": [
+   {
+    "code": "S03E22",
+    "title": "The Most Toys"
+   },
+   {
+    "code": "S05E08",
+    "title": "Unification II"
+   },
+   {
+    "code": "S05E15",
+    "title": "Power Play"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Defection",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S05E07",
+  "lastEpisode": "S06E14",
+  "episodes": [
+   {
+    "code": "S05E07",
+    "title": "Unification I"
+   },
+   {
+    "code": "S06E14",
+    "title": "Face of the Enemy"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Diplomacy",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S05E07",
+  "lastEpisode": "S05E08",
+  "episodes": [
+   {
+    "code": "S05E07",
+    "title": "Unification I"
+   },
+   {
+    "code": "S05E08",
+    "title": "Unification II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Divided Loyalties",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S05E01",
+  "lastEpisode": "S07E24",
+  "episodes": [
+   {
+    "code": "S05E01",
+    "title": "Redemption II"
+   },
+   {
+    "code": "S07E24",
+    "title": "Preemptive Strike"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Empathy",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S05E22",
+  "lastEpisode": "S05E23",
+  "episodes": [
+   {
+    "code": "S05E22",
+    "title": "Imaginary Friend"
+   },
+   {
+    "code": "S05E23",
+    "title": "I, Borg"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Evolution",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S03E25",
+  "lastEpisode": "S07E19",
+  "episodes": [
+   {
+    "code": "S03E25",
+    "title": "Transfigurations"
+   },
+   {
+    "code": "S07E19",
+    "title": "Genesis"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Family Secrets",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S07E07",
+  "lastEpisode": "S07E14",
+  "episodes": [
+   {
+    "code": "S07E07",
+    "title": "Dark Page"
+   },
+   {
+    "code": "S07E14",
+    "title": "Sub Rosa"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Father and Son",
+  "category": "concept",
+  "count": 3,
+  "firstEpisode": "S02E14",
+  "lastEpisode": "S05E08",
+  "episodes": [
+   {
+    "code": "S02E14",
+    "title": "The Icarus Factor"
+   },
+   {
+    "code": "S05E07",
+    "title": "Unification I"
+   },
+   {
+    "code": "S05E08",
+    "title": "Unification II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Fatherhood",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S05E10",
+  "lastEpisode": "S07E22",
+  "episodes": [
+   {
+    "code": "S05E10",
+    "title": "New Ground"
+   },
+   {
+    "code": "S07E22",
+    "title": "Bloodlines"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Fathers and Sons",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S04E07",
+  "lastEpisode": "S06E16",
+  "episodes": [
+   {
+    "code": "S04E07",
+    "title": "Reunion"
+   },
+   {
+    "code": "S06E16",
+    "title": "Birthright, Part I"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "First Contact",
+  "category": "concept",
+  "count": 5,
+  "firstEpisode": "S01E02",
+  "lastEpisode": "S04E15",
+  "episodes": [
+   {
+    "code": "S01E02",
+    "title": "Encounter at Farpoint"
+   },
+   {
+    "code": "S01E05",
+    "title": "The Last Outpost"
+   },
+   {
+    "code": "S01E18",
+    "title": "Home Soil"
+   },
+   {
+    "code": "S03E20",
+    "title": "Tin Man"
+   },
+   {
+    "code": "S04E15",
+    "title": "First Contact"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "First Contact Ethics",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S02E15",
+  "lastEpisode": "S05E04",
+  "episodes": [
+   {
+    "code": "S02E15",
+    "title": "Pen Pals"
+   },
+   {
+    "code": "S05E04",
+    "title": "Silicon Avatar"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Free Will",
+  "category": "concept",
+  "count": 6,
+  "firstEpisode": "S04E24",
+  "lastEpisode": "S07E21",
+  "episodes": [
+   {
+    "code": "S04E24",
+    "title": "The Mind's Eye"
+   },
+   {
+    "code": "S05E13",
+    "title": "The Masterpiece Society"
+   },
+   {
+    "code": "S05E18",
+    "title": "Cause and Effect"
+   },
+   {
+    "code": "S05E21",
+    "title": "The Perfect Mate"
+   },
+   {
+    "code": "S06E06",
+    "title": "True Q"
+   },
+   {
+    "code": "S07E21",
+    "title": "Firstborn"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Friendship",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S05E24",
+  "lastEpisode": "S07E26",
+  "episodes": [
+   {
+    "code": "S05E24",
+    "title": "The Next Phase"
+   },
+   {
+    "code": "S07E26",
+    "title": "All Good Things... (2)"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Grief",
+  "category": "concept",
+  "count": 3,
+  "firstEpisode": "S01E23",
+  "lastEpisode": "S07E14",
+  "episodes": [
+   {
+    "code": "S01E23",
+    "title": "Skin of Evil"
+   },
+   {
+    "code": "S03E20",
+    "title": "Tin Man"
+   },
+   {
+    "code": "S07E14",
+    "title": "Sub Rosa"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Honor",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S05E16",
+  "lastEpisode": "S05E19",
+  "episodes": [
+   {
+    "code": "S05E16",
+    "title": "Ethics"
+   },
+   {
+    "code": "S05E19",
+    "title": "The First Duty"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Honour",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S01E20",
+  "lastEpisode": "S03E17",
+  "episodes": [
+   {
+    "code": "S01E20",
+    "title": "Heart of Glory"
+   },
+   {
+    "code": "S03E17",
+    "title": "Sins of the Father"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Identity",
+  "category": "concept",
+  "count": 10,
+  "firstEpisode": "S01E20",
+  "lastEpisode": "S07E22",
+  "episodes": [
+   {
+    "code": "S01E20",
+    "title": "Heart of Glory"
+   },
+   {
+    "code": "S03E26",
+    "title": "The Best of Both Worlds"
+   },
+   {
+    "code": "S05E14",
+    "title": "Conundrum"
+   },
+   {
+    "code": "S05E15",
+    "title": "Power Play"
+   },
+   {
+    "code": "S05E25",
+    "title": "The Inner Light"
+   },
+   {
+    "code": "S06E06",
+    "title": "True Q"
+   },
+   {
+    "code": "S06E24",
+    "title": "Second Chances"
+   },
+   {
+    "code": "S07E16",
+    "title": "Thine Own Self"
+   },
+   {
+    "code": "S07E17",
+    "title": "Masks"
+   },
+   {
+    "code": "S07E22",
+    "title": "Bloodlines"
+   }
+  ],
+  "actorHint": ""
+ }
+]

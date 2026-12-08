@@ -1,0 +1,504 @@
+[
+ {
+  "name": "Photon Torpedo",
+  "category": "technology",
+  "count": 3,
+  "firstEpisode": "S03E03",
+  "lastEpisode": "S07E19",
+  "episodes": [
+   {
+    "code": "S03E03",
+    "title": "The Survivors"
+   },
+   {
+    "code": "S05E04",
+    "title": "Silicon Avatar"
+   },
+   {
+    "code": "S07E19",
+    "title": "Genesis"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Photon Torpedoes",
+  "category": "technology",
+  "count": 4,
+  "firstEpisode": "S02E17",
+  "lastEpisode": "S05E14",
+  "episodes": [
+   {
+    "code": "S02E17",
+    "title": "Samaritan Snare"
+   },
+   {
+    "code": "S04E22",
+    "title": "Half a Life"
+   },
+   {
+    "code": "S04E25",
+    "title": "In Theory"
+   },
+   {
+    "code": "S05E14",
+    "title": "Conundrum"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Positronic Brain",
+  "category": "technology",
+  "count": 4,
+  "firstEpisode": "S01E13",
+  "lastEpisode": "S03E16",
+  "episodes": [
+   {
+    "code": "S01E13",
+    "title": "Datalore"
+   },
+   {
+    "code": "S02E06",
+    "title": "The Schizoid Man"
+   },
+   {
+    "code": "S02E09",
+    "title": "The Measure of a Man"
+   },
+   {
+    "code": "S03E16",
+    "title": "The Offspring"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Replicator",
+  "category": "technology",
+  "count": 3,
+  "firstEpisode": "S02E11",
+  "lastEpisode": "S07E17",
+  "episodes": [
+   {
+    "code": "S02E11",
+    "title": "Contagion"
+   },
+   {
+    "code": "S04E11",
+    "title": "Data's Day"
+   },
+   {
+    "code": "S07E17",
+    "title": "Masks"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Saucer Separation",
+  "category": "technology",
+  "count": 4,
+  "firstEpisode": "S01E01",
+  "lastEpisode": "S05E05",
+  "episodes": [
+   {
+    "code": "S01E01",
+    "title": "Encounter at Farpoint"
+   },
+   {
+    "code": "S01E02",
+    "title": "Encounter at Farpoint"
+   },
+   {
+    "code": "S04E01",
+    "title": "The Best of Both Worlds Part II"
+   },
+   {
+    "code": "S05E05",
+    "title": "Disaster"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Sensors",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S04E10",
+  "lastEpisode": "S04E12",
+  "episodes": [
+   {
+    "code": "S04E10",
+    "title": "The Loss"
+   },
+   {
+    "code": "S04E12",
+    "title": "The Wounded"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Shuttlecraft",
+  "category": "technology",
+  "count": 4,
+  "firstEpisode": "S02E13",
+  "lastEpisode": "S03E13",
+  "episodes": [
+   {
+    "code": "S02E13",
+    "title": "Time Squared"
+   },
+   {
+    "code": "S03E02",
+    "title": "The Ensigns of Command"
+   },
+   {
+    "code": "S03E08",
+    "title": "The Price"
+   },
+   {
+    "code": "S03E13",
+    "title": "D\u00e9j\u00e0 Q"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Tachyon Beam",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S07E25",
+  "lastEpisode": "S07E26",
+  "episodes": [
+   {
+    "code": "S07E25",
+    "title": "All Good Things... (1)"
+   },
+   {
+    "code": "S07E26",
+    "title": "All Good Things... (2)"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Temporal Rift",
+  "category": "technology",
+  "count": 1,
+  "firstEpisode": "S03E15",
+  "lastEpisode": "S03E15",
+  "episodes": [
+   {
+    "code": "S03E15",
+    "title": "Yesterday's Enterprise"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Tractor Beam",
+  "category": "technology",
+  "count": 6,
+  "firstEpisode": "S01E03",
+  "lastEpisode": "S05E18",
+  "episodes": [
+   {
+    "code": "S01E03",
+    "title": "The Naked Now"
+   },
+   {
+    "code": "S01E09",
+    "title": "The Battle"
+   },
+   {
+    "code": "S02E13",
+    "title": "Time Squared"
+   },
+   {
+    "code": "S02E16",
+    "title": "Q Who?"
+   },
+   {
+    "code": "S04E17",
+    "title": "Night Terrors"
+   },
+   {
+    "code": "S05E18",
+    "title": "Cause and Effect"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Tractor beam",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S01E22",
+  "lastEpisode": "S07E08",
+  "episodes": [
+   {
+    "code": "S01E22",
+    "title": "Symbiosis"
+   },
+   {
+    "code": "S07E08",
+    "title": "Attached"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Transporter",
+  "category": "technology",
+  "count": 34,
+  "firstEpisode": "S01E02",
+  "lastEpisode": "S06E25",
+  "episodes": [
+   {
+    "code": "S01E02",
+    "title": "Encounter at Farpoint"
+   },
+   {
+    "code": "S01E04",
+    "title": "Code of Honor"
+   },
+   {
+    "code": "S01E05",
+    "title": "The Last Outpost"
+   },
+   {
+    "code": "S01E07",
+    "title": "Lonely Among Us"
+   },
+   {
+    "code": "S01E08",
+    "title": "Justice"
+   },
+   {
+    "code": "S01E11",
+    "title": "Haven"
+   },
+   {
+    "code": "S01E13",
+    "title": "Datalore"
+   },
+   {
+    "code": "S02E01",
+    "title": "The Child"
+   },
+   {
+    "code": "S02E04",
+    "title": "The Outrageous Okona"
+   },
+   {
+    "code": "S02E07",
+    "title": "Unnatural Selection"
+   },
+   {
+    "code": "S02E08",
+    "title": "A Matter of Honor"
+   },
+   {
+    "code": "S02E12",
+    "title": "The Royale"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Transporter Pattern Buffer",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S01E07",
+  "lastEpisode": "S06E04",
+  "episodes": [
+   {
+    "code": "S01E07",
+    "title": "Lonely Among Us"
+   },
+   {
+    "code": "S06E04",
+    "title": "Relics"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Transwarp conduit",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S06E26",
+  "lastEpisode": "S07E01",
+  "episodes": [
+   {
+    "code": "S06E26",
+    "title": "Descent, Part I"
+   },
+   {
+    "code": "S07E01",
+    "title": "Descent, Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Tricorder",
+  "category": "technology",
+  "count": 9,
+  "firstEpisode": "S02E12",
+  "lastEpisode": "S07E08",
+  "episodes": [
+   {
+    "code": "S02E12",
+    "title": "The Royale"
+   },
+   {
+    "code": "S02E22",
+    "title": "Shades of Gray"
+   },
+   {
+    "code": "S04E05",
+    "title": "Remember Me"
+   },
+   {
+    "code": "S04E09",
+    "title": "Final Mission"
+   },
+   {
+    "code": "S05E09",
+    "title": "A Matter of Time"
+   },
+   {
+    "code": "S06E01",
+    "title": "Time's Arrow, Part II"
+   },
+   {
+    "code": "S06E05",
+    "title": "Schisms"
+   },
+   {
+    "code": "S06E20",
+    "title": "The Chase"
+   },
+   {
+    "code": "S07E08",
+    "title": "Attached"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Universal Translator",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S02E05",
+  "lastEpisode": "S05E02",
+  "episodes": [
+   {
+    "code": "S02E05",
+    "title": "Loud as a Whisper"
+   },
+   {
+    "code": "S05E02",
+    "title": "Darmok"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "VISOR",
+  "category": "technology",
+  "count": 10,
+  "firstEpisode": "S01E03",
+  "lastEpisode": "S07E11",
+  "episodes": [
+   {
+    "code": "S01E03",
+    "title": "The Naked Now"
+   },
+   {
+    "code": "S01E20",
+    "title": "Heart of Glory"
+   },
+   {
+    "code": "S03E07",
+    "title": "The Enemy"
+   },
+   {
+    "code": "S04E18",
+    "title": "Identity Crisis"
+   },
+   {
+    "code": "S04E24",
+    "title": "The Mind's Eye"
+   },
+   {
+    "code": "S05E13",
+    "title": "The Masterpiece Society"
+   },
+   {
+    "code": "S06E18",
+    "title": "Starship Mine"
+   },
+   {
+    "code": "S07E01",
+    "title": "Descent, Part II"
+   },
+   {
+    "code": "S07E03",
+    "title": "Interface"
+   },
+   {
+    "code": "S07E11",
+    "title": "Parallels"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Warp Drive",
+  "category": "technology",
+  "count": 4,
+  "firstEpisode": "S01E06",
+  "lastEpisode": "S04E16",
+  "episodes": [
+   {
+    "code": "S01E06",
+    "title": "Where No One Has Gone Before"
+   },
+   {
+    "code": "S03E06",
+    "title": "Booby Trap"
+   },
+   {
+    "code": "S04E15",
+    "title": "First Contact"
+   },
+   {
+    "code": "S04E16",
+    "title": "Galaxy's Child"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Warp core",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S06E18",
+  "lastEpisode": "S06E25",
+  "episodes": [
+   {
+    "code": "S06E18",
+    "title": "Starship Mine"
+   },
+   {
+    "code": "S06E25",
+    "title": "Timescape"
+   }
+  ],
+  "actorHint": ""
+ }
+]

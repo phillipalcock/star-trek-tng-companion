@@ -1,0 +1,450 @@
+[
+ {
+  "name": "Ba'el",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S06E16",
+  "lastEpisode": "S06E17",
+  "episodes": [
+   {
+    "code": "S06E16",
+    "title": "Birthright, Part I"
+   },
+   {
+    "code": "S06E17",
+    "title": "Birthright, Part II"
+   }
+  ],
+  "actorHint": "Jennifer Gatti"
+ },
+ {
+  "name": "Crosis",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S06E26",
+  "lastEpisode": "S07E01",
+  "episodes": [
+   {
+    "code": "S06E26",
+    "title": "Descent, Part I"
+   },
+   {
+    "code": "S07E01",
+    "title": "Descent, Part II"
+   }
+  ],
+  "actorHint": "Brian Cousins"
+ },
+ {
+  "name": "Arctus Baran",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S07E04",
+  "lastEpisode": "S07E05",
+  "episodes": [
+   {
+    "code": "S07E04",
+    "title": "Gambit, Part I"
+   },
+   {
+    "code": "S07E05",
+    "title": "Gambit, Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Tallera",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S07E04",
+  "lastEpisode": "S07E05",
+  "episodes": [
+   {
+    "code": "S07E04",
+    "title": "Gambit, Part I"
+   },
+   {
+    "code": "S07E05",
+    "title": "Gambit, Part II"
+   }
+  ],
+  "actorHint": "Robin Curtis"
+ },
+ {
+  "name": "Vekor",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S07E04",
+  "lastEpisode": "S07E05",
+  "episodes": [
+   {
+    "code": "S07E04",
+    "title": "Gambit, Part I"
+   },
+   {
+    "code": "S07E05",
+    "title": "Gambit, Part II"
+   }
+  ],
+  "actorHint": "Julie Caitlin Brown"
+ },
+ {
+  "name": "Narik",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S07E04",
+  "lastEpisode": "S07E05",
+  "episodes": [
+   {
+    "code": "S07E04",
+    "title": "Gambit, Part I"
+   },
+   {
+    "code": "S07E05",
+    "title": "Gambit, Part II"
+   }
+  ],
+  "actorHint": "Cameron Thor"
+ },
+ {
+  "name": "Gul Evek",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S07E20",
+  "lastEpisode": "S07E24",
+  "episodes": [
+   {
+    "code": "S07E20",
+    "title": "Journey's End"
+   },
+   {
+    "code": "S07E24",
+    "title": "Preemptive Strike"
+   }
+  ],
+  "actorHint": "Richard Poe"
+ },
+ {
+  "name": "Armus",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S01E23",
+  "lastEpisode": "S01E23",
+  "episodes": [
+   {
+    "code": "S01E23",
+    "title": "Skin of Evil"
+   }
+  ],
+  "actorHint": "Mart McCesney"
+ },
+ {
+  "name": "Boothby",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S05E19",
+  "lastEpisode": "S05E19",
+  "episodes": [
+   {
+    "code": "S05E19",
+    "title": "The First Duty"
+   }
+  ],
+  "actorHint": "Ray Walston"
+ },
+ {
+  "name": "Bruce Maddox",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S02E09",
+  "lastEpisode": "S02E09",
+  "episodes": [
+   {
+    "code": "S02E09",
+    "title": "The Measure of a Man"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Berlinghoff Rasmussen",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S05E09",
+  "lastEpisode": "S05E09",
+  "episodes": [
+   {
+    "code": "S05E09",
+    "title": "A Matter of Time"
+   }
+  ],
+  "actorHint": "Matt Frewer"
+ },
+ {
+  "name": "DaiMon Bok",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S01E09",
+  "lastEpisode": "S01E09",
+  "episodes": [
+   {
+    "code": "S01E09",
+    "title": "The Battle"
+   }
+  ],
+  "actorHint": "Frank Corsentino"
+ },
+ {
+  "name": "DaiMon Tog",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S03E24",
+  "lastEpisode": "S03E24",
+  "episodes": [
+   {
+    "code": "S03E24",
+    "title": "M\u00e9nage \u00e0 Troi"
+   }
+  ],
+  "actorHint": "Frank Corsentino"
+ },
+ {
+  "name": "Alidar Jarok",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S03E10",
+  "lastEpisode": "S03E10",
+  "episodes": [
+   {
+    "code": "S03E10",
+    "title": "The Defector"
+   }
+  ],
+  "actorHint": "James Sloyan"
+ },
+ {
+  "name": "Amanda Rogers",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S06E06",
+  "lastEpisode": "S06E06",
+  "episodes": [
+   {
+    "code": "S06E06",
+    "title": "True Q"
+   }
+  ],
+  "actorHint": "Olivia d'Abo"
+ },
+ {
+  "name": "Ancient Humanoid",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S06E20",
+  "lastEpisode": "S06E20",
+  "episodes": [
+   {
+    "code": "S06E20",
+    "title": "The Chase"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Ardra",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S04E13",
+  "lastEpisode": "S04E13",
+  "episodes": [
+   {
+    "code": "S04E13",
+    "title": "Devil's Due"
+   }
+  ],
+  "actorHint": "Marta DuBois"
+ },
+ {
+  "name": "Benjamin Maxwell",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S04E12",
+  "lastEpisode": "S04E12",
+  "episodes": [
+   {
+    "code": "S04E12",
+    "title": "The Wounded"
+   }
+  ],
+  "actorHint": "Bob Gunton"
+ },
+ {
+  "name": "Calvin Hutchinson",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S06E18",
+  "lastEpisode": "S06E18",
+  "episodes": [
+   {
+    "code": "S06E18",
+    "title": "Starship Mine"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Clara Sutter",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S05E22",
+  "lastEpisode": "S05E22",
+  "episodes": [
+   {
+    "code": "S05E22",
+    "title": "Imaginary Friend"
+   }
+  ],
+  "actorHint": "Noley Thornton"
+ },
+ {
+  "name": "Clare Raymond",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S01E26",
+  "lastEpisode": "S01E26",
+  "episodes": [
+   {
+    "code": "S01E26",
+    "title": "The Neutral Zone"
+   }
+  ],
+  "actorHint": "Gracie Harrison"
+ },
+ {
+  "name": "Cyrus Redblock",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S01E12",
+  "lastEpisode": "S01E12",
+  "episodes": [
+   {
+    "code": "S01E12",
+    "title": "The Big Goodbye"
+   }
+  ],
+  "actorHint": "Lawrence Tierney"
+ },
+ {
+  "name": "DaiMon Lurin",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S06E07",
+  "lastEpisode": "S06E07",
+  "episodes": [
+   {
+    "code": "S06E07",
+    "title": "Rascals"
+   }
+  ],
+  "actorHint": "Mike Gomez"
+ },
+ {
+  "name": "Kamin",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S05E25",
+  "lastEpisode": "S05E25",
+  "episodes": [
+   {
+    "code": "S05E25",
+    "title": "The Inner Light"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Lal",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S03E16",
+  "lastEpisode": "S03E16",
+  "episodes": [
+   {
+    "code": "S03E16",
+    "title": "The Offspring"
+   }
+  ],
+  "actorHint": "Hallie Todd"
+ },
+ {
+  "name": "Montgomery Scott",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S06E04",
+  "lastEpisode": "S06E04",
+  "episodes": [
+   {
+    "code": "S06E04",
+    "title": "Relics"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Professor Moriarty",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S06E12",
+  "lastEpisode": "S06E12",
+  "episodes": [
+   {
+    "code": "S06E12",
+    "title": "Ship in a Bottle"
+   }
+  ],
+  "actorHint": "Daniel Davis"
+ },
+ {
+  "name": "Nicholas Locarno",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S05E19",
+  "lastEpisode": "S05E19",
+  "episodes": [
+   {
+    "code": "S05E19",
+    "title": "The First Duty"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Rachel Garrett",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S03E15",
+  "lastEpisode": "S03E15",
+  "episodes": [
+   {
+    "code": "S03E15",
+    "title": "Yesterday's Enterprise"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Richard Castillo",
+  "category": "character",
+  "count": 1,
+  "firstEpisode": "S03E15",
+  "lastEpisode": "S03E15",
+  "episodes": [
+   {
+    "code": "S03E15",
+    "title": "Yesterday's Enterprise"
+   }
+  ],
+  "actorHint": ""
+ }
+]

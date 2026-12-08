@@ -1,0 +1,4954 @@
+{
+ "mainCast": [
+  {
+   "actor": "Patrick Stewart",
+   "character": "Captain Jean-Luc Picard"
+  },
+  {
+   "actor": "Jonathan Frakes",
+   "character": "Commander William T. Riker"
+  },
+  {
+   "actor": "Brent Spiner",
+   "character": "Lt. Commander Data"
+  },
+  {
+   "actor": "Michael Dorn",
+   "character": "Lieutenant Worf"
+  },
+  {
+   "actor": "LeVar Burton",
+   "character": "Lt. Commander Geordi LaForge"
+  },
+  {
+   "actor": "Marina Sirtis",
+   "character": "Counselor Deanna Troi"
+  },
+  {
+   "actor": "Gates McFadden",
+   "character": "Dr. Beverly Crusher"
+  },
+  {
+   "actor": "Wil Wheaton",
+   "character": "Ensign Wesley Crusher"
+  },
+  {
+   "actor": "Denise Crosby",
+   "character": "Lt. Tasha Yar"
+  }
+ ],
+ "guestCast": {
+  "S01E01": [
+   {
+    "actor": "DeForest Kelley",
+    "character": "Admiral Leonard H. McCoy"
+   },
+   {
+    "actor": "John de Lancie",
+    "character": "Q"
+   },
+   {
+    "actor": "Michael Bell",
+    "character": "Groppler Zorn"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Tim Dang",
+    "character": "Main Bridge Security"
+   },
+   {
+    "actor": "Cary-Hiroyuki Tagawa",
+    "character": "Trial Bailiff"
+   },
+   {
+    "actor": "Chuck Hicks",
+    "character": "Officer"
+   },
+   {
+    "actor": "Jimmy Ortega",
+    "character": "Lieutenant Torres"
+   },
+   {
+    "actor": "Evelyn Guerrero",
+    "character": "Ensign"
+   },
+   {
+    "actor": "David Erskine",
+    "character": "Bandi Shopkeeper"
+   }
+  ],
+  "S01E02": [
+   {
+    "actor": "John de Lancie",
+    "character": "Q"
+   },
+   {
+    "actor": "Michael Bell",
+    "character": "Groppler Zorn"
+   },
+   {
+    "actor": "Tim Dang",
+    "character": "Main Bridge Security"
+   }
+  ],
+  "S01E03": [
+   {
+    "actor": "Brooke Bundy",
+    "character": "Sarah McDougal"
+   },
+   {
+    "actor": "Michael Rider",
+    "character": "Transporter Chief"
+   },
+   {
+    "actor": "Kenny Koch",
+    "character": "Kissing Crewman"
+   },
+   {
+    "actor": "Skip Stellrecht",
+    "character": "Engineering Crewman"
+   },
+   {
+    "actor": "Benjamin W. S. Lum",
+    "character": "Jim Shimoda"
+   },
+   {
+    "actor": "David Renan",
+    "character": "Conn"
+   }
+  ],
+  "S01E04": [
+   {
+    "actor": "Julian D. Christopher",
+    "character": "Hagon"
+   },
+   {
+    "actor": "Jessie Lawrence Ferguson",
+    "character": "Lutan"
+   },
+   {
+    "actor": "Karole Selmon",
+    "character": "Yareena"
+   },
+   {
+    "actor": "Michael Rider",
+    "character": "Transporter Chief"
+   }
+  ],
+  "S01E05": [
+   {
+    "actor": "Armin Shimerman",
+    "character": "Letek"
+   },
+   {
+    "actor": "Tracey Walter",
+    "character": "Kayron"
+   },
+   {
+    "actor": "Jake Dengel",
+    "character": "Mordoc"
+   },
+   {
+    "actor": "Darryl Henriques",
+    "character": "Portal"
+   },
+   {
+    "actor": "Mike Gomez",
+    "character": "Daimon Tarr"
+   }
+  ],
+  "S01E06": [
+   {
+    "actor": "Eric Menyuk",
+    "character": "The Traveler"
+   },
+   {
+    "actor": "Biff Yeager",
+    "character": "Lt. Cmdr. Argyle"
+   },
+   {
+    "actor": "Stanley Kamel",
+    "character": "Kosinski"
+   },
+   {
+    "actor": "Herta Ware",
+    "character": "Yvette Picard"
+   },
+   {
+    "actor": "Victoria Dillard",
+    "character": "Ballerina"
+   },
+   {
+    "actor": "Charles Dayton",
+    "character": "Crew Member"
+   }
+  ],
+  "S01E07": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Kavi Raz",
+    "character": "Lt. Cmdr. Singh"
+   },
+   {
+    "actor": "John Durbin",
+    "character": "Ssestar"
+   },
+   {
+    "actor": "Marc Alaimo",
+    "character": "Badar N'D'D"
+   }
+  ],
+  "S01E08": [
+   {
+    "actor": "Brenda Bakke",
+    "character": "Rivan"
+   },
+   {
+    "actor": "Jay Louden",
+    "character": "Liator"
+   },
+   {
+    "actor": "Brad Zerbst",
+    "character": "Nurse"
+   },
+   {
+    "actor": "Judith Jones",
+    "character": "Edo Girl"
+   },
+   {
+    "actor": "Eric Matthew",
+    "character": "Edo Boy #1"
+   },
+   {
+    "actor": "David Q. Combs",
+    "character": "First Mediator"
+   },
+   {
+    "actor": "Josh Clark",
+    "character": "Conn Officer"
+   },
+   {
+    "actor": "Richard Lavin",
+    "character": "Second Mediator"
+   },
+   {
+    "actor": "David M. Graves",
+    "character": "Edo Boy #2"
+   }
+  ],
+  "S01E09": [
+   {
+    "actor": "Frank Corsentino",
+    "character": "DaiMon Bok"
+   },
+   {
+    "actor": "Robert Towers",
+    "character": "Rata"
+   },
+   {
+    "actor": "Douglas Warhit",
+    "character": "Kazago"
+   }
+  ],
+  "S01E10": [
+   {
+    "actor": "John de Lancie",
+    "character": "Q"
+   },
+   {
+    "actor": "William A. Wallace",
+    "character": "Wesley"
+   },
+   {
+    "actor": "Elaine Nalee",
+    "character": "Klingon Survivor"
+   }
+  ],
+  "S01E11": [
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Lwaxana Troi"
+   },
+   {
+    "actor": "Carel Struycken",
+    "character": "Mr. Homn"
+   },
+   {
+    "actor": "Robert Knepper",
+    "character": "Wyatt Miller"
+   },
+   {
+    "actor": "Nan Martin",
+    "character": "Victoria Miller"
+   },
+   {
+    "actor": "Robert Ellenstein",
+    "character": "Steven Miller"
+   },
+   {
+    "actor": "Michael Rider",
+    "character": "Transporter Chief"
+   },
+   {
+    "actor": "Anna Katarina",
+    "character": "Valeda Wrenn"
+   },
+   {
+    "actor": "Danitza Kingsley",
+    "character": "Ariana"
+   },
+   {
+    "actor": "Raye Birk",
+    "character": "Wrenn"
+   },
+   {
+    "actor": "Armin Shimerman",
+    "character": "Betazoid Gift Box"
+   }
+  ],
+  "S01E12": [
+   {
+    "actor": "Lawrence Tierney",
+    "character": "Cyrus Redblock"
+   },
+   {
+    "actor": "Harvey Jason",
+    "character": "Felix Leech"
+   },
+   {
+    "actor": "William Boyett",
+    "character": "Dan Bell"
+   },
+   {
+    "actor": "David Selburg",
+    "character": "Whalen"
+   },
+   {
+    "actor": "Gary Armagnac",
+    "character": "Lt. McNary"
+   },
+   {
+    "actor": "Rhonda Aldrich",
+    "character": "Madeline"
+   },
+   {
+    "actor": "Mike Genovese",
+    "character": "Desk Sergeant"
+   },
+   {
+    "actor": "Dick Miller",
+    "character": "Vendor"
+   },
+   {
+    "actor": "Erik Cord",
+    "character": "Thug"
+   },
+   {
+    "actor": "Carolyn Allport",
+    "character": "Jessica Bradley"
+   }
+  ],
+  "S01E13": [
+   {
+    "actor": "Biff Yeager",
+    "character": "Lt. Cmdr. Argyle"
+   },
+   {
+    "actor": "Brent Spiner",
+    "character": "Lore"
+   }
+  ],
+  "S01E14": [
+   {
+    "actor": "Patricia McPherson",
+    "character": "Ariel"
+   },
+   {
+    "actor": "Karen Montgomery",
+    "character": "Beata"
+   },
+   {
+    "actor": "Sam Hennings",
+    "character": "Ramsey"
+   },
+   {
+    "actor": "Leonard Crofoot",
+    "character": "Trent"
+   }
+  ],
+  "S01E15": [
+   {
+    "actor": "Carolyn McCormick",
+    "character": "Minuet"
+   },
+   {
+    "actor": "Gene Dynarski",
+    "character": "Cmdr. Orfil Quinteros"
+   },
+   {
+    "actor": "Alexandra Johnson",
+    "character": "One Zero"
+   },
+   {
+    "actor": "Katy Boyer",
+    "character": "Zero One"
+   },
+   {
+    "actor": "Abdul Salaam El Razzac",
+    "character": "Bass Player"
+   },
+   {
+    "actor": "Jack Sheldon",
+    "character": "Piano Player"
+   },
+   {
+    "actor": "Iva Lane",
+    "character": "Zero Zero"
+   },
+   {
+    "actor": "Ron Brown",
+    "character": "Drummer"
+   },
+   {
+    "actor": "Kelli Ann McNally",
+    "character": "One One"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S01E16": [
+   {
+    "actor": "Michael Pataki",
+    "character": "Karnas"
+   },
+   {
+    "actor": "Clayton Rohner",
+    "character": "Admiral Mark Jameson"
+   },
+   {
+    "actor": "Marsha Hunt",
+    "character": "Anne Jameson"
+   }
+  ],
+  "S01E17": [
+   {
+    "actor": "Brenda Strong",
+    "character": "Rashella"
+   },
+   {
+    "actor": "Jerry Hardin",
+    "character": "Radue"
+   },
+   {
+    "actor": "Ivy Bethune",
+    "character": "Duana"
+   },
+   {
+    "actor": "Paul Lambert",
+    "character": "Melian"
+   },
+   {
+    "actor": "Jandi Swanson",
+    "character": "Katie"
+   },
+   {
+    "actor": "Concetta D'Agnese",
+    "character": "Toya"
+   },
+   {
+    "actor": "Jessica Bova",
+    "character": "Alexandra"
+   },
+   {
+    "actor": "Dierk Torsek",
+    "character": "Dr. Bernard"
+   },
+   {
+    "actor": "Michele Marsh",
+    "character": "Leda"
+   },
+   {
+    "actor": "Philip Waller",
+    "character": "Harry Bernard"
+   },
+   {
+    "actor": "Vanessa Bova",
+    "character": "Alexandra"
+   },
+   {
+    "actor": "Dan Mason",
+    "character": "Accolan"
+   },
+   {
+    "actor": "McKenzie Westmore",
+    "character": "Rose"
+   },
+   {
+    "actor": "Jeremy Wheaton",
+    "character": "Mason"
+   },
+   {
+    "actor": "Amy Wheaton",
+    "character": "Tara"
+   }
+  ],
+  "S01E18": [
+   {
+    "actor": "Walter Gotell",
+    "character": "Kurt Mandl"
+   },
+   {
+    "actor": "Elizabeth Lindsey",
+    "character": "Louisa Kim"
+   },
+   {
+    "actor": "Gerard Prendergast",
+    "character": "Bjorn Benson"
+   },
+   {
+    "actor": "Carolyne Barry",
+    "character": "Female Engineer"
+   },
+   {
+    "actor": "Mario Roccuzzo",
+    "character": "Arthur Malencon"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S01E19": [
+   {
+    "actor": "Ward Costello",
+    "character": "Admiral Gregroy Quinn"
+   },
+   {
+    "actor": "Robert Schenkkan",
+    "character": "Lt. Cmdr. Dexter Remmick"
+   },
+   {
+    "actor": "Robert Ito",
+    "character": "Tac. Officer Chang"
+   },
+   {
+    "actor": "Tasia Valenza",
+    "character": "T'Shanik"
+   },
+   {
+    "actor": "John Putch",
+    "character": "Mordock"
+   },
+   {
+    "actor": "Stephen Gregory",
+    "character": "Jake Kurland"
+   },
+   {
+    "actor": "Estee Chandler",
+    "character": "Oliana Mirren"
+   },
+   {
+    "actor": "Daniel Riordan",
+    "character": "Rondon"
+   },
+   {
+    "actor": "Brendan McKane",
+    "character": "Technician #1"
+   },
+   {
+    "actor": "Wyatt Knight",
+    "character": "Technician #2"
+   }
+  ],
+  "S01E20": [
+   {
+    "actor": "Vaughn Armstrong",
+    "character": "Captain Korris"
+   },
+   {
+    "actor": "Charles H. Hyman",
+    "character": "Lt. Konmel"
+   },
+   {
+    "actor": "David Froman",
+    "character": "K'nera"
+   },
+   {
+    "actor": "Brad Zerbst",
+    "character": "Nurse"
+   },
+   {
+    "actor": "Dennis Madalone",
+    "character": "Ramos"
+   },
+   {
+    "actor": "Robert Bauer",
+    "character": "Kunivas"
+   }
+  ],
+  "S01E21": [
+   {
+    "actor": "Marco Rodr\u00edguez",
+    "character": "Capt. Paul Rice"
+   },
+   {
+    "actor": "Julia Nickson",
+    "character": "Ensign Lian T'Su"
+   },
+   {
+    "actor": "Vyto Ruginis",
+    "character": "Chief Engineer Logan"
+   },
+   {
+    "actor": "Vincent Schiavelli",
+    "character": "Peddler"
+   },
+   {
+    "actor": "George De La Pena",
+    "character": "Lt. Jnr. Grade. Orfil Solis"
+   }
+  ],
+  "S01E22": [
+   {
+    "actor": "Judson Scott",
+    "character": "Sobi"
+   },
+   {
+    "actor": "Merritt Butrick",
+    "character": "T'Jon"
+   },
+   {
+    "actor": "Richard Lineback",
+    "character": "Romas"
+   },
+   {
+    "actor": "Kimberley Farr",
+    "character": "Langor"
+   }
+  ],
+  "S01E23": [
+   {
+    "actor": "Mart McCesney",
+    "character": "Armus"
+   },
+   {
+    "actor": "Brad Zerbst",
+    "character": "Nurse"
+   },
+   {
+    "actor": "Walker Boone",
+    "character": "Lt. Commander Leland T. Lynch"
+   },
+   {
+    "actor": "Raymond Forchion",
+    "character": "Lt. Ben Prieto"
+   },
+   {
+    "actor": "Ron Gans",
+    "character": "Voice of Armus"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S01E24": [
+   {
+    "actor": "Michelle Phillips",
+    "character": "Jenice Manheim"
+   },
+   {
+    "actor": "Rod Loomis",
+    "character": "Dr. Paul Manheim"
+   },
+   {
+    "actor": "Lance Spellerberg",
+    "character": "Ensign Herbert"
+   },
+   {
+    "actor": "Isabel Lorca",
+    "character": "Gabrielle"
+   },
+   {
+    "actor": "Dan Kern",
+    "character": "Lt. Dean"
+   },
+   {
+    "actor": "Jean-Paul Vignon",
+    "character": "Edouard"
+   },
+   {
+    "actor": "Kelly Ashmore",
+    "character": "Francine"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S01E25": [
+   {
+    "actor": "Ward Costello",
+    "character": "Admiral Gregroy Quinn"
+   },
+   {
+    "actor": "Robert Schenkkan",
+    "character": "Lt. Cmdr. Dexter Remmick"
+   },
+   {
+    "actor": "Michael Berryman",
+    "character": "Capt. Rixx"
+   },
+   {
+    "actor": "Henry Darrow",
+    "character": "Admiral Savar"
+   },
+   {
+    "actor": "Ursaline Bryant",
+    "character": "Capt. Tryla Scott"
+   },
+   {
+    "actor": "Ray Reinhardt",
+    "character": "Admiral Aaron"
+   },
+   {
+    "actor": "Jonathan Farwell",
+    "character": "Capt. Walker Keel"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S01E26": [
+   {
+    "actor": "Peter Mark Richman",
+    "character": "Ralph Offenhouse"
+   },
+   {
+    "actor": "Leon Rippy",
+    "character": "Sonny Clemonds"
+   },
+   {
+    "actor": "Marc Alaimo",
+    "character": "Cmdr. Tebok"
+   },
+   {
+    "actor": "Anthony James",
+    "character": "Sub-Cmdr. Thei"
+   },
+   {
+    "actor": "Gracie Harrison",
+    "character": "Clare Raymond"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Peter Lauritson",
+    "character": "Thomas Raymond"
+   }
+  ],
+  "S02E01": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Seymour Cassel",
+    "character": "Lt. Cmdr. Hester Dealt"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "R.J. Williams",
+    "character": "Ian Andrew Troi"
+   },
+   {
+    "actor": "Dawn Arnemann",
+    "character": "Miss Gladstone"
+   },
+   {
+    "actor": "Dore Keller",
+    "character": "Crewman"
+   },
+   {
+    "actor": "Zachary Benjamin",
+    "character": "Young Ian"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S02E02": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Earl Boen",
+    "character": "Nagilum"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Charles Douglass",
+    "character": "Ensign Haskell"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S02E03": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Daniel Davis",
+    "character": "Professor Moriarty"
+   },
+   {
+    "actor": "Alan Shearman",
+    "character": "Lestrade"
+   },
+   {
+    "actor": "Anne Ramsay",
+    "character": "Ensign Clancy"
+   },
+   {
+    "actor": "Biff Manard",
+    "character": "Ruffian"
+   },
+   {
+    "actor": "Richard Merson",
+    "character": "Pie Man"
+   },
+   {
+    "actor": "Diz White",
+    "character": "Prostitute"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Mark Wilson",
+    "character": "Holodeck Character"
+   }
+  ],
+  "S02E04": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Joe Piscopo",
+    "character": "The Comic"
+   },
+   {
+    "actor": "Billy Campbell",
+    "character": "Captain Thadiun Okona"
+   },
+   {
+    "actor": "Rosalind Allen",
+    "character": "Yanar"
+   },
+   {
+    "actor": "Albert Stratton",
+    "character": "Kushell"
+   },
+   {
+    "actor": "Kieran Mulroney",
+    "character": "Benzan"
+   },
+   {
+    "actor": "Douglas Rowe",
+    "character": "Debin"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Teri Hatcher",
+    "character": "Lt. Bronwyn G. Robinson"
+   },
+   {
+    "actor": "Juliet Cesario",
+    "character": "Lt. Baji"
+   }
+  ],
+  "S02E05": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Randy Oglesby",
+    "character": "Scholar"
+   },
+   {
+    "actor": "Howie Seago",
+    "character": "Riva"
+   },
+   {
+    "actor": "Leo Damian",
+    "character": "Adonis"
+   },
+   {
+    "actor": "Marnie Mosiman",
+    "character": "Woman"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Richard Lavin",
+    "character": "Warrior #1"
+   },
+   {
+    "actor": "John Garrett",
+    "character": "Lieutenant"
+   },
+   {
+    "actor": "Chip Heller",
+    "character": "Warrior #2"
+   }
+  ],
+  "S02E06": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Barbara Alyn Woods",
+    "character": "Kareen Brianon"
+   },
+   {
+    "actor": "Suzie Plakson",
+    "character": "Lt. Selar"
+   },
+   {
+    "actor": "William Morgan Sheppard",
+    "character": "Dr. Ira Graves"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S02E07": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Patricia Smith",
+    "character": "Dr. Sara Kingsley"
+   },
+   {
+    "actor": "Scott Trost",
+    "character": "Transporter Ensign"
+   },
+   {
+    "actor": "J. Patrick McNamara",
+    "character": "Captain Tagget"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "George Baxter-Holder",
+    "character": "Child from station"
+   }
+  ],
+  "S02E08": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Brian Thompson",
+    "character": "Lt. Klag"
+   },
+   {
+    "actor": "John Putch",
+    "character": "Ensign Mendon"
+   },
+   {
+    "actor": "Chris Latta",
+    "character": "Captain Kargan"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Peter Parros",
+    "character": "Tactics Officer"
+   },
+   {
+    "actor": "Laura Drake",
+    "character": "Vekma"
+   }
+  ],
+  "S02E09": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Clyde Kusatsu",
+    "character": "Admiral Nakamura"
+   },
+   {
+    "actor": "Brian Brophy",
+    "character": "Cmdr. Bruce Maddox"
+   },
+   {
+    "actor": "Amanda McBroom",
+    "character": "Captain Phillipa Louvois"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S02E10": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Jamie Hubbard",
+    "character": "Salia"
+   },
+   {
+    "actor": "Paddi Edwards",
+    "character": "Anya"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "M\u00e4dchen Amick",
+    "character": "Anya as Teenage Girl"
+   },
+   {
+    "actor": "Cindy Sorenson",
+    "character": "Animal Anya"
+   },
+   {
+    "actor": "Jennifer Barlow",
+    "character": "Ensign Gibson"
+   },
+   {
+    "actor": "Peter Neptune",
+    "character": "Aron"
+   }
+  ],
+  "S02E11": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Carolyn Seymour",
+    "character": "Sub Cmdr. Taris"
+   },
+   {
+    "actor": "Dana Sparks",
+    "character": "Tactical Officer"
+   },
+   {
+    "actor": "Thalmus Rasulala",
+    "character": "Captain Donald Varley"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Folkert Schmidt",
+    "character": "Doctor"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S02E12": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Noble Willingham",
+    "character": "Texas"
+   },
+   {
+    "actor": "Sam Anderson",
+    "character": "Assistant Manager"
+   },
+   {
+    "actor": "Jill Jacobson",
+    "character": "Vanessa"
+   },
+   {
+    "actor": "Leo Garcia",
+    "character": "Bellboy"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Gregory Beecroft",
+    "character": "Mickey D"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S02E13": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   }
+  ],
+  "S02E14": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Mitchell Ryan",
+    "character": "Kyle Riker"
+   },
+   {
+    "actor": "Lance Spellerberg",
+    "character": "Ensign Herbert"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "John Tesh",
+    "character": "K'Tesh"
+   }
+  ],
+  "S02E15": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Nikki Cox",
+    "character": "Sarjenka"
+   },
+   {
+    "actor": "Nicholas Cascone",
+    "character": "Davies"
+   },
+   {
+    "actor": "Whitney Rydbeck",
+    "character": "Alans"
+   },
+   {
+    "actor": "Ann Gillespie",
+    "character": "Ensign Hildebrant"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S02E16": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "John de Lancie",
+    "character": "Q"
+   },
+   {
+    "actor": "Lycia Naff",
+    "character": "Ensign Sonya Gomez"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Rob Bowman",
+    "character": "Voice of the Borg"
+   }
+  ],
+  "S02E17": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Lycia Naff",
+    "character": "Ensign Sonya Gomez"
+   },
+   {
+    "actor": "Tzi Ma",
+    "character": "Biomolecular Physiologist"
+   },
+   {
+    "actor": "Daniel Benzali",
+    "character": "Surgeon"
+   },
+   {
+    "actor": "Leslie Morris",
+    "character": "Reginod"
+   },
+   {
+    "actor": "Chris Latta",
+    "character": "Captain Grebnedlog"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S02E18": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Jon DeVries",
+    "character": "Granger"
+   },
+   {
+    "actor": "Barrie Ingham",
+    "character": "Danilo Odell"
+   },
+   {
+    "actor": "Rosalyn Landor",
+    "character": "Brenna Odell"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S02E19": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Mick Fleetwood",
+    "character": "Antidean Dignitary"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Lwaxana Troi"
+   },
+   {
+    "actor": "Carel Struycken",
+    "character": "Mr. Homn"
+   },
+   {
+    "actor": "Rhonda Aldrich",
+    "character": "Madeline"
+   },
+   {
+    "actor": "Robert Costanzo",
+    "character": "Slade Bender"
+   },
+   {
+    "actor": "Rod Arrants",
+    "character": "Rex"
+   },
+   {
+    "actor": "Robert O'Reilly",
+    "character": "Scarface"
+   },
+   {
+    "actor": "Wren T. Brown",
+    "character": "Transporter Pilot"
+   }
+  ],
+  "S02E20": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Suzie Plakson",
+    "character": "K'Ehleyr"
+   },
+   {
+    "actor": "Lance LeGault",
+    "character": "K'Temoc"
+   },
+   {
+    "actor": "Georgann Johnson",
+    "character": "Admiral Gromek"
+   },
+   {
+    "actor": "Anne Ramsay",
+    "character": "Ensign Clancy"
+   },
+   {
+    "actor": "Diedrich Bader",
+    "character": "Tactical Crewman"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S02E21": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Armin Shimerman",
+    "character": "DaiMon Bractor"
+   },
+   {
+    "actor": "David L. Lander",
+    "character": "Ferengi Tactician"
+   },
+   {
+    "actor": "Roy Brocksmith",
+    "character": "Sirna Kolrami"
+   },
+   {
+    "actor": "Glenn Morshower",
+    "character": "Ensign Burke"
+   },
+   {
+    "actor": "Leslie Neale",
+    "character": "Ensign Nagel"
+   }
+  ],
+  "S02E22": [
+   {
+    "actor": "Diana Muldaur",
+    "character": "Dr. Katharine Pulaski"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   }
+  ],
+  "S03E01": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Ken Jenkins",
+    "character": "Dr. Paul Stubbs"
+   },
+   {
+    "actor": "Randal Patrick",
+    "character": "Crewman"
+   },
+   {
+    "actor": "Mary McCusker",
+    "character": "Nurse"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Scott Grimes",
+    "character": "Eric"
+   },
+   {
+    "actor": "Amy O'Neill",
+    "character": "Annette"
+   }
+  ],
+  "S03E02": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Eileen Seeley",
+    "character": "Ard'rian McKenzie"
+   },
+   {
+    "actor": "Mark L. Taylor",
+    "character": "Haritath"
+   },
+   {
+    "actor": "Richard Allen",
+    "character": "Noe"
+   },
+   {
+    "actor": "Mart McCesney",
+    "character": "Sheliak"
+   },
+   {
+    "actor": "Grainger Hines",
+    "character": "Gosheven"
+   }
+  ],
+  "S03E03": [
+   {
+    "actor": "Anne Haney",
+    "character": "Rishon Uxbridge"
+   },
+   {
+    "actor": "John Anderson",
+    "character": "Kevin Uxbridge"
+   }
+  ],
+  "S03E04": [
+   {
+    "actor": "Pamela Adlon",
+    "character": "Oji"
+   },
+   {
+    "actor": "Ray Wise",
+    "character": "Liko"
+   },
+   {
+    "actor": "Kathryn Leigh Scott",
+    "character": "Nuria"
+   },
+   {
+    "actor": "James Greene",
+    "character": "Dr. Barron"
+   },
+   {
+    "actor": "John McLiam",
+    "character": "Fento"
+   },
+   {
+    "actor": "Lois Hall",
+    "character": "Mary Warren"
+   },
+   {
+    "actor": "James McIntire",
+    "character": "Hali"
+   }
+  ],
+  "S03E05": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Gabriel Damon",
+    "character": "Jeremy Aster"
+   },
+   {
+    "actor": "Susan Powell",
+    "character": "Marla Aster"
+   },
+   {
+    "actor": "Raymond D. Turner",
+    "character": "Teacher"
+   }
+  ],
+  "S03E06": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Susan Gibney",
+    "character": "Dr. Leah Brahms"
+   },
+   {
+    "actor": "Julie Warner",
+    "character": "Christy Henshaw"
+   },
+   {
+    "actor": "Albert Hall",
+    "character": "Galek Dar"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S03E07": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Andreas Katsulas",
+    "character": "Tomalak"
+   },
+   {
+    "actor": "John Snyder",
+    "character": "Centurion Bochra"
+   },
+   {
+    "actor": "Steve Rankin",
+    "character": "Centurion Patahk"
+   }
+  ],
+  "S03E08": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Matt McCoy",
+    "character": "Devinoni Ral"
+   },
+   {
+    "actor": "Elizabeth Hoffman",
+    "character": "Premier Bhavani"
+   },
+   {
+    "actor": "Castulo Guerra",
+    "character": "Dr. Seth Mendoza"
+   },
+   {
+    "actor": "Kevin Peter Hall",
+    "character": "Leyor"
+   },
+   {
+    "actor": "Dan Shor",
+    "character": "Dr. Arridor"
+   },
+   {
+    "actor": "Scott Thomson",
+    "character": "DaiMon Goss"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S03E09": [
+   {
+    "actor": "Joey Aresco",
+    "character": "Brull"
+   },
+   {
+    "actor": "Lisa Wilcox",
+    "character": "Yuta"
+   },
+   {
+    "actor": "Stephen Lee",
+    "character": "Chorgan"
+   },
+   {
+    "actor": "Nancy Parsons",
+    "character": "Marouk"
+   },
+   {
+    "actor": "Marc Lawrence",
+    "character": "Volnoth"
+   },
+   {
+    "actor": "Elkanah Burns",
+    "character": "Temarek"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S03E10": [
+   {
+    "actor": "Andreas Katsulas",
+    "character": "Tomalak"
+   },
+   {
+    "actor": "John Hancock",
+    "character": "Admiral Haden"
+   },
+   {
+    "actor": "James Sloyan",
+    "character": "Alidar Jarok"
+   },
+   {
+    "actor": "Simon Templeman",
+    "character": "John Bates"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Patrick Stewart",
+    "character": "Michael Williams"
+   }
+  ],
+  "S03E11": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "James Cromwell",
+    "character": "Nayrok"
+   },
+   {
+    "actor": "Jeff McCarthy",
+    "character": "Roga Danar"
+   },
+   {
+    "actor": "Andrew Bicknell",
+    "character": "Wagnor"
+   },
+   {
+    "actor": "J. Michael Flynn",
+    "character": "Zayner"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S03E12": [
+   {
+    "actor": "Kerrie Keane",
+    "character": "Alexana Devos"
+   },
+   {
+    "actor": "Richard Cox",
+    "character": "Kyril Finn"
+   },
+   {
+    "actor": "Fred G. Smith",
+    "character": "Policeman"
+   },
+   {
+    "actor": "Marc Buckland",
+    "character": "Katik Shaw"
+   },
+   {
+    "actor": "Christopher Pettiet",
+    "character": "Ansata"
+   }
+  ],
+  "S03E13": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "John de Lancie",
+    "character": "Q"
+   },
+   {
+    "actor": "Richard Cansino",
+    "character": "Dr. Garin"
+   },
+   {
+    "actor": "Betty Muramoto",
+    "character": "Bre'el Scientist"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Corbin Bernsen",
+    "character": "Q"
+   },
+   {
+    "actor": "Tim McCormack",
+    "character": "Bennett"
+   },
+   {
+    "actor": "Sandra Wild",
+    "character": "Fantasy Woman"
+   }
+  ],
+  "S03E14": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Mark Margolis",
+    "character": "Dr. Nel Apgar"
+   },
+   {
+    "actor": "Craig Richard Nelson",
+    "character": "Krag"
+   },
+   {
+    "actor": "Gina Hecht",
+    "character": "Manua Apgar"
+   },
+   {
+    "actor": "Juliana Donald",
+    "character": "Tayna"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S03E15": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Denise Crosby",
+    "character": "Lt. Tasha Yar"
+   },
+   {
+    "actor": "Christopher McDonald",
+    "character": "Lt. Richard Castillo"
+   },
+   {
+    "actor": "Tricia O'Neil",
+    "character": "Captain Rachel Garrett"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S03E16": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Hallie Todd",
+    "character": "Lal"
+   },
+   {
+    "actor": "Nicolas Coster",
+    "character": "Admiral Anthony Haftel"
+   },
+   {
+    "actor": "James G. Becker",
+    "character": "Crewman"
+   },
+   {
+    "actor": "Diane Moser",
+    "character": "Crewman"
+   },
+   {
+    "actor": "Maria Leone",
+    "character": "Crewman"
+   },
+   {
+    "actor": "Hayne Bayle",
+    "character": "Crewman"
+   },
+   {
+    "actor": "Judyann Elder",
+    "character": "Lt. Ballard"
+   },
+   {
+    "actor": "Leonard Crofoot",
+    "character": "Robotic Lal"
+   }
+  ],
+  "S03E17": [
+   {
+    "actor": "Tony Todd",
+    "character": "Kurn"
+   },
+   {
+    "actor": "Charles Cooper",
+    "character": "K'mpec"
+   },
+   {
+    "actor": "Patrick Massett",
+    "character": "Duras"
+   },
+   {
+    "actor": "Thelma Lee",
+    "character": "Kalest"
+   },
+   {
+    "actor": "J. Teddy Davis",
+    "character": "Transporter Tech."
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Mark Wilson",
+    "character": "Klingon Council Member"
+   }
+  ],
+  "S03E18": [
+   {
+    "actor": "Jeff Rector",
+    "character": "Alien #2"
+   },
+   {
+    "actor": "Jerry Rector",
+    "character": "Alien #1"
+   },
+   {
+    "actor": "Joycelyn O'Brien",
+    "character": "Cadet Mitena Haro"
+   },
+   {
+    "actor": "Reiner Sch\u00f6ne",
+    "character": "Esoqq"
+   },
+   {
+    "actor": "Stephen Markle",
+    "character": "Kova Tholl"
+   }
+  ],
+  "S03E19": [
+   {
+    "actor": "Jennifer Hetrick",
+    "character": "Vash"
+   },
+   {
+    "actor": "Michael Champion",
+    "character": "Boratus"
+   },
+   {
+    "actor": "Karen Landry",
+    "character": "Ajur"
+   },
+   {
+    "actor": "Max Grod\u00e9nchik",
+    "character": "Sovak"
+   },
+   {
+    "actor": "Deirdre Imershein",
+    "character": "Joval"
+   }
+  ],
+  "S03E20": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Harry Groener",
+    "character": "Tam Elbrun"
+   },
+   {
+    "actor": "Michael Cavanaugh",
+    "character": "Captain Robert DeSoto"
+   },
+   {
+    "actor": "Peter Vogt",
+    "character": "Romulan Commander"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S03E21": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Dwight Schultz",
+    "character": "Lt. Reginald \"Reg\" Barclay III"
+   },
+   {
+    "actor": "Charley Lang",
+    "character": "Duffy"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S03E22": [
+   {
+    "actor": "Saul Rubinek",
+    "character": "Kivas Fajo"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Nehemiah Persoff",
+    "character": "Palor Toff"
+   },
+   {
+    "actor": "Jane Daly",
+    "character": "Varria"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S03E23": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Mark Lenard",
+    "character": "Sarek"
+   },
+   {
+    "actor": "Joanna Miles",
+    "character": "Perrin"
+   },
+   {
+    "actor": "Rocco Sisto",
+    "character": "Sakkath"
+   },
+   {
+    "actor": "William Denis",
+    "character": "Ki Mendrossen"
+   },
+   {
+    "actor": "John H. Francis",
+    "character": "Science Officer"
+   }
+  ],
+  "S03E24": [
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Lwaxana Troi"
+   },
+   {
+    "actor": "Carel Struycken",
+    "character": "Mr. Homn"
+   },
+   {
+    "actor": "Ethan Phillips",
+    "character": "Dr. Farek"
+   },
+   {
+    "actor": "Peter Marx",
+    "character": "Nibor"
+   },
+   {
+    "actor": "Frank Corsentino",
+    "character": "DaiMon Tog"
+   },
+   {
+    "actor": "Rudolph Willrich",
+    "character": "Reittan Grax"
+   }
+  ],
+  "S03E25": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Julie Warner",
+    "character": "Christy Henshaw"
+   },
+   {
+    "actor": "Patti Tippo",
+    "character": "Nurse Temple"
+   },
+   {
+    "actor": "Charles Dennis",
+    "character": "Cmdr. Sunad"
+   },
+   {
+    "actor": "Mark La Mura",
+    "character": "John Doe"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S03E26": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Elizabeth Dennehy",
+    "character": "Lt. Cmdr. Elizabeth Shelby"
+   },
+   {
+    "actor": "George Murdock",
+    "character": "Admiral J. P. Hanson"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E01": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Elizabeth Dennehy",
+    "character": "Lt. Cmdr. Elizabeth Shelby"
+   },
+   {
+    "actor": "George Murdock",
+    "character": "Admiral J. P. Hanson"
+   },
+   {
+    "actor": "Todd Merrill",
+    "character": "Ensign Gleason"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E02": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Georgia Brown",
+    "character": "Helena Rozhenko"
+   },
+   {
+    "actor": "Theodore Bikel",
+    "character": "Sergey Rozhenko"
+   },
+   {
+    "actor": "Dennis Creaghan",
+    "character": "Louis"
+   },
+   {
+    "actor": "Samantha Eggar",
+    "character": "Marie Picard"
+   },
+   {
+    "actor": "Jeremy Kemp",
+    "character": "Robert Picard"
+   },
+   {
+    "actor": "Doug Wert",
+    "character": "Jack Crusher"
+   },
+   {
+    "actor": "David Birkin",
+    "character": "Rene Picard"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E03": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Cory Danziger",
+    "character": "Jake Potts"
+   },
+   {
+    "actor": "Brent Spiner",
+    "character": "Lore"
+   },
+   {
+    "actor": "Brent Spiner",
+    "character": "Dr. Noonien Soong"
+   },
+   {
+    "actor": "James Lashly",
+    "character": "Ensign Kopf"
+   },
+   {
+    "actor": "Adam Ryen",
+    "character": "Willie Potts"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E04": [
+   {
+    "actor": "Chad Allen",
+    "character": "Jono"
+   },
+   {
+    "actor": "Sherman Howard",
+    "character": "Captain Endar"
+   },
+   {
+    "actor": "Barbara Townsend",
+    "character": "Admiral Connaught Rossa"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E05": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Eric Menyuk",
+    "character": "The Traveler"
+   },
+   {
+    "actor": "Bill Erwin",
+    "character": "Dr. Dalen Quaice"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E06": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Beth Toussaint",
+    "character": "Ishara Yar"
+   },
+   {
+    "actor": "Don Mirault",
+    "character": "Hayne"
+   },
+   {
+    "actor": "Vladimir Velasco",
+    "character": "Tan Tsu"
+   },
+   {
+    "actor": "Christopher Michael",
+    "character": "Coalition Lieutenant"
+   }
+  ],
+  "S04E07": [
+   {
+    "actor": "Robert O'Reilly",
+    "character": "Gowron"
+   },
+   {
+    "actor": "Suzie Plakson",
+    "character": "K'Ehleyr"
+   },
+   {
+    "actor": "Charles Cooper",
+    "character": "K'mpec"
+   },
+   {
+    "actor": "Patrick Massett",
+    "character": "Duras"
+   },
+   {
+    "actor": "Jon Paul Steuer",
+    "character": "Alexander Rozhenko"
+   },
+   {
+    "actor": "April Grace",
+    "character": "Transporter Chief Maggie Hubbell"
+   },
+   {
+    "actor": "Michael Rider",
+    "character": "Security Guard"
+   },
+   {
+    "actor": "Mirron E. Willis",
+    "character": "Vorn"
+   },
+   {
+    "actor": "Basil Wallace",
+    "character": "Kling Guard #1"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E08": [
+   {
+    "actor": "Andreas Katsulas",
+    "character": "Tomalak"
+   },
+   {
+    "actor": "April Grace",
+    "character": "Transporter Chief Maggie Hubbell"
+   },
+   {
+    "actor": "Carolyn McCormick",
+    "character": "Minuet"
+   },
+   {
+    "actor": "Chris Demetral",
+    "character": "Jean-Luc / Ethan"
+   },
+   {
+    "actor": "George O'Hanlon, Jr.",
+    "character": "Transporter Chief"
+   },
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Todd Merrill",
+    "character": "Ensign Gleason"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Dana Tjowander",
+    "character": "Barash"
+   }
+  ],
+  "S04E09": [
+   {
+    "actor": "Mary Kohnert",
+    "character": "Ensign Tess Allenby"
+   },
+   {
+    "actor": "Nick Tate",
+    "character": "Dirgo"
+   },
+   {
+    "actor": "Kim Hamilton",
+    "character": "Chairman Songi"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E10": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Mary Kohnert",
+    "character": "Ensign Tess Allenby"
+   },
+   {
+    "actor": "Kim Braden",
+    "character": "Ensign Janet Brooks"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E11": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Rosalind Chao",
+    "character": "Keiko O'Brien"
+   },
+   {
+    "actor": "Alan Scarfe",
+    "character": "Admiral Mendak"
+   },
+   {
+    "actor": "Sierra Pecheur",
+    "character": "T'Pel"
+   },
+   {
+    "actor": "April Grace",
+    "character": "Transporter Chief Maggie Hubbell"
+   },
+   {
+    "actor": "Shelly Desai",
+    "character": "V'Sal"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E12": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Rosalind Chao",
+    "character": "Keiko O'Brien"
+   },
+   {
+    "actor": "John Hancock",
+    "character": "Admiral Haden"
+   },
+   {
+    "actor": "Marco Rodr\u00edguez",
+    "character": "Glinn Telle"
+   },
+   {
+    "actor": "Marc Alaimo",
+    "character": "Gul Macet"
+   },
+   {
+    "actor": "Bob Gunton",
+    "character": "Benjamin Maxwell"
+   },
+   {
+    "actor": "Time Winters",
+    "character": "Glinn Daro"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E13": [
+   {
+    "actor": "Marcelo Tubert",
+    "character": "Jared"
+   },
+   {
+    "actor": "Marta DuBois",
+    "character": "Ardra"
+   },
+   {
+    "actor": "Paul Lambert",
+    "character": "Dr. Clarke"
+   },
+   {
+    "actor": "Thad Lamey",
+    "character": "Devil Monster"
+   },
+   {
+    "actor": "Tom Magee",
+    "character": "Klingon Monster"
+   },
+   {
+    "actor": "William Glover",
+    "character": "Marley"
+   }
+  ],
+  "S04E14": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Pamela Winslow",
+    "character": "Ensign McKnight"
+   },
+   {
+    "actor": "Rhonda Aldrich",
+    "character": "Madeline"
+   },
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Tom Knickerbocker",
+    "character": "Gunman"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E15": [
+   {
+    "actor": "Bebe Neuwirth",
+    "character": "Lanel"
+   },
+   {
+    "actor": "Carolyn Seymour",
+    "character": "Mirasta Yale"
+   },
+   {
+    "actor": "George Coe",
+    "character": "Avel Durken"
+   },
+   {
+    "actor": "George Hearn",
+    "character": "Berel"
+   },
+   {
+    "actor": "Michael Ensign",
+    "character": "Krola"
+   },
+   {
+    "actor": "Steven Anderson",
+    "character": "Dr. Nilrem"
+   },
+   {
+    "actor": "Sachi Parker",
+    "character": "Dr. Tava"
+   }
+  ],
+  "S04E16": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Lanai Chapman",
+    "character": "Ensign Sariel Rager"
+   },
+   {
+    "actor": "Susan Gibney",
+    "character": "Dr. Leah Brahms"
+   },
+   {
+    "actor": "Jana Marie Hupp",
+    "character": "Ensign Pavlik"
+   },
+   {
+    "actor": "April Grace",
+    "character": "Transporter Chief Maggie Hubbell"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E17": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Rosalind Chao",
+    "character": "Keiko O'Brien"
+   },
+   {
+    "actor": "Lanai Chapman",
+    "character": "Ensign Sariel Rager"
+   },
+   {
+    "actor": "Craig Hurley",
+    "character": "Ensign Peeples"
+   },
+   {
+    "actor": "Shaun Duke",
+    "character": "Ensign Gillespie"
+   },
+   {
+    "actor": "Brian Tochi",
+    "character": "Ensign Kenny Lin"
+   },
+   {
+    "actor": "John Vickery",
+    "character": "Andrus Hagan"
+   },
+   {
+    "actor": "Deborah Taylor",
+    "character": "Captain Chantel Zaheva"
+   }
+  ],
+  "S04E18": [
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Maryann Plunkett",
+    "character": "Lt. Cmdr. Susanna Leijten"
+   },
+   {
+    "actor": "Dennis Madalone",
+    "character": "Transporter Technician Hendrick"
+   },
+   {
+    "actor": "Amick Byram",
+    "character": "Lt. Hickman"
+   },
+   {
+    "actor": "Mona Grudt",
+    "character": "Ensign Graham"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E19": [
+   {
+    "actor": "Dwight Schultz",
+    "character": "Lt. Reginald \"Reg\" Barclay III"
+   },
+   {
+    "actor": "Jim Norton",
+    "character": "Albert Einstein"
+   },
+   {
+    "actor": "Kay E. Kuter",
+    "character": "Cytherian"
+   },
+   {
+    "actor": "Page Leong",
+    "character": "Ensign April Anaya"
+   },
+   {
+    "actor": "Saxon Trainor",
+    "character": "Lt. Linda Larson"
+   },
+   {
+    "actor": "David Coburn",
+    "character": "Ensign Brower"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E20": [
+   {
+    "actor": "John de Lancie",
+    "character": "Q"
+   },
+   {
+    "actor": "Jennifer Hetrick",
+    "character": "Vash"
+   },
+   {
+    "actor": "Clive Revill",
+    "character": "Sir Guy"
+   },
+   {
+    "actor": "Joi Staton",
+    "character": "Servant"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E21": [
+   {
+    "actor": "Spencer Garrett",
+    "character": "Simon Tarses"
+   },
+   {
+    "actor": "Bruce French",
+    "character": "Sabin Genestra"
+   },
+   {
+    "actor": "Jean Simmons",
+    "character": "Rear Admiral Norah Satie"
+   },
+   {
+    "actor": "Henry Woronicz",
+    "character": "Lt. J'Dan"
+   },
+   {
+    "actor": "Earl Billings",
+    "character": "Admiral Thomas Henry"
+   },
+   {
+    "actor": "Ann Shea",
+    "character": "Nellen Tore"
+   }
+  ],
+  "S04E22": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Lwaxana Troi"
+   },
+   {
+    "actor": "Carel Struycken",
+    "character": "Mr. Homn"
+   },
+   {
+    "actor": "Michelle Forbes",
+    "character": "Dara"
+   },
+   {
+    "actor": "David Ogden Stiers",
+    "character": "Dr. Timicin"
+   },
+   {
+    "actor": "Terence McNally",
+    "character": "B'Tardat"
+   }
+  ],
+  "S04E23": [
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Barbara Tarbuck",
+    "character": "Governor Leka Trion"
+   },
+   {
+    "actor": "Franc Luz",
+    "character": "Ambassador Odan"
+   },
+   {
+    "actor": "William Newman",
+    "character": "Kalin Trose"
+   },
+   {
+    "actor": "Nicole Orth-Pallavicini",
+    "character": "Kareel"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Robert Harper",
+    "character": "Lathal Bine"
+   }
+  ],
+  "S04E24": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Lawrence Dobkin",
+    "character": "Ambassador Kell"
+   },
+   {
+    "actor": "John Fleck",
+    "character": "Taibak"
+   },
+   {
+    "actor": "Edward Wiley",
+    "character": "Governor Vagh"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Denise Crosby",
+    "character": "Commander Sela"
+   }
+  ],
+  "S04E25": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Rosalind Chao",
+    "character": "Keiko O'Brien"
+   },
+   {
+    "actor": "Pamela Winslow",
+    "character": "Ensign McKnight"
+   },
+   {
+    "actor": "Michele Scarabelli",
+    "character": "Lt. Jenna D'Sora"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S04E26": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Robert O'Reilly",
+    "character": "Gowron"
+   },
+   {
+    "actor": "Tony Todd",
+    "character": "Kurn"
+   },
+   {
+    "actor": "Gwynyth Walsh",
+    "character": "B'Etor"
+   },
+   {
+    "actor": "Barbara March",
+    "character": "Lursa"
+   },
+   {
+    "actor": "J.D. Cullum",
+    "character": "Toral"
+   },
+   {
+    "actor": "Nicholas Kepros",
+    "character": "General Movar"
+   },
+   {
+    "actor": "Ben Slack",
+    "character": "K'Tal"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Tom Ormeny",
+    "character": "Klingon First Officer"
+   },
+   {
+    "actor": "Denise Crosby",
+    "character": "Commander Sela"
+   },
+   {
+    "actor": "Clifton Jones",
+    "character": "Helmsman"
+   }
+  ],
+  "S05E01": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Denise Crosby",
+    "character": "Commander Sela"
+   },
+   {
+    "actor": "Robert O'Reilly",
+    "character": "Gowron"
+   },
+   {
+    "actor": "Tony Todd",
+    "character": "Kurn"
+   },
+   {
+    "actor": "Gwynyth Walsh",
+    "character": "B'Etor"
+   },
+   {
+    "actor": "Barbara March",
+    "character": "Lursa"
+   },
+   {
+    "actor": "J.D. Cullum",
+    "character": "Toral"
+   },
+   {
+    "actor": "Nicholas Kepros",
+    "character": "General Movar"
+   },
+   {
+    "actor": "Mike Hagerty",
+    "character": "Captain Larg"
+   },
+   {
+    "actor": "Timothy Carhart",
+    "character": "Lt. Cmdr. Christopher Hobson"
+   },
+   {
+    "actor": "Fran Bennett",
+    "character": "Admiral Shanthi"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Stephen James Carver",
+    "character": "Helmsman"
+   },
+   {
+    "actor": "Jordan Lund",
+    "character": "Kulge"
+   },
+   {
+    "actor": "Clifton Jones",
+    "character": "Ensign Craig"
+   }
+  ],
+  "S05E02": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Paul Winfield",
+    "character": "Captain Dathon"
+   },
+   {
+    "actor": "Richard Allen",
+    "character": "Tamarian First Officer"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Ashley Judd",
+    "character": "Ensign Robin Lefler"
+   }
+  ],
+  "S05E03": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Michelle Forbes",
+    "character": "Ro Laren"
+   },
+   {
+    "actor": "Ken Thorley",
+    "character": "Mot"
+   },
+   {
+    "actor": "Frank Collison",
+    "character": "Gul Dolak"
+   },
+   {
+    "actor": "Harley Venton",
+    "character": "Collins"
+   },
+   {
+    "actor": "Jeff Hayenga",
+    "character": "Orta"
+   },
+   {
+    "actor": "Scott Marlowe",
+    "character": "Keeve Falor"
+   },
+   {
+    "actor": "Cliff Potts",
+    "character": "Admiral Kennelly"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S05E04": [
+   {
+    "actor": "Susan Diol",
+    "character": "Carmen Davila"
+   },
+   {
+    "actor": "Ellen Geer",
+    "character": "Dr. Kila Marr"
+   }
+  ],
+  "S05E05": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Michelle Forbes",
+    "character": "Ro Laren"
+   },
+   {
+    "actor": "Rosalind Chao",
+    "character": "Keiko O'Brien"
+   },
+   {
+    "actor": "Erika Flores",
+    "character": "Marissa Flores"
+   },
+   {
+    "actor": "John Christian Graas",
+    "character": "Jay Gordon"
+   },
+   {
+    "actor": "Max Supera",
+    "character": "Paterson Supra"
+   },
+   {
+    "actor": "Jana Marie Hupp",
+    "character": "Lt. Monroe"
+   },
+   {
+    "actor": "Cameron Barnett",
+    "character": "Ensign Mandel"
+   }
+  ],
+  "S05E06": [
+   {
+    "actor": "Wil Wheaton",
+    "character": "Ensign Wesley Crusher"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Ashley Judd",
+    "character": "Ensign Robin Lefler"
+   },
+   {
+    "actor": "Katherine Moffat",
+    "character": "Etana Jol"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Diane M. Hurley",
+    "character": "Ensign"
+   }
+  ],
+  "S05E07": [
+   {
+    "actor": "Leonard Nimoy",
+    "character": "Spock"
+   },
+   {
+    "actor": "Mark Lenard",
+    "character": "Sarek"
+   },
+   {
+    "actor": "Stephen Root",
+    "character": "Captain K'Vada"
+   },
+   {
+    "actor": "Daniel Roebuck",
+    "character": "Jaron"
+   },
+   {
+    "actor": "Joanna Miles",
+    "character": "Perrin"
+   },
+   {
+    "actor": "Malachi Throne",
+    "character": "Senator Pardek"
+   },
+   {
+    "actor": "Norman Large",
+    "character": "Proconsul Neral"
+   },
+   {
+    "actor": "Erick Avari",
+    "character": "B'iJik"
+   },
+   {
+    "actor": "Graham Jarvis",
+    "character": "Klim Dokachin"
+   },
+   {
+    "actor": "Karen Hensel",
+    "character": "Admiral Brackett"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Mimi Cozzens",
+    "character": "Soup Woman"
+   }
+  ],
+  "S05E08": [
+   {
+    "actor": "Leonard Nimoy",
+    "character": "Spock"
+   },
+   {
+    "actor": "Denise Crosby",
+    "character": "Commander Sela"
+   },
+   {
+    "actor": "Stephen Root",
+    "character": "Captain K'Vada"
+   },
+   {
+    "actor": "Daniel Roebuck",
+    "character": "Jaron"
+   },
+   {
+    "actor": "Malachi Throne",
+    "character": "Senator Pardek"
+   },
+   {
+    "actor": "Norman Large",
+    "character": "Proconsul Neral"
+   },
+   {
+    "actor": "Susan Fallender",
+    "character": "Romulan #2"
+   },
+   {
+    "actor": "William Bastiani",
+    "character": "Omag"
+   },
+   {
+    "actor": "Vidal Peterson",
+    "character": "D'Tan"
+   },
+   {
+    "actor": "Harriet Leider",
+    "character": "Amarie"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Narrator"
+   },
+   {
+    "actor": "Nick Dimitri",
+    "character": "Romulan Guard"
+   }
+  ],
+  "S05E09": [
+   {
+    "actor": "Matt Frewer",
+    "character": "Berlinghoff Rasmussen"
+   },
+   {
+    "actor": "Stefan Gierasch",
+    "character": "Dr. Hal Moseley"
+   },
+   {
+    "actor": "Shay Garner",
+    "character": "Scientist"
+   },
+   {
+    "actor": "Sheila Franklin",
+    "character": "Dr. Felton"
+   }
+  ],
+  "S05E10": [
+   {
+    "actor": "Brian Bonsall",
+    "character": "Alexander Rozhenko"
+   },
+   {
+    "actor": "Georgia Brown",
+    "character": "Helena Rozhenko"
+   },
+   {
+    "actor": "Richard McGonagle",
+    "character": "Dr. J'Dar"
+   },
+   {
+    "actor": "Jennifer Edwards",
+    "character": "Miss Kyle"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Sheila Franklin",
+    "character": "Ensign Felton"
+   }
+  ],
+  "S05E11": [
+   {
+    "actor": "Harley Venton",
+    "character": "Hutchinson"
+   },
+   {
+    "actor": "Joshua Harris",
+    "character": "Timothy"
+   },
+   {
+    "actor": "Sheila Franklin",
+    "character": "Ensign Felton"
+   },
+   {
+    "actor": "Steven Einspahr",
+    "character": "Teacher"
+   }
+  ],
+  "S05E12": [
+   {
+    "actor": "Rosalind Chao",
+    "character": "Keiko O'Brien"
+   },
+   {
+    "actor": "Rick Fitts",
+    "character": "Dr. Martin"
+   },
+   {
+    "actor": "Eve Brenner",
+    "character": "Inad"
+   },
+   {
+    "actor": "Ben Lemon",
+    "character": "Jev"
+   },
+   {
+    "actor": "David Sage",
+    "character": "Tarmin"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Doug Wert",
+    "character": "Jack Crusher"
+   },
+   {
+    "actor": "Craig Benton",
+    "character": "Crewman Davis"
+   }
+  ],
+  "S05E13": [
+   {
+    "actor": "Ron Canada",
+    "character": "Martin Benbeck"
+   },
+   {
+    "actor": "Dey Young",
+    "character": "Hannah Bates"
+   },
+   {
+    "actor": "John Snyder",
+    "character": "Aaron Connor"
+   },
+   {
+    "actor": "Sheila Franklin",
+    "character": "Ensign Felton"
+   }
+  ],
+  "S05E14": [
+   {
+    "actor": "Michelle Forbes",
+    "character": "Ro Laren"
+   },
+   {
+    "actor": "Erich Anderson",
+    "character": "Cmdr. Kieran MacDuff"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Liz Vassey",
+    "character": "Kristin"
+   },
+   {
+    "actor": "Erick Weiss",
+    "character": "Crewman"
+   }
+  ],
+  "S05E15": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Michelle Forbes",
+    "character": "Ro Laren"
+   },
+   {
+    "actor": "Rosalind Chao",
+    "character": "Keiko O'Brien"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Ryan Reid",
+    "character": "Transporter Technician"
+   },
+   {
+    "actor": "Patricia Tallman",
+    "character": "Security Officer"
+   }
+  ],
+  "S05E16": [
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Brian Bonsall",
+    "character": "Alexander Rozhenko"
+   },
+   {
+    "actor": "Caroline Kava",
+    "character": "Dr. Toby Russell"
+   }
+  ],
+  "S05E17": [
+   {
+    "actor": "Melinda Culea",
+    "character": "Soren"
+   },
+   {
+    "actor": "Megan Cole",
+    "character": "Noor"
+   },
+   {
+    "actor": "Callan White",
+    "character": "Krite"
+   }
+  ],
+  "S05E18": [
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Michelle Forbes",
+    "character": "Ro Laren"
+   },
+   {
+    "actor": "Kelsey Grammer",
+    "character": "Captain Morgan Bateson"
+   }
+  ],
+  "S05E19": [
+   {
+    "actor": "Jacqueline Brookes",
+    "character": "Rear Admiral Brand"
+   },
+   {
+    "actor": "Wil Wheaton",
+    "character": "Ensign Wesley Crusher"
+   },
+   {
+    "actor": "Robert Duncan McNeill",
+    "character": "Cadet First Class Nicholas Locarno"
+   },
+   {
+    "actor": "Ray Walston",
+    "character": "Boothby"
+   },
+   {
+    "actor": "Ed Lauter",
+    "character": "Lt. Cmdr. Albert"
+   },
+   {
+    "actor": "Richard Fancy",
+    "character": "Captain Satelk"
+   },
+   {
+    "actor": "Shannon Fill",
+    "character": "Sito Jaxa"
+   },
+   {
+    "actor": "Walker Brandt",
+    "character": "Cadet Jean Hajar"
+   },
+   {
+    "actor": "Richard Rothenberg",
+    "character": "Cadet"
+   }
+  ],
+  "S05E20": [
+   {
+    "actor": "Brian Bonsall",
+    "character": "Alexander Rozhenko"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Lwaxana Troi"
+   },
+   {
+    "actor": "Carel Struycken",
+    "character": "Mr. Homn"
+   },
+   {
+    "actor": "Albie Selznick",
+    "character": "Juggler"
+   },
+   {
+    "actor": "Tony Jay",
+    "character": "Campio"
+   },
+   {
+    "actor": "David Oliver",
+    "character": "Young Man"
+   },
+   {
+    "actor": "Patrick Cronin",
+    "character": "Protocol Master Erko"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Christopher Halsted",
+    "character": "First Learner"
+   },
+   {
+    "actor": "Tracey D'Arcy",
+    "character": "Young Woman"
+   },
+   {
+    "actor": "George Ede",
+    "character": "Poet"
+   }
+  ],
+  "S05E21": [
+   {
+    "actor": "Famke Janssen",
+    "character": "Kamala"
+   },
+   {
+    "actor": "Tim O'Connor",
+    "character": "Briam"
+   },
+   {
+    "actor": "Mickey Cottrell",
+    "character": "Alrik"
+   },
+   {
+    "actor": "Michael Snyder",
+    "character": "Qol"
+   },
+   {
+    "actor": "Max Grod\u00e9nchik",
+    "character": "Par Lenor"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "April Grace",
+    "character": "Transporter Chief Maggie Hubbell"
+   },
+   {
+    "actor": "Charles Gunning",
+    "character": "Miner #3"
+   },
+   {
+    "actor": "David Paul Needles",
+    "character": "Miner #1"
+   },
+   {
+    "actor": "Roger Rignack",
+    "character": "Miner #2"
+   }
+  ],
+  "S05E22": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Brian Bonsall",
+    "character": "Alexander Rozhenko"
+   },
+   {
+    "actor": "Sheila Franklin",
+    "character": "Ensign Felton"
+   },
+   {
+    "actor": "Shay Astar",
+    "character": "Isabella"
+   },
+   {
+    "actor": "Noley Thornton",
+    "character": "Clara Sutter"
+   },
+   {
+    "actor": "Jeff Allin",
+    "character": "Ensign Daniel Sutter"
+   }
+  ],
+  "S05E23": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Jonathan Del Arco",
+    "character": "Hugh"
+   }
+  ],
+  "S05E24": [
+   {
+    "actor": "Michelle Forbes",
+    "character": "Ro Laren"
+   },
+   {
+    "actor": "Susanna Thompson",
+    "character": "Varel"
+   },
+   {
+    "actor": "Thomas Kopache",
+    "character": "Mirok"
+   },
+   {
+    "actor": "Brian Cousins",
+    "character": "Parem"
+   },
+   {
+    "actor": "Shelby Leverington",
+    "character": "Transporter Chief Brossmer"
+   },
+   {
+    "actor": "Ken Meseroll",
+    "character": "Ensign McDowell"
+   }
+  ],
+  "S05E25": [
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Richard Riehle",
+    "character": "Batai"
+   },
+   {
+    "actor": "Scott Jaeck",
+    "character": "Administrator"
+   },
+   {
+    "actor": "Jennifer Nash",
+    "character": "Meribor"
+   },
+   {
+    "actor": "Margot Rose",
+    "character": "Eline"
+   },
+   {
+    "actor": "Daniel Stewart",
+    "character": "Young Batai"
+   }
+  ],
+  "S05E26": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Jerry Hardin",
+    "character": "Samuel Clemens"
+   },
+   {
+    "actor": "Michael Aron",
+    "character": "Jack London"
+   },
+   {
+    "actor": "Marc Alaimo",
+    "character": "Frederick La Rouque"
+   },
+   {
+    "actor": "Ken Thorley",
+    "character": "Seaman"
+   },
+   {
+    "actor": "Barry Kivel",
+    "character": "Doorman"
+   },
+   {
+    "actor": "John M. Murdock",
+    "character": "Beggar"
+   },
+   {
+    "actor": "Milt Tarver",
+    "character": "Scientist"
+   },
+   {
+    "actor": "Sheldon Peters",
+    "character": "Falling Hawk"
+   },
+   {
+    "actor": "Michael Hungerford",
+    "character": "Roughneck"
+   }
+  ],
+  "S06E01": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Jerry Hardin",
+    "character": "Samuel Clemens"
+   },
+   {
+    "actor": "Michael Aron",
+    "character": "Jack London"
+   },
+   {
+    "actor": "William Boyett",
+    "character": "Policeman"
+   },
+   {
+    "actor": "Pamela Kosh",
+    "character": "Mrs. Carmichael"
+   },
+   {
+    "actor": "Alexander Enberg",
+    "character": "Reporter"
+   },
+   {
+    "actor": "James Gleason",
+    "character": "Dr. Appollinaire"
+   },
+   {
+    "actor": "Mary Stein",
+    "character": "Alien Nurse"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Bill Cho Lee",
+    "character": "Male Patient"
+   },
+   {
+    "actor": "Van Epperson",
+    "character": "Morgue Attendant"
+   }
+  ],
+  "S06E02": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Dwight Schultz",
+    "character": "Lt. Reginald \"Reg\" Barclay III"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Renata Scott",
+    "character": "Admiral Hayes"
+   },
+   {
+    "actor": "Thomas K. Belgrey",
+    "character": "Crewman"
+   }
+  ],
+  "S06E03": [
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Stephanie Erb",
+    "character": "Liva"
+   },
+   {
+    "actor": "Charles Lucia",
+    "character": "Ambassador Vel Alkar"
+   },
+   {
+    "actor": "Rick Scarry",
+    "character": "Jarth"
+   },
+   {
+    "actor": "Susan French",
+    "character": "Maylor"
+   },
+   {
+    "actor": "Lucy Boryer",
+    "character": "Ensign Janeway"
+   },
+   {
+    "actor": "George D. Wallace",
+    "character": "Admiral Simons"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "J.P. Hubbell",
+    "character": "Ensign"
+   }
+  ],
+  "S06E04": [
+   {
+    "actor": "James Doohan",
+    "character": "Montgomery 'Scotty' Scott"
+   },
+   {
+    "actor": "Lanai Chapman",
+    "character": "Ensign Sariel Rager"
+   },
+   {
+    "actor": "Erick Weiss",
+    "character": "Ensign Kane"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Stacie Foster",
+    "character": "Engineer Bartel"
+   },
+   {
+    "actor": "Ernie Mirich",
+    "character": "Waiter"
+   }
+  ],
+  "S06E05": [
+   {
+    "actor": "Lanai Chapman",
+    "character": "Ensign Sariel Rager"
+   },
+   {
+    "actor": "Ken Thorley",
+    "character": "Mot"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Angelo McCabe",
+    "character": "Crewman"
+   },
+   {
+    "actor": "John Nelson",
+    "character": "Medical Technician"
+   },
+   {
+    "actor": "Angelina Fiordellisi",
+    "character": "Kaminer"
+   },
+   {
+    "actor": "Scott Trost",
+    "character": "Lt. Shipley"
+   }
+  ],
+  "S06E06": [
+   {
+    "actor": "John de Lancie",
+    "character": "Q"
+   },
+   {
+    "actor": "Olivia d'Abo",
+    "character": "Amanda Rogers"
+   },
+   {
+    "actor": "John P. Connolly",
+    "character": "Lote"
+   }
+  ],
+  "S06E07": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Michelle Forbes",
+    "character": "Ro Laren"
+   },
+   {
+    "actor": "Rosalind Chao",
+    "character": "Keiko O'Brien"
+   },
+   {
+    "actor": "Brian Bonsall",
+    "character": "Alexander Rozhenko"
+   },
+   {
+    "actor": "Tracey Walter",
+    "character": "Berik"
+   },
+   {
+    "actor": "David Birkin",
+    "character": "Young Jean-Luc Picard"
+   },
+   {
+    "actor": "Megan Parlen",
+    "character": "Young Ro Laren"
+   },
+   {
+    "actor": "Mike Gomez",
+    "character": "DaiMon Lurin"
+   },
+   {
+    "actor": "Michael Snyder",
+    "character": "Morik"
+   },
+   {
+    "actor": "Caroline Junko King",
+    "character": "Young Keiko O'Brien"
+   },
+   {
+    "actor": "Isis Jones",
+    "character": "Young Guinan"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Hana Hatae",
+    "character": "Molly O'Brien"
+   },
+   {
+    "actor": "Morgan Nagler",
+    "character": "Child #1"
+   }
+  ],
+  "S06E08": [
+   {
+    "actor": "Brian Bonsall",
+    "character": "Alexander Rozhenko"
+   },
+   {
+    "actor": "John Pyper-Ferguson",
+    "character": "Eli Hollander"
+   },
+   {
+    "actor": "Joy Garrett",
+    "character": "Annie"
+   },
+   {
+    "actor": "Jorge Cervera, Jr",
+    "character": "Bandito"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Nick Dimitri",
+    "character": "Henchman"
+   }
+  ],
+  "S06E09": [
+   {
+    "actor": "Ellen Bry",
+    "character": "Dr. Farallon"
+   },
+   {
+    "actor": "J. Downing",
+    "character": "Transporter Chief"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S06E10": [
+   {
+    "actor": "Natalija Nogulich",
+    "character": "Admiral Alynna Nechayev"
+   },
+   {
+    "actor": "Ronny Cox",
+    "character": "Captain Jellico"
+   },
+   {
+    "actor": "David Warner",
+    "character": "Gul Madred"
+   },
+   {
+    "actor": "John Durbin",
+    "character": "Gul Lemec"
+   },
+   {
+    "actor": "Lou Wagner",
+    "character": "Solok"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S06E11": [
+   {
+    "actor": "Ronny Cox",
+    "character": "Captain Jellico"
+   },
+   {
+    "actor": "David Warner",
+    "character": "Gul Madred"
+   },
+   {
+    "actor": "John Durbin",
+    "character": "Gul Lemec"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Heather Lauren Olson",
+    "character": "Jil Orra"
+   }
+  ],
+  "S06E12": [
+   {
+    "actor": "Stephanie Beacham",
+    "character": "Countess"
+   },
+   {
+    "actor": "Dwight Schultz",
+    "character": "Lt. Reginald \"Reg\" Barclay III"
+   },
+   {
+    "actor": "Daniel Davis",
+    "character": "Professor Moriarty"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Clement von Franckenstein",
+    "character": "Gentleman"
+   }
+  ],
+  "S06E13": [
+   {
+    "actor": "Ren\u00e9e Jones",
+    "character": "Lt. Aquiel Uhnari"
+   },
+   {
+    "actor": "Wayne Grace",
+    "character": "Torak"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Reg E. Cathey",
+    "character": "Morag"
+   }
+  ],
+  "S06E14": [
+   {
+    "actor": "Pamela Winslow",
+    "character": "Ensign McKnight"
+   },
+   {
+    "actor": "Carolyn Seymour",
+    "character": "Cmdr. Toreth"
+   },
+   {
+    "actor": "Dennis Cockrum",
+    "character": "Alien Captain"
+   },
+   {
+    "actor": "Barry Lynch",
+    "character": "Ensign DeSeve"
+   },
+   {
+    "actor": "Robertson Dean",
+    "character": "Pilot"
+   },
+   {
+    "actor": "Scott MacDonald",
+    "character": "N'Vek"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S06E15": [
+   {
+    "actor": "John de Lancie",
+    "character": "Q"
+   },
+   {
+    "actor": "J.C. Brandy",
+    "character": "Marty Batanides"
+   },
+   {
+    "actor": "Ned Vaughn",
+    "character": "Ensign Cortan \"Corey\" Zweller"
+   },
+   {
+    "actor": "Clint Carmichael",
+    "character": "Nausicaan #1"
+   },
+   {
+    "actor": "Rende Rae Norman",
+    "character": "Penny Muroc"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Clive Church",
+    "character": "Maurice Picard"
+   },
+   {
+    "actor": "Marcus Nash",
+    "character": "Young Picard"
+   },
+   {
+    "actor": "Nick Dimitri",
+    "character": "Nausicaan"
+   }
+  ],
+  "S06E16": [
+   {
+    "actor": "James Cromwell",
+    "character": "Jaglom Shrek"
+   },
+   {
+    "actor": "Cristine Rose",
+    "character": "Gi'ral"
+   },
+   {
+    "actor": "Richard Herd",
+    "character": "L'Kor"
+   },
+   {
+    "actor": "Jennifer Gatti",
+    "character": "Ba'el"
+   },
+   {
+    "actor": "Alexander Siddig",
+    "character": "Dr. Julian Bashir"
+   }
+  ],
+  "S06E17": [
+   {
+    "actor": "James Cromwell",
+    "character": "Jaglom Shrek"
+   },
+   {
+    "actor": "Cristine Rose",
+    "character": "Gi'ral"
+   },
+   {
+    "actor": "Richard Herd",
+    "character": "L'Kor"
+   },
+   {
+    "actor": "Jennifer Gatti",
+    "character": "Ba'el"
+   },
+   {
+    "actor": "Alan Scarfe",
+    "character": "Tokath"
+   },
+   {
+    "actor": "Sterling Macer, Jr.",
+    "character": "Toq"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Narrator"
+   }
+  ],
+  "S06E18": [
+   {
+    "actor": "Tim Russ",
+    "character": "Devor"
+   },
+   {
+    "actor": "Glenn Morshower",
+    "character": "Orton"
+   },
+   {
+    "actor": "Patricia Tallman",
+    "character": "Kiro"
+   },
+   {
+    "actor": "David Spielberg",
+    "character": "Cmdr. Hutchinson"
+   },
+   {
+    "actor": "Alan Altshuld",
+    "character": "Pomet"
+   },
+   {
+    "actor": "Marie Marshall",
+    "character": "Kelsey"
+   },
+   {
+    "actor": "Tom Nibley",
+    "character": "Neil"
+   },
+   {
+    "actor": "Tim De Zarn",
+    "character": "Satler"
+   },
+   {
+    "actor": "Arlee Reed",
+    "character": "Arkarian Waiter"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S06E19": [
+   {
+    "actor": "Wendy Hughes",
+    "character": "Lt. Cmdr. Neela Darren"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S06E20": [
+   {
+    "actor": "Norman Lloyd",
+    "character": "Professor Galen"
+   },
+   {
+    "actor": "Linda Thorson",
+    "character": "Gul Ocett"
+   },
+   {
+    "actor": "Salome Jens",
+    "character": "Humanoid Progenitor"
+   },
+   {
+    "actor": "John Cothran, Jr.",
+    "character": "Captain Nu'Daq"
+   },
+   {
+    "actor": "Maurice Ro\u00ebves",
+    "character": "Romulan Captain"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S06E21": [
+   {
+    "actor": "Susanna Thompson",
+    "character": "Inmate"
+   },
+   {
+    "actor": "Andrew Prine",
+    "character": "Administrator"
+   },
+   {
+    "actor": "Gary Werntz",
+    "character": "Mavek"
+   },
+   {
+    "actor": "David Selburg",
+    "character": "Dr. Syrus"
+   },
+   {
+    "actor": "Allan Dean Moore",
+    "character": "Wounded Crew Member"
+   }
+  ],
+  "S06E22": [
+   {
+    "actor": "Whoopi Goldberg",
+    "character": "Guinan"
+   },
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Tricia O'Neil",
+    "character": "Dr. Kurak"
+   },
+   {
+    "actor": "Joan Stuart Morris",
+    "character": "Dr. T'Pan"
+   },
+   {
+    "actor": "John S. Ragin",
+    "character": "Dr. Christopher"
+   },
+   {
+    "actor": "Peter Marx",
+    "character": "Dr. Reyga"
+   },
+   {
+    "actor": "James Horan",
+    "character": "Dr. Jo'Bril"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S06E23": [
+   {
+    "actor": "Robert O'Reilly",
+    "character": "Gowron"
+   },
+   {
+    "actor": "Charles Esten",
+    "character": "Divok"
+   },
+   {
+    "actor": "Kevin Conway",
+    "character": "Kahless"
+   },
+   {
+    "actor": "Alan Oppenheimer",
+    "character": "Koroth"
+   },
+   {
+    "actor": "Norman Snow",
+    "character": "Torin"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S06E24": [
+   {
+    "actor": "Mae Jemison",
+    "character": "Ensign Palmer"
+   },
+   {
+    "actor": "Jonathan Frakes",
+    "character": "Lieutenant Thomas Riker"
+   }
+  ],
+  "S06E25": [
+   {
+    "actor": "Michael Bofshever",
+    "character": "Male Alien"
+   },
+   {
+    "actor": "John DeMita",
+    "character": "Sickbay Romulan"
+   },
+   {
+    "actor": "Joel Fredericks",
+    "character": "Engineering Ensign"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Patricia Tallman",
+    "character": "Female Alien"
+   }
+  ],
+  "S06E26": [
+   {
+    "actor": "Natalija Nogulich",
+    "character": "Admiral Alynna Nechayev"
+   },
+   {
+    "actor": "Jim Norton",
+    "character": "Albert Einstein"
+   },
+   {
+    "actor": "Brian Cousins",
+    "character": "Crosis"
+   },
+   {
+    "actor": "Stephen Hawking",
+    "character": "Professor Stephen Hawking"
+   },
+   {
+    "actor": "John Neville",
+    "character": "Sir Isaac Newton"
+   },
+   {
+    "actor": "Stephen James Carver",
+    "character": "Tayar"
+   },
+   {
+    "actor": "Richard Gilbert-Hill",
+    "character": "Bosus"
+   },
+   {
+    "actor": "Brent Spiner",
+    "character": "Lore"
+   }
+  ],
+  "S07E01": [
+   {
+    "actor": "Jonathan Del Arco",
+    "character": "Hugh"
+   },
+   {
+    "actor": "Brian Cousins",
+    "character": "Crosis"
+   },
+   {
+    "actor": "James Horan",
+    "character": "Barnaby"
+   },
+   {
+    "actor": "Alex Datcher",
+    "character": "Taitt"
+   },
+   {
+    "actor": "Benito Martinez",
+    "character": "Transporter Technician Salazar"
+   },
+   {
+    "actor": "Michael Reilly Burke",
+    "character": "Goval"
+   },
+   {
+    "actor": "Brent Spiner",
+    "character": "Lore"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Narrator"
+   }
+  ],
+  "S07E02": [
+   {
+    "actor": "Eric Pierpoint",
+    "character": "Voval"
+   },
+   {
+    "actor": "Paul Eiding",
+    "character": "Loquel"
+   },
+   {
+    "actor": "Barbara Williams",
+    "character": "Anna"
+   },
+   {
+    "actor": "Michael Harris",
+    "character": "Byleth"
+   },
+   {
+    "actor": "Rickey D'Shon Collins",
+    "character": "Boy"
+   }
+  ],
+  "S07E03": [
+   {
+    "actor": "Ben Vereen",
+    "character": "Commander Edward M. LaForge"
+   },
+   {
+    "actor": "Madge Sinclair",
+    "character": "Capt. Silva La Forge"
+   },
+   {
+    "actor": "Warren Munson",
+    "character": "Admiral Holt"
+   }
+  ],
+  "S07E04": [
+   {
+    "actor": "Richard Lynch",
+    "character": "Baran"
+   },
+   {
+    "actor": "Robin Curtis",
+    "character": "Tallera"
+   },
+   {
+    "actor": "Cameron Thor",
+    "character": "Narik"
+   },
+   {
+    "actor": "Julie Caitlin Brown",
+    "character": "Velor"
+   },
+   {
+    "actor": "Bruce Gray",
+    "character": "Admiral Chekote"
+   },
+   {
+    "actor": "Alan Altshuld",
+    "character": "Yranac"
+   },
+   {
+    "actor": "Sabrina Le Beauf",
+    "character": "Ensign Guisti"
+   },
+   {
+    "actor": "Derek Webster",
+    "character": "Lieutenant Sanders"
+   },
+   {
+    "actor": "Stephen Lee",
+    "character": "Bartender"
+   }
+  ],
+  "S07E05": [
+   {
+    "actor": "Richard Lynch",
+    "character": "Baran"
+   },
+   {
+    "actor": "Robin Curtis",
+    "character": "Tallera"
+   },
+   {
+    "actor": "Sabrina Le Beauf",
+    "character": "Ensign Guisti"
+   },
+   {
+    "actor": "Cameron Thor",
+    "character": "Narik"
+   },
+   {
+    "actor": "Julie Caitlin Brown",
+    "character": "Vekor"
+   },
+   {
+    "actor": "James Worthy",
+    "character": "Koral"
+   },
+   {
+    "actor": "Martin Goslins",
+    "character": "Commander Setok"
+   }
+  ],
+  "S07E06": [
+   {
+    "actor": "Clyde Kusatsu",
+    "character": "Admiral Nakamura"
+   },
+   {
+    "actor": "Gina Ravera",
+    "character": "Ensign Taylor"
+   },
+   {
+    "actor": "Bernard Kates",
+    "character": "Sigmund Freud"
+   },
+   {
+    "actor": "David L. Crowley",
+    "character": "Workman"
+   }
+  ],
+  "S07E07": [
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Lwaxana Troi"
+   },
+   {
+    "actor": "Amick Byram",
+    "character": "Ian Andrew Troi"
+   },
+   {
+    "actor": "Kirsten Dunst",
+    "character": "Hedril"
+   },
+   {
+    "actor": "Norman Large",
+    "character": "Maques"
+   },
+   {
+    "actor": "Andrea Weiner",
+    "character": "Kestra"
+   }
+  ],
+  "S07E08": [
+   {
+    "actor": "Lenore Kasdorf",
+    "character": "Lorin"
+   },
+   {
+    "actor": "Robin Gammell",
+    "character": "Mauric"
+   },
+   {
+    "actor": "James Castle Stevens",
+    "character": "Kes Aide"
+   }
+  ],
+  "S07E09": [
+   {
+    "actor": "Lee Arenberg",
+    "character": "DaiMon Prak"
+   },
+   {
+    "actor": "Margaret Reed",
+    "character": "Dr. Serova"
+   },
+   {
+    "actor": "Michael Corbett",
+    "character": "Dr. Rabal"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   }
+  ],
+  "S07E10": [
+   {
+    "actor": "Fionnula Flanagan",
+    "character": "Juliana Tainer"
+   },
+   {
+    "actor": "William Lithgow",
+    "character": "Pran"
+   }
+  ],
+  "S07E11": [
+   {
+    "actor": "Wil Wheaton",
+    "character": "Ensign Wesley Crusher"
+   },
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Mark Bramhall",
+    "character": "Gul Nador"
+   }
+  ],
+  "S07E12": [
+   {
+    "actor": "Terry O'Quinn",
+    "character": "Admiral Eric Pressman"
+   },
+   {
+    "actor": "Nancy Vawter",
+    "character": "Admiral Blackwell"
+   },
+   {
+    "actor": "Michael Mack",
+    "character": "Romulan Commander Sirol"
+   }
+  ],
+  "S07E13": [
+   {
+    "actor": "Paul Sorvino",
+    "character": "Nikolai Rozhenko"
+   },
+   {
+    "actor": "Penny Johnson Jerald",
+    "character": "Dobara"
+   },
+   {
+    "actor": "Brian Markinson",
+    "character": "Vorin"
+   },
+   {
+    "actor": "Edward Penn",
+    "character": "Kateras"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Susan Christy",
+    "character": "Tarrana"
+   }
+  ],
+  "S07E14": [
+   {
+    "actor": "Michael Keenan",
+    "character": "Maturin"
+   },
+   {
+    "actor": "Shay Duffin",
+    "character": "Quint"
+   },
+   {
+    "actor": "Duncan Regehr",
+    "character": "Ronin"
+   },
+   {
+    "actor": "Ellen Albertini Dow",
+    "character": "Felisa Howard"
+   }
+  ],
+  "S07E15": [
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Shannon Fill",
+    "character": "Sito Jaxa"
+   },
+   {
+    "actor": "Dan Gauthier",
+    "character": "Sam Lavelle"
+   },
+   {
+    "actor": "Alexander Enberg",
+    "character": "Taurik"
+   },
+   {
+    "actor": "Don Reilly",
+    "character": "Joret"
+   },
+   {
+    "actor": "Bruce Beatty",
+    "character": "Ben"
+   }
+  ],
+  "S07E16": [
+   {
+    "actor": "Mike Hagerty",
+    "character": "Skoran"
+   },
+   {
+    "actor": "Michael Rothhaar",
+    "character": "Garvin"
+   },
+   {
+    "actor": "Ronnie Claire Edwards",
+    "character": "Talur"
+   },
+   {
+    "actor": "Kimberly Cullum",
+    "character": "Gia"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Andy Kossin",
+    "character": "Apprentice"
+   },
+   {
+    "actor": "Richard Miro",
+    "character": "Ensign Rainer"
+   }
+  ],
+  "S07E17": [
+   {
+    "actor": "Rickey D'Shon Collins",
+    "character": "Eric Burton"
+   }
+  ],
+  "S07E18": [
+   {
+    "actor": "Mark Rolston",
+    "character": "Lt. Walter Pierce"
+   },
+   {
+    "actor": "Nancy Harewood",
+    "character": "Lt. Nara"
+   },
+   {
+    "actor": "Johanna McCloy",
+    "character": "Ensign Calloway"
+   },
+   {
+    "actor": "Tim Lounibos",
+    "character": "Lt. Kwan"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Dugan Savoye",
+    "character": "Lt. William Hodges"
+   },
+   {
+    "actor": "Nora Leonhardt",
+    "character": "Marla E. Finn"
+   }
+  ],
+  "S07E19": [
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "Dwight Schultz",
+    "character": "Lt. Reginald \"Reg\" Barclay III"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Carlos Ferro",
+    "character": "Ensign Dern"
+   }
+  ],
+  "S07E20": [
+   {
+    "actor": "Wil Wheaton",
+    "character": "Ensign Wesley Crusher"
+   },
+   {
+    "actor": "Natalija Nogulich",
+    "character": "Admiral Alynna Nechayev"
+   },
+   {
+    "actor": "Eric Menyuk",
+    "character": "The Traveler"
+   },
+   {
+    "actor": "Doug Wert",
+    "character": "Jack Crusher"
+   },
+   {
+    "actor": "Richard Poe",
+    "character": "Gul Evek"
+   },
+   {
+    "actor": "Tom Jackson",
+    "character": "Lakanta"
+   },
+   {
+    "actor": "Ned Romero",
+    "character": "Anthwarta"
+   },
+   {
+    "actor": "George Aguilar",
+    "character": "Wakasa"
+   }
+  ],
+  "S07E21": [
+   {
+    "actor": "Brian Bonsall",
+    "character": "Alexander Rozhenko"
+   },
+   {
+    "actor": "Gwynyth Walsh",
+    "character": "B'Etor"
+   },
+   {
+    "actor": "Barbara March",
+    "character": "Lursa"
+   },
+   {
+    "actor": "Armin Shimerman",
+    "character": "Quark"
+   },
+   {
+    "actor": "Joel Swetow",
+    "character": "Yog the Yridian"
+   },
+   {
+    "actor": "James Sloyan",
+    "character": "K'Mtar"
+   },
+   {
+    "actor": "Colin Mitchell",
+    "character": "Gorta"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Rickey D'Shon Collins",
+    "character": "Eric Burton"
+   },
+   {
+    "actor": "Michael Danek",
+    "character": "Kahless Singer"
+   },
+   {
+    "actor": "John Kenton Shull",
+    "character": "Molor"
+   }
+  ],
+  "S07E22": [
+   {
+    "actor": "Lee Arenberg",
+    "character": "DaiMon Bok"
+   },
+   {
+    "actor": "Ken Olandt",
+    "character": "Jason Vigo"
+   },
+   {
+    "actor": "Peter Marx",
+    "character": "Birta"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Amy Pietz",
+    "character": "Lieutenant Sandra Rhodes"
+   },
+   {
+    "actor": "Michelan Sisti",
+    "character": "Tol"
+   }
+  ],
+  "S07E23": [
+   {
+    "actor": "Thomas Kopache",
+    "character": "Engineer"
+   },
+   {
+    "actor": "David Huddleston",
+    "character": "Conductor"
+   },
+   {
+    "actor": "Vinny Argiro",
+    "character": "Hitman"
+   },
+   {
+    "actor": "Arlee Reed",
+    "character": "Hayseed"
+   },
+   {
+    "actor": "Nick Dimitri",
+    "character": "Taxi Driver"
+   }
+  ],
+  "S07E24": [
+   {
+    "actor": "Michelle Forbes",
+    "character": "Ro Laren"
+   },
+   {
+    "actor": "Natalija Nogulich",
+    "character": "Admiral Alynna Nechayev"
+   },
+   {
+    "actor": "Richard Poe",
+    "character": "Gul Evek"
+   },
+   {
+    "actor": "Shannon Cochran",
+    "character": "Kalita"
+   },
+   {
+    "actor": "John Franklyn-Robbins",
+    "character": "Macias"
+   },
+   {
+    "actor": "William Thomas, Jr.",
+    "character": "Santos"
+   }
+  ],
+  "S07E25": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Denise Crosby",
+    "character": "Lt. Tasha Yar"
+   },
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "John de Lancie",
+    "character": "Q"
+   },
+   {
+    "actor": "Andreas Katsulas",
+    "character": "Tomalak"
+   },
+   {
+    "actor": "Clyde Kusatsu",
+    "character": "Admiral Nakamura"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Pamela Kosh",
+    "character": "Jessel"
+   },
+   {
+    "actor": "Alison Brooks",
+    "character": "Ensign Nell Chilton"
+   },
+   {
+    "actor": "Tim Kelleher",
+    "character": "Lieutenant Gaines"
+   },
+   {
+    "actor": "Martha Hackett",
+    "character": "Alien Captain"
+   },
+   {
+    "actor": "Stephen Matthew Garvin",
+    "character": "Ensign"
+   }
+  ],
+  "S07E26": [
+   {
+    "actor": "Colm Meaney",
+    "character": "Miles O'Brien"
+   },
+   {
+    "actor": "Denise Crosby",
+    "character": "Lt. Tasha Yar"
+   },
+   {
+    "actor": "Patti Yasutake",
+    "character": "Alyssa Ogawa"
+   },
+   {
+    "actor": "John de Lancie",
+    "character": "Q"
+   },
+   {
+    "actor": "Andreas Katsulas",
+    "character": "Tomalak"
+   },
+   {
+    "actor": "Clyde Kusatsu",
+    "character": "Admiral Nakamura"
+   },
+   {
+    "actor": "Majel Barrett Roddenberry",
+    "character": "Computer"
+   },
+   {
+    "actor": "Pamela Kosh",
+    "character": "Jessel"
+   },
+   {
+    "actor": "Alison Brooks",
+    "character": "Ensign Nell Chilton"
+   },
+   {
+    "actor": "Tim Kelleher",
+    "character": "Lieutenant Gaines"
+   }
+  ]
+ }
+}

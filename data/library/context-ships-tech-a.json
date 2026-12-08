@@ -1,0 +1,716 @@
+[
+ {
+  "name": "Borg Cube",
+  "category": "starship",
+  "count": 3,
+  "firstEpisode": "S02E16",
+  "lastEpisode": "S04E01",
+  "episodes": [
+   {
+    "code": "S02E16",
+    "title": "Q Who?"
+   },
+   {
+    "code": "S03E26",
+    "title": "The Best of Both Worlds"
+   },
+   {
+    "code": "S04E01",
+    "title": "The Best of Both Worlds Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Borg ship",
+  "category": "starship",
+  "count": 2,
+  "firstEpisode": "S06E26",
+  "lastEpisode": "S07E01",
+  "episodes": [
+   {
+    "code": "S06E26",
+    "title": "Descent, Part I"
+   },
+   {
+    "code": "S07E01",
+    "title": "Descent, Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "IKS Bortas",
+  "category": "starship",
+  "count": 2,
+  "firstEpisode": "S04E26",
+  "lastEpisode": "S05E01",
+  "episodes": [
+   {
+    "code": "S04E26",
+    "title": "Redemption"
+   },
+   {
+    "code": "S05E01",
+    "title": "Redemption II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "IKS Hegh'ta",
+  "category": "starship",
+  "count": 2,
+  "firstEpisode": "S04E26",
+  "lastEpisode": "S05E01",
+  "episodes": [
+   {
+    "code": "S04E26",
+    "title": "Redemption"
+   },
+   {
+    "code": "S05E01",
+    "title": "Redemption II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Klingon Bird-of-Prey",
+  "category": "starship",
+  "count": 2,
+  "firstEpisode": "S05E07",
+  "lastEpisode": "S06E07",
+  "episodes": [
+   {
+    "code": "S05E07",
+    "title": "Unification I"
+   },
+   {
+    "code": "S06E07",
+    "title": "Rascals"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Mercenary raider",
+  "category": "starship",
+  "count": 2,
+  "firstEpisode": "S07E04",
+  "lastEpisode": "S07E05",
+  "episodes": [
+   {
+    "code": "S07E04",
+    "title": "Gambit, Part I"
+   },
+   {
+    "code": "S07E05",
+    "title": "Gambit, Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Romulan Warbird",
+  "category": "starship",
+  "count": 7,
+  "firstEpisode": "S03E07",
+  "lastEpisode": "S06E25",
+  "episodes": [
+   {
+    "code": "S03E07",
+    "title": "The Enemy"
+   },
+   {
+    "code": "S03E10",
+    "title": "The Defector"
+   },
+   {
+    "code": "S03E20",
+    "title": "Tin Man"
+   },
+   {
+    "code": "S04E08",
+    "title": "Future Imperfect"
+   },
+   {
+    "code": "S04E24",
+    "title": "The Mind's Eye"
+   },
+   {
+    "code": "S05E08",
+    "title": "Unification II"
+   },
+   {
+    "code": "S06E25",
+    "title": "Timescape"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "USS Enterprise-C",
+  "category": "starship",
+  "count": 1,
+  "firstEpisode": "S03E15",
+  "lastEpisode": "S03E15",
+  "episodes": [
+   {
+    "code": "S03E15",
+    "title": "Yesterday's Enterprise"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "USS Enterprise-D",
+  "category": "starship",
+  "count": 178,
+  "firstEpisode": "S01E01",
+  "lastEpisode": "S07E26",
+  "episodes": [
+   {
+    "code": "S01E01",
+    "title": "Encounter at Farpoint"
+   },
+   {
+    "code": "S01E02",
+    "title": "Encounter at Farpoint"
+   },
+   {
+    "code": "S01E03",
+    "title": "The Naked Now"
+   },
+   {
+    "code": "S01E04",
+    "title": "Code of Honor"
+   },
+   {
+    "code": "S01E05",
+    "title": "The Last Outpost"
+   },
+   {
+    "code": "S01E06",
+    "title": "Where No One Has Gone Before"
+   },
+   {
+    "code": "S01E07",
+    "title": "Lonely Among Us"
+   },
+   {
+    "code": "S01E08",
+    "title": "Justice"
+   },
+   {
+    "code": "S01E09",
+    "title": "The Battle"
+   },
+   {
+    "code": "S01E10",
+    "title": "Hide and Q"
+   },
+   {
+    "code": "S01E11",
+    "title": "Haven"
+   },
+   {
+    "code": "S01E12",
+    "title": "The Big Goodbye"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "USS Pasteur",
+  "category": "starship",
+  "count": 2,
+  "firstEpisode": "S07E25",
+  "lastEpisode": "S07E26",
+  "episodes": [
+   {
+    "code": "S07E25",
+    "title": "All Good Things... (1)"
+   },
+   {
+    "code": "S07E26",
+    "title": "All Good Things... (2)"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "USS Victory",
+  "category": "starship",
+  "count": 2,
+  "firstEpisode": "S02E03",
+  "lastEpisode": "S04E18",
+  "episodes": [
+   {
+    "code": "S02E03",
+    "title": "Elementary, Dear Data"
+   },
+   {
+    "code": "S04E18",
+    "title": "Identity Crisis"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "USS Yamato",
+  "category": "starship",
+  "count": 2,
+  "firstEpisode": "S02E02",
+  "lastEpisode": "S02E11",
+  "episodes": [
+   {
+    "code": "S02E02",
+    "title": "Where Silence Has Lease"
+   },
+   {
+    "code": "S02E11",
+    "title": "Contagion"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Bat'leth",
+  "category": "technology",
+  "count": 5,
+  "firstEpisode": "S04E07",
+  "lastEpisode": "S07E21",
+  "episodes": [
+   {
+    "code": "S04E07",
+    "title": "Reunion"
+   },
+   {
+    "code": "S04E26",
+    "title": "Redemption"
+   },
+   {
+    "code": "S06E23",
+    "title": "Rightful Heir"
+   },
+   {
+    "code": "S07E11",
+    "title": "Parallels"
+   },
+   {
+    "code": "S07E21",
+    "title": "Firstborn"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Cloaking Device",
+  "category": "technology",
+  "count": 7,
+  "firstEpisode": "S02E08",
+  "lastEpisode": "S05E08",
+  "episodes": [
+   {
+    "code": "S02E08",
+    "title": "A Matter of Honor"
+   },
+   {
+    "code": "S03E10",
+    "title": "The Defector"
+   },
+   {
+    "code": "S04E07",
+    "title": "Reunion"
+   },
+   {
+    "code": "S04E13",
+    "title": "Devil's Due"
+   },
+   {
+    "code": "S05E01",
+    "title": "Redemption II"
+   },
+   {
+    "code": "S05E07",
+    "title": "Unification I"
+   },
+   {
+    "code": "S05E08",
+    "title": "Unification II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Cloaking device",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S01E21",
+  "lastEpisode": "S01E26",
+  "episodes": [
+   {
+    "code": "S01E21",
+    "title": "The Arsenal of Freedom"
+   },
+   {
+    "code": "S01E26",
+    "title": "The Neutral Zone"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Cloning",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S02E18",
+  "lastEpisode": "S06E23",
+  "episodes": [
+   {
+    "code": "S02E18",
+    "title": "Up the Long Ladder"
+   },
+   {
+    "code": "S06E23",
+    "title": "Rightful Heir"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Deflector Shields",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S02E16",
+  "lastEpisode": "S05E11",
+  "episodes": [
+   {
+    "code": "S02E16",
+    "title": "Q Who?"
+   },
+   {
+    "code": "S05E11",
+    "title": "Hero Worship"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Duck Blind",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S03E04",
+  "lastEpisode": "S04E15",
+  "episodes": [
+   {
+    "code": "S03E04",
+    "title": "Who Watches the Watchers"
+   },
+   {
+    "code": "S04E15",
+    "title": "First Contact"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Emotion chip",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S06E26",
+  "lastEpisode": "S07E01",
+  "episodes": [
+   {
+    "code": "S06E26",
+    "title": "Descent, Part I"
+   },
+   {
+    "code": "S07E01",
+    "title": "Descent, Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Escape Pod",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S04E06",
+  "lastEpisode": "S07E15",
+  "episodes": [
+   {
+    "code": "S04E06",
+    "title": "Legacy"
+   },
+   {
+    "code": "S07E15",
+    "title": "Lower Decks"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Force Field",
+  "category": "technology",
+  "count": 4,
+  "firstEpisode": "S03E18",
+  "lastEpisode": "S07E23",
+  "episodes": [
+   {
+    "code": "S03E18",
+    "title": "Allegiance"
+   },
+   {
+    "code": "S04E09",
+    "title": "Final Mission"
+   },
+   {
+    "code": "S05E15",
+    "title": "Power Play"
+   },
+   {
+    "code": "S07E23",
+    "title": "Emergence"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Holodeck",
+  "category": "technology",
+  "count": 46,
+  "firstEpisode": "S01E01",
+  "lastEpisode": "S07E23",
+  "episodes": [
+   {
+    "code": "S01E01",
+    "title": "Encounter at Farpoint"
+   },
+   {
+    "code": "S01E06",
+    "title": "Where No One Has Gone Before"
+   },
+   {
+    "code": "S01E10",
+    "title": "Hide and Q"
+   },
+   {
+    "code": "S01E12",
+    "title": "The Big Goodbye"
+   },
+   {
+    "code": "S01E14",
+    "title": "Angel One"
+   },
+   {
+    "code": "S01E15",
+    "title": "11001001"
+   },
+   {
+    "code": "S01E19",
+    "title": "Coming of Age"
+   },
+   {
+    "code": "S01E23",
+    "title": "Skin of Evil"
+   },
+   {
+    "code": "S01E24",
+    "title": "We'll Always Have Paris"
+   },
+   {
+    "code": "S02E02",
+    "title": "Where Silence Has Lease"
+   },
+   {
+    "code": "S02E03",
+    "title": "Elementary, Dear Data"
+   },
+   {
+    "code": "S02E04",
+    "title": "The Outrageous Okona"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Hypospray",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S04E21",
+  "lastEpisode": "S06E07",
+  "episodes": [
+   {
+    "code": "S04E21",
+    "title": "The Drumhead"
+   },
+   {
+    "code": "S06E07",
+    "title": "Rascals"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Main Deflector",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S03E13",
+  "lastEpisode": "S04E01",
+  "episodes": [
+   {
+    "code": "S03E13",
+    "title": "D\u00e9j\u00e0 Q"
+   },
+   {
+    "code": "S04E01",
+    "title": "The Best of Both Worlds Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Metaphasic shielding",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S06E22",
+  "lastEpisode": "S07E01",
+  "episodes": [
+   {
+    "code": "S06E22",
+    "title": "Suspicions"
+   },
+   {
+    "code": "S07E01",
+    "title": "Descent, Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Mok'bara",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S06E16",
+  "lastEpisode": "S06E17",
+  "episodes": [
+   {
+    "code": "S06E16",
+    "title": "Birthright, Part I"
+   },
+   {
+    "code": "S06E17",
+    "title": "Birthright, Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Neural Interface",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S04E19",
+  "lastEpisode": "S06E08",
+  "episodes": [
+   {
+    "code": "S04E19",
+    "title": "The Nth Degree"
+   },
+   {
+    "code": "S06E08",
+    "title": "A Fistful of Datas"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Neural Link",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S03E25",
+  "lastEpisode": "S04E01",
+  "episodes": [
+   {
+    "code": "S03E25",
+    "title": "Transfigurations"
+   },
+   {
+    "code": "S04E01",
+    "title": "The Best of Both Worlds Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Neural servo implant",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S07E04",
+  "lastEpisode": "S07E05",
+  "episodes": [
+   {
+    "code": "S07E04",
+    "title": "Gambit, Part I"
+   },
+   {
+    "code": "S07E05",
+    "title": "Gambit, Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Phaser",
+  "category": "technology",
+  "count": 6,
+  "firstEpisode": "S02E12",
+  "lastEpisode": "S06E22",
+  "episodes": [
+   {
+    "code": "S02E12",
+    "title": "The Royale"
+   },
+   {
+    "code": "S02E13",
+    "title": "Time Squared"
+   },
+   {
+    "code": "S03E02",
+    "title": "The Ensigns of Command"
+   },
+   {
+    "code": "S03E09",
+    "title": "The Vengeance Factor"
+   },
+   {
+    "code": "S06E01",
+    "title": "Time's Arrow, Part II"
+   },
+   {
+    "code": "S06E22",
+    "title": "Suspicions"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Phasers",
+  "category": "technology",
+  "count": 2,
+  "firstEpisode": "S04E16",
+  "lastEpisode": "S05E14",
+  "episodes": [
+   {
+    "code": "S04E16",
+    "title": "Galaxy's Child"
+   },
+   {
+    "code": "S05E14",
+    "title": "Conundrum"
+   }
+  ],
+  "actorHint": ""
+ }
+]

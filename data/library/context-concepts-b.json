@@ -1,0 +1,574 @@
+[
+ {
+  "name": "Individuality",
+  "category": "concept",
+  "count": 3,
+  "firstEpisode": "S05E23",
+  "lastEpisode": "S07E01",
+  "episodes": [
+   {
+    "code": "S05E23",
+    "title": "I, Borg"
+   },
+   {
+    "code": "S06E26",
+    "title": "Descent, Part I"
+   },
+   {
+    "code": "S07E01",
+    "title": "Descent, Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Legacy",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S05E25",
+  "lastEpisode": "S06E20",
+  "episodes": [
+   {
+    "code": "S05E25",
+    "title": "The Inner Light"
+   },
+   {
+    "code": "S06E20",
+    "title": "The Chase"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Letting Go",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S02E10",
+  "lastEpisode": "S06E19",
+  "episodes": [
+   {
+    "code": "S02E10",
+    "title": "The Dauphin"
+   },
+   {
+    "code": "S06E19",
+    "title": "Lessons"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Loyalty",
+  "category": "concept",
+  "count": 3,
+  "firstEpisode": "S01E20",
+  "lastEpisode": "S05E19",
+  "episodes": [
+   {
+    "code": "S01E20",
+    "title": "Heart of Glory"
+   },
+   {
+    "code": "S01E25",
+    "title": "Conspiracy"
+   },
+   {
+    "code": "S05E19",
+    "title": "The First Duty"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Memory",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S05E14",
+  "lastEpisode": "S05E25",
+  "episodes": [
+   {
+    "code": "S05E14",
+    "title": "Conundrum"
+   },
+   {
+    "code": "S05E25",
+    "title": "The Inner Light"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Memory and Identity",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S04E08",
+  "lastEpisode": "S05E12",
+  "episodes": [
+   {
+    "code": "S04E08",
+    "title": "Future Imperfect"
+   },
+   {
+    "code": "S05E12",
+    "title": "Violations"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Mentorship",
+  "category": "concept",
+  "count": 5,
+  "firstEpisode": "S01E06",
+  "lastEpisode": "S07E15",
+  "episodes": [
+   {
+    "code": "S01E06",
+    "title": "Where No One Has Gone Before"
+   },
+   {
+    "code": "S01E19",
+    "title": "Coming of Age"
+   },
+   {
+    "code": "S03E21",
+    "title": "Hollow Pursuits"
+   },
+   {
+    "code": "S06E04",
+    "title": "Relics"
+   },
+   {
+    "code": "S07E15",
+    "title": "Lower Decks"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Mortality",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S05E26",
+  "lastEpisode": "S06E15",
+  "episodes": [
+   {
+    "code": "S05E26",
+    "title": "Time's Arrow"
+   },
+   {
+    "code": "S06E15",
+    "title": "Tapestry"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Non-Interference",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S01E01",
+  "lastEpisode": "S01E14",
+  "episodes": [
+   {
+    "code": "S01E01",
+    "title": "Encounter at Farpoint"
+   },
+   {
+    "code": "S01E14",
+    "title": "Angel One"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Noninterference",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S03E25",
+  "lastEpisode": "S05E01",
+  "episodes": [
+   {
+    "code": "S03E25",
+    "title": "Transfigurations"
+   },
+   {
+    "code": "S05E01",
+    "title": "Redemption II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Orders and Conscience",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S05E03",
+  "lastEpisode": "S05E14",
+  "episodes": [
+   {
+    "code": "S05E03",
+    "title": "Ensign Ro"
+   },
+   {
+    "code": "S05E14",
+    "title": "Conundrum"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Paranoia",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S01E25",
+  "lastEpisode": "S04E21",
+  "episodes": [
+   {
+    "code": "S01E25",
+    "title": "Conspiracy"
+   },
+   {
+    "code": "S04E21",
+    "title": "The Drumhead"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Parenting",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S05E20",
+  "lastEpisode": "S07E21",
+  "episodes": [
+   {
+    "code": "S05E20",
+    "title": "Cost of Living"
+   },
+   {
+    "code": "S07E21",
+    "title": "Firstborn"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Regret",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S01E24",
+  "lastEpisode": "S06E15",
+  "episodes": [
+   {
+    "code": "S01E24",
+    "title": "We'll Always Have Paris"
+   },
+   {
+    "code": "S06E15",
+    "title": "Tapestry"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Responsibility",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S05E05",
+  "lastEpisode": "S05E19",
+  "episodes": [
+   {
+    "code": "S05E05",
+    "title": "Disaster"
+   },
+   {
+    "code": "S05E19",
+    "title": "The First Duty"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Revenge",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S01E09",
+  "lastEpisode": "S07E22",
+  "episodes": [
+   {
+    "code": "S01E09",
+    "title": "The Battle"
+   },
+   {
+    "code": "S07E22",
+    "title": "Bloodlines"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Sacrifice",
+  "category": "concept",
+  "count": 4,
+  "firstEpisode": "S03E15",
+  "lastEpisode": "S03E26",
+  "episodes": [
+   {
+    "code": "S03E15",
+    "title": "Yesterday's Enterprise"
+   },
+   {
+    "code": "S03E17",
+    "title": "Sins of the Father"
+   },
+   {
+    "code": "S03E23",
+    "title": "Sarek"
+   },
+   {
+    "code": "S03E26",
+    "title": "The Best of Both Worlds"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Second Chances",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S06E15",
+  "lastEpisode": "S06E24",
+  "episodes": [
+   {
+    "code": "S06E15",
+    "title": "Tapestry"
+   },
+   {
+    "code": "S06E24",
+    "title": "Second Chances"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Sibling Rivalry",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S01E13",
+  "lastEpisode": "S04E03",
+  "episodes": [
+   {
+    "code": "S01E13",
+    "title": "Datalore"
+   },
+   {
+    "code": "S04E03",
+    "title": "Brothers"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Simulated Reality",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S01E12",
+  "lastEpisode": "S06E12",
+  "episodes": [
+   {
+    "code": "S01E12",
+    "title": "The Big Goodbye"
+   },
+   {
+    "code": "S06E12",
+    "title": "Ship in a Bottle"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "The Prime Directive",
+  "category": "concept",
+  "count": 6,
+  "firstEpisode": "S01E08",
+  "lastEpisode": "S07E13",
+  "episodes": [
+   {
+    "code": "S01E08",
+    "title": "Justice"
+   },
+   {
+    "code": "S02E15",
+    "title": "Pen Pals"
+   },
+   {
+    "code": "S03E04",
+    "title": "Who Watches the Watchers"
+   },
+   {
+    "code": "S04E15",
+    "title": "First Contact"
+   },
+   {
+    "code": "S05E17",
+    "title": "The Outcast"
+   },
+   {
+    "code": "S07E13",
+    "title": "Homeward"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Time",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S01E24",
+  "lastEpisode": "S05E25",
+  "episodes": [
+   {
+    "code": "S01E24",
+    "title": "We'll Always Have Paris"
+   },
+   {
+    "code": "S05E25",
+    "title": "The Inner Light"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Time Travel",
+  "category": "concept",
+  "count": 4,
+  "firstEpisode": "S03E19",
+  "lastEpisode": "S07E25",
+  "episodes": [
+   {
+    "code": "S03E19",
+    "title": "Captain's Holiday"
+   },
+   {
+    "code": "S05E26",
+    "title": "Time's Arrow"
+   },
+   {
+    "code": "S06E01",
+    "title": "Time's Arrow, Part II"
+   },
+   {
+    "code": "S07E25",
+    "title": "All Good Things... (1)"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Trust",
+  "category": "concept",
+  "count": 5,
+  "firstEpisode": "S01E15",
+  "lastEpisode": "S07E23",
+  "episodes": [
+   {
+    "code": "S01E15",
+    "title": "11001001"
+   },
+   {
+    "code": "S01E25",
+    "title": "Conspiracy"
+   },
+   {
+    "code": "S03E19",
+    "title": "Captain's Holiday"
+   },
+   {
+    "code": "S05E14",
+    "title": "Conundrum"
+   },
+   {
+    "code": "S07E23",
+    "title": "Emergence"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Trusting Your Own Mind",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S04E05",
+  "lastEpisode": "S06E21",
+  "episodes": [
+   {
+    "code": "S04E05",
+    "title": "Remember Me"
+   },
+   {
+    "code": "S06E21",
+    "title": "Frame of Mind"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Unintended Consequences",
+  "category": "concept",
+  "count": 3,
+  "firstEpisode": "S01E21",
+  "lastEpisode": "S07E19",
+  "episodes": [
+   {
+    "code": "S01E21",
+    "title": "The Arsenal of Freedom"
+   },
+   {
+    "code": "S02E07",
+    "title": "Unnatural Selection"
+   },
+   {
+    "code": "S07E19",
+    "title": "Genesis"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Vigilance",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S05E06",
+  "lastEpisode": "S05E12",
+  "episodes": [
+   {
+    "code": "S05E06",
+    "title": "The Game"
+   },
+   {
+    "code": "S05E12",
+    "title": "Violations"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "What Counts as Life",
+  "category": "concept",
+  "count": 2,
+  "firstEpisode": "S01E18",
+  "lastEpisode": "S07E23",
+  "episodes": [
+   {
+    "code": "S01E18",
+    "title": "Home Soil"
+   },
+   {
+    "code": "S07E23",
+    "title": "Emergence"
+   }
+  ],
+  "actorHint": ""
+ }
+]

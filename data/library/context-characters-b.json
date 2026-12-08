@@ -1,0 +1,560 @@
+[
+ {
+  "name": "Gregory Quinn",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S01E19",
+  "lastEpisode": "S01E25",
+  "episodes": [
+   {
+    "code": "S01E19",
+    "title": "Coming of Age"
+   },
+   {
+    "code": "S01E25",
+    "title": "Conspiracy"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Dexter Remmick",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S01E19",
+  "lastEpisode": "S01E25",
+  "episodes": [
+   {
+    "code": "S01E19",
+    "title": "Coming of Age"
+   },
+   {
+    "code": "S01E25",
+    "title": "Conspiracy"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Ian Andrew Troi",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S02E01",
+  "lastEpisode": "S07E07",
+  "episodes": [
+   {
+    "code": "S02E01",
+    "title": "The Child"
+   },
+   {
+    "code": "S07E07",
+    "title": "Dark Page"
+   }
+  ],
+  "actorHint": "R.J. Williams"
+ },
+ {
+  "name": "Nakamura",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S02E09",
+  "lastEpisode": "S07E25",
+  "episodes": [
+   {
+    "code": "S02E09",
+    "title": "The Measure of a Man"
+   },
+   {
+    "code": "S07E25",
+    "title": "All Good Things... (1)"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Sonya Gomez",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S02E16",
+  "lastEpisode": "S02E17",
+  "episodes": [
+   {
+    "code": "S02E16",
+    "title": "Q Who?"
+   },
+   {
+    "code": "S02E17",
+    "title": "Samaritan Snare"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "K'Ehleyr",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S02E20",
+  "lastEpisode": "S04E07",
+  "episodes": [
+   {
+    "code": "S02E20",
+    "title": "The Emissary"
+   },
+   {
+    "code": "S04E07",
+    "title": "Reunion"
+   }
+  ],
+  "actorHint": "Suzie Plakson"
+ },
+ {
+  "name": "Palmer",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S03E04",
+  "lastEpisode": "S06E24",
+  "episodes": [
+   {
+    "code": "S03E04",
+    "title": "Who Watches the Watchers"
+   },
+   {
+    "code": "S06E24",
+    "title": "Second Chances"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Leah Brahms",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S03E06",
+  "lastEpisode": "S04E16",
+  "episodes": [
+   {
+    "code": "S03E06",
+    "title": "Booby Trap"
+   },
+   {
+    "code": "S04E16",
+    "title": "Galaxy's Child"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Duras",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S03E17",
+  "lastEpisode": "S04E07",
+  "episodes": [
+   {
+    "code": "S03E17",
+    "title": "Sins of the Father"
+   },
+   {
+    "code": "S04E07",
+    "title": "Reunion"
+   }
+  ],
+  "actorHint": "Patrick Massett"
+ },
+ {
+  "name": "K'mpec",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S03E17",
+  "lastEpisode": "S04E07",
+  "episodes": [
+   {
+    "code": "S03E17",
+    "title": "Sins of the Father"
+   },
+   {
+    "code": "S04E07",
+    "title": "Reunion"
+   }
+  ],
+  "actorHint": "Charles Cooper"
+ },
+ {
+  "name": "Vash",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S03E19",
+  "lastEpisode": "S04E20",
+  "episodes": [
+   {
+    "code": "S03E19",
+    "title": "Captain's Holiday"
+   },
+   {
+    "code": "S04E20",
+    "title": "Qpid"
+   }
+  ],
+  "actorHint": "Jennifer Hetrick"
+ },
+ {
+  "name": "Sarek",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S03E23",
+  "lastEpisode": "S05E07",
+  "episodes": [
+   {
+    "code": "S03E23",
+    "title": "Sarek"
+   },
+   {
+    "code": "S05E07",
+    "title": "Unification I"
+   }
+  ],
+  "actorHint": "Mark Lenard"
+ },
+ {
+  "name": "Perrin",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S03E23",
+  "lastEpisode": "S05E07",
+  "episodes": [
+   {
+    "code": "S03E23",
+    "title": "Sarek"
+   },
+   {
+    "code": "S05E07",
+    "title": "Unification I"
+   }
+  ],
+  "actorHint": "Joanna Miles"
+ },
+ {
+  "name": "Locutus",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S03E26",
+  "lastEpisode": "S04E01",
+  "episodes": [
+   {
+    "code": "S03E26",
+    "title": "The Best of Both Worlds"
+   },
+   {
+    "code": "S04E01",
+    "title": "The Best of Both Worlds Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Elizabeth Shelby",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S03E26",
+  "lastEpisode": "S04E01",
+  "episodes": [
+   {
+    "code": "S03E26",
+    "title": "The Best of Both Worlds"
+   },
+   {
+    "code": "S04E01",
+    "title": "The Best of Both Worlds Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Helena Rozhenko",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S04E02",
+  "lastEpisode": "S05E10",
+  "episodes": [
+   {
+    "code": "S04E02",
+    "title": "Family"
+   },
+   {
+    "code": "S05E10",
+    "title": "New Ground"
+   }
+  ],
+  "actorHint": "Georgia Brown"
+ },
+ {
+  "name": "Jack Crusher",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S04E02",
+  "lastEpisode": "S07E20",
+  "episodes": [
+   {
+    "code": "S04E02",
+    "title": "Family"
+   },
+   {
+    "code": "S07E20",
+    "title": "Journey's End"
+   }
+  ],
+  "actorHint": "Doug Wert"
+ },
+ {
+  "name": "Spot",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S04E11",
+  "lastEpisode": "S07E19",
+  "episodes": [
+   {
+    "code": "S04E11",
+    "title": "Data's Day"
+   },
+   {
+    "code": "S07E19",
+    "title": "Genesis"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Albert Einstein",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S04E19",
+  "lastEpisode": "S06E26",
+  "episodes": [
+   {
+    "code": "S04E19",
+    "title": "The Nth Degree"
+   },
+   {
+    "code": "S06E26",
+    "title": "Descent, Part I"
+   }
+  ],
+  "actorHint": "Jim Norton"
+ },
+ {
+  "name": "Toral",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S04E26",
+  "lastEpisode": "S05E01",
+  "episodes": [
+   {
+    "code": "S04E26",
+    "title": "Redemption"
+   },
+   {
+    "code": "S05E01",
+    "title": "Redemption II"
+   }
+  ],
+  "actorHint": "J.D. Cullum"
+ },
+ {
+  "name": "Movar",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S04E26",
+  "lastEpisode": "S05E01",
+  "episodes": [
+   {
+    "code": "S04E26",
+    "title": "Redemption"
+   },
+   {
+    "code": "S05E01",
+    "title": "Redemption II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Mot",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S05E03",
+  "lastEpisode": "S06E05",
+  "episodes": [
+   {
+    "code": "S05E03",
+    "title": "Ensign Ro"
+   },
+   {
+    "code": "S06E05",
+    "title": "Schisms"
+   }
+  ],
+  "actorHint": "Ken Thorley"
+ },
+ {
+  "name": "Molly O'Brien",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S05E05",
+  "lastEpisode": "S05E15",
+  "episodes": [
+   {
+    "code": "S05E05",
+    "title": "Disaster"
+   },
+   {
+    "code": "S05E15",
+    "title": "Power Play"
+   }
+  ],
+  "actorHint": "Hana Hatae"
+ },
+ {
+  "name": "Spock",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S05E07",
+  "lastEpisode": "S05E08",
+  "episodes": [
+   {
+    "code": "S05E07",
+    "title": "Unification I"
+   },
+   {
+    "code": "S05E08",
+    "title": "Unification II"
+   }
+  ],
+  "actorHint": "Leonard Nimoy"
+ },
+ {
+  "name": "Pardek",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S05E07",
+  "lastEpisode": "S05E08",
+  "episodes": [
+   {
+    "code": "S05E07",
+    "title": "Unification I"
+   },
+   {
+    "code": "S05E08",
+    "title": "Unification II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Sito Jaxa",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S05E19",
+  "lastEpisode": "S07E15",
+  "episodes": [
+   {
+    "code": "S05E19",
+    "title": "The First Duty"
+   },
+   {
+    "code": "S07E15",
+    "title": "Lower Decks"
+   }
+  ],
+  "actorHint": "Shannon Fill"
+ },
+ {
+  "name": "Hugh",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S05E23",
+  "lastEpisode": "S07E01",
+  "episodes": [
+   {
+    "code": "S05E23",
+    "title": "I, Borg"
+   },
+   {
+    "code": "S07E01",
+    "title": "Descent, Part II"
+   }
+  ],
+  "actorHint": "Jonathan Del Arco"
+ },
+ {
+  "name": "Samuel Clemens",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S05E26",
+  "lastEpisode": "S06E01",
+  "episodes": [
+   {
+    "code": "S05E26",
+    "title": "Time's Arrow"
+   },
+   {
+    "code": "S06E01",
+    "title": "Time's Arrow, Part II"
+   }
+  ],
+  "actorHint": "Jerry Hardin"
+ },
+ {
+  "name": "Jack London",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S05E26",
+  "lastEpisode": "S06E01",
+  "episodes": [
+   {
+    "code": "S05E26",
+    "title": "Time's Arrow"
+   },
+   {
+    "code": "S06E01",
+    "title": "Time's Arrow, Part II"
+   }
+  ],
+  "actorHint": "Michael Aron"
+ },
+ {
+  "name": "Edward Jellico",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S06E10",
+  "lastEpisode": "S06E11",
+  "episodes": [
+   {
+    "code": "S06E10",
+    "title": "Chain of Command, Part I"
+   },
+   {
+    "code": "S06E11",
+    "title": "Chain of Command, Part II"
+   }
+  ],
+  "actorHint": ""
+ },
+ {
+  "name": "Gul Lemec",
+  "category": "character",
+  "count": 2,
+  "firstEpisode": "S06E10",
+  "lastEpisode": "S06E11",
+  "episodes": [
+   {
+    "code": "S06E10",
+    "title": "Chain of Command, Part I"
+   },
+   {
+    "code": "S06E11",
+    "title": "Chain of Command, Part II"
+   }
+  ],
+  "actorHint": "John Durbin"
+ }
+]

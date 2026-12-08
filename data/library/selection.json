@@ -1,0 +1,1154 @@
+{
+ "Data": {
+  "category": "character",
+  "slug": "data"
+ },
+ "Deanna Troi": {
+  "category": "character",
+  "slug": "deanna-troi"
+ },
+ "Geordi La Forge": {
+  "category": "character",
+  "slug": "geordi-la-forge"
+ },
+ "Jean-Luc Picard": {
+  "category": "character",
+  "slug": "jean-luc-picard"
+ },
+ "Natasha Yar": {
+  "category": "character",
+  "slug": "natasha-yar"
+ },
+ "Q": {
+  "category": "character",
+  "slug": "q"
+ },
+ "William Riker": {
+  "category": "character",
+  "slug": "william-riker"
+ },
+ "Worf": {
+  "category": "character",
+  "slug": "worf"
+ },
+ "Deneb IV": {
+  "category": "planet",
+  "slug": "deneb-iv"
+ },
+ "Bandi": {
+  "category": "species",
+  "slug": "bandi"
+ },
+ "USS Enterprise-D": {
+  "category": "starship",
+  "slug": "uss-enterprise-d"
+ },
+ "Holodeck": {
+  "category": "technology",
+  "slug": "holodeck"
+ },
+ "Saucer Separation": {
+  "category": "technology",
+  "slug": "saucer-separation"
+ },
+ "Farpoint Station": {
+  "category": "location",
+  "slug": "farpoint-station"
+ },
+ "Non-Interference": {
+  "category": "concept",
+  "slug": "non-interference"
+ },
+ "Beverly Crusher": {
+  "category": "character",
+  "slug": "beverly-crusher"
+ },
+ "Wesley Crusher": {
+  "category": "character",
+  "slug": "wesley-crusher"
+ },
+ "Transporter": {
+  "category": "technology",
+  "slug": "transporter"
+ },
+ "Q's Trials": {
+  "category": "arc",
+  "slug": "qs-trials"
+ },
+ "First Contact": {
+  "category": "concept",
+  "slug": "first-contact"
+ },
+ "Human": {
+  "category": "species",
+  "slug": "human"
+ },
+ "VISOR": {
+  "category": "technology",
+  "slug": "visor"
+ },
+ "Tractor Beam": {
+  "category": "technology",
+  "slug": "tractor-beam"
+ },
+ "Main Engineering": {
+  "category": "location",
+  "slug": "main-engineering"
+ },
+ "Sickbay": {
+  "category": "location",
+  "slug": "sickbay"
+ },
+ "Data's Search for Humanity": {
+  "category": "arc",
+  "slug": "datas-search-for-humanity"
+ },
+ "Cultural Relativism": {
+  "category": "concept",
+  "slug": "cultural-relativism"
+ },
+ "Ferengi": {
+  "category": "species",
+  "slug": "ferengi"
+ },
+ "First Contact with the Ferengi": {
+  "category": "arc",
+  "slug": "first-contact-with-the-ferengi"
+ },
+ "The Traveler": {
+  "category": "character",
+  "slug": "the-traveler"
+ },
+ "Warp Drive": {
+  "category": "technology",
+  "slug": "warp-drive"
+ },
+ "Bridge": {
+  "category": "location",
+  "slug": "bridge"
+ },
+ "Wesley's Gift": {
+  "category": "arc",
+  "slug": "wesleys-gift"
+ },
+ "Mentorship": {
+  "category": "concept",
+  "slug": "mentorship"
+ },
+ "Transporter Pattern Buffer": {
+  "category": "technology",
+  "slug": "transporter-pattern-buffer"
+ },
+ "Transporter Room": {
+  "category": "location",
+  "slug": "transporter-room"
+ },
+ "The Prime Directive": {
+  "category": "concept",
+  "slug": "the-prime-directive"
+ },
+ "Xendi Sabu System": {
+  "category": "location",
+  "slug": "xendi-sabu-system"
+ },
+ "Picard's Past": {
+  "category": "arc",
+  "slug": "picards-past"
+ },
+ "Revenge": {
+  "category": "concept",
+  "slug": "revenge"
+ },
+ "Absolute Power": {
+  "category": "concept",
+  "slug": "absolute-power"
+ },
+ "Lwaxana Troi": {
+  "category": "character",
+  "slug": "lwaxana-troi"
+ },
+ "Mr. Homn": {
+  "category": "character",
+  "slug": "mr-homn"
+ },
+ "Betazed": {
+  "category": "planet",
+  "slug": "betazed"
+ },
+ "Betazoid": {
+  "category": "species",
+  "slug": "betazoid"
+ },
+ "Ten Forward": {
+  "category": "location",
+  "slug": "ten-forward"
+ },
+ "Troi Family": {
+  "category": "arc",
+  "slug": "troi-family"
+ },
+ "Dixon Hill": {
+  "category": "arc",
+  "slug": "dixon-hill"
+ },
+ "Simulated Reality": {
+  "category": "concept",
+  "slug": "simulated-reality"
+ },
+ "Lore": {
+  "category": "character",
+  "slug": "lore"
+ },
+ "Omicron Theta": {
+  "category": "planet",
+  "slug": "omicron-theta"
+ },
+ "Positronic Brain": {
+  "category": "technology",
+  "slug": "positronic-brain"
+ },
+ "Cargo Bay": {
+  "category": "location",
+  "slug": "cargo-bay"
+ },
+ "Lore and the Crystalline Entity": {
+  "category": "arc",
+  "slug": "lore-and-the-crystalline-entity"
+ },
+ "Sibling Rivalry": {
+  "category": "concept",
+  "slug": "sibling-rivalry"
+ },
+ "Being Believed": {
+  "category": "concept",
+  "slug": "being-believed"
+ },
+ "The Romulan Threat": {
+  "category": "arc",
+  "slug": "the-romulan-threat"
+ },
+ "Minuet": {
+  "category": "character",
+  "slug": "minuet"
+ },
+ "Trust": {
+  "category": "concept",
+  "slug": "trust"
+ },
+ "Consent": {
+  "category": "concept",
+  "slug": "consent"
+ },
+ "Cultural Survival": {
+  "category": "concept",
+  "slug": "cultural-survival"
+ },
+ "What Counts as Life": {
+  "category": "concept",
+  "slug": "what-counts-as-life"
+ },
+ "Gregory Quinn": {
+  "category": "character",
+  "slug": "gregory-quinn"
+ },
+ "Dexter Remmick": {
+  "category": "character",
+  "slug": "dexter-remmick"
+ },
+ "Benzite": {
+  "category": "species",
+  "slug": "benzite"
+ },
+ "Vulcan": {
+  "category": "species",
+  "slug": "vulcan"
+ },
+ "Starfleet Conspiracy": {
+  "category": "arc",
+  "slug": "starfleet-conspiracy"
+ },
+ "Klingon": {
+  "category": "species",
+  "slug": "klingon"
+ },
+ "Talarian": {
+  "category": "species",
+  "slug": "talarian"
+ },
+ "Neutral Zone": {
+  "category": "location",
+  "slug": "neutral-zone"
+ },
+ "Worf and the Klingon Empire": {
+  "category": "arc",
+  "slug": "worf-and-the-klingon-empire"
+ },
+ "Identity": {
+  "category": "concept",
+  "slug": "identity"
+ },
+ "Honour": {
+  "category": "concept",
+  "slug": "honour"
+ },
+ "Belonging": {
+  "category": "concept",
+  "slug": "belonging"
+ },
+ "Loyalty": {
+  "category": "concept",
+  "slug": "loyalty"
+ },
+ "Cloaking device": {
+  "category": "technology",
+  "slug": "cloaking-device"
+ },
+ "Unintended Consequences": {
+  "category": "concept",
+  "slug": "unintended-consequences"
+ },
+ "Tractor beam": {
+  "category": "technology",
+  "slug": "tractor-beam"
+ },
+ "Addiction": {
+  "category": "concept",
+  "slug": "addiction"
+ },
+ "Grief": {
+  "category": "concept",
+  "slug": "grief"
+ },
+ "Regret": {
+  "category": "concept",
+  "slug": "regret"
+ },
+ "Time": {
+  "category": "concept",
+  "slug": "time"
+ },
+ "Earth": {
+  "category": "planet",
+  "slug": "earth"
+ },
+ "Paranoia": {
+  "category": "concept",
+  "slug": "paranoia"
+ },
+ "Romulan": {
+  "category": "species",
+  "slug": "romulan"
+ },
+ "Katherine Pulaski": {
+  "category": "character",
+  "slug": "katherine-pulaski"
+ },
+ "Guinan": {
+  "category": "character",
+  "slug": "guinan"
+ },
+ "Miles O'Brien": {
+  "category": "character",
+  "slug": "miles-obrien"
+ },
+ "Ian Andrew Troi": {
+  "category": "character",
+  "slug": "ian-andrew-troi"
+ },
+ "Bodily Autonomy": {
+  "category": "concept",
+  "slug": "bodily-autonomy"
+ },
+ "USS Yamato": {
+  "category": "starship",
+  "slug": "uss-yamato"
+ },
+ "USS Victory": {
+  "category": "starship",
+  "slug": "uss-victory"
+ },
+ "Universal Translator": {
+  "category": "technology",
+  "slug": "universal-translator"
+ },
+ "Cloaking Device": {
+  "category": "technology",
+  "slug": "cloaking-device"
+ },
+ "Klingon Alliance": {
+  "category": "arc",
+  "slug": "klingon-alliance"
+ },
+ "Nakamura": {
+  "category": "character",
+  "slug": "nakamura"
+ },
+ "Letting Go": {
+  "category": "concept",
+  "slug": "letting-go"
+ },
+ "Replicator": {
+  "category": "technology",
+  "slug": "replicator"
+ },
+ "Romulan Neutral Zone": {
+  "category": "location",
+  "slug": "romulan-neutral-zone"
+ },
+ "Tricorder": {
+  "category": "technology",
+  "slug": "tricorder"
+ },
+ "Phaser": {
+  "category": "technology",
+  "slug": "phaser"
+ },
+ "Shuttlecraft": {
+  "category": "technology",
+  "slug": "shuttlecraft"
+ },
+ "Father and Son": {
+  "category": "concept",
+  "slug": "father-and-son"
+ },
+ "First Contact Ethics": {
+  "category": "concept",
+  "slug": "first-contact-ethics"
+ },
+ "Sonya Gomez": {
+  "category": "character",
+  "slug": "sonya-gomez"
+ },
+ "Borg": {
+  "category": "species",
+  "slug": "borg"
+ },
+ "El-Aurian": {
+  "category": "species",
+  "slug": "el-aurian"
+ },
+ "Borg Cube": {
+  "category": "starship",
+  "slug": "borg-cube"
+ },
+ "Deflector Shields": {
+  "category": "technology",
+  "slug": "deflector-shields"
+ },
+ "The Borg Threat": {
+  "category": "arc",
+  "slug": "the-borg-threat"
+ },
+ "Photon Torpedoes": {
+  "category": "technology",
+  "slug": "photon-torpedoes"
+ },
+ "Cloning": {
+  "category": "technology",
+  "slug": "cloning"
+ },
+ "Dixon Hill Office": {
+  "category": "location",
+  "slug": "dixon-hill-office"
+ },
+ "K'Ehleyr": {
+  "category": "character",
+  "slug": "kehleyr"
+ },
+ "Zakdorn": {
+  "category": "species",
+  "slug": "zakdorn"
+ },
+ "Photon Torpedo": {
+  "category": "technology",
+  "slug": "photon-torpedo"
+ },
+ "Palmer": {
+  "category": "character",
+  "slug": "palmer"
+ },
+ "Duck Blind": {
+  "category": "technology",
+  "slug": "duck-blind"
+ },
+ "Leah Brahms": {
+  "category": "character",
+  "slug": "leah-brahms"
+ },
+ "Tomalak": {
+  "category": "character",
+  "slug": "tomalak"
+ },
+ "Romulan Warbird": {
+  "category": "starship",
+  "slug": "romulan-warbird"
+ },
+ "Main Deflector": {
+  "category": "technology",
+  "slug": "main-deflector"
+ },
+ "Tasha Yar and Sela": {
+  "category": "arc",
+  "slug": "tasha-yar-and-sela"
+ },
+ "The Klingon Cold War Becomes War": {
+  "category": "arc",
+  "slug": "the-klingon-cold-war-becomes-war"
+ },
+ "Sacrifice": {
+  "category": "concept",
+  "slug": "sacrifice"
+ },
+ "Kurn": {
+  "category": "character",
+  "slug": "kurn"
+ },
+ "Duras": {
+  "category": "character",
+  "slug": "duras"
+ },
+ "K'mpec": {
+  "category": "character",
+  "slug": "kmpec"
+ },
+ "Qo'noS": {
+  "category": "planet",
+  "slug": "qonos"
+ },
+ "Great Hall": {
+  "category": "location",
+  "slug": "great-hall"
+ },
+ "Bolian": {
+  "category": "species",
+  "slug": "bolian"
+ },
+ "Force Field": {
+  "category": "technology",
+  "slug": "force-field"
+ },
+ "Vash": {
+  "category": "character",
+  "slug": "vash"
+ },
+ "Risa": {
+  "category": "planet",
+  "slug": "risa"
+ },
+ "Time Travel": {
+  "category": "concept",
+  "slug": "time-travel"
+ },
+ "Reginald Barclay": {
+  "category": "character",
+  "slug": "reginald-barclay"
+ },
+ "Deception": {
+  "category": "concept",
+  "slug": "deception"
+ },
+ "Sarek": {
+  "category": "character",
+  "slug": "sarek"
+ },
+ "Perrin": {
+  "category": "character",
+  "slug": "perrin"
+ },
+ "Neural Link": {
+  "category": "technology",
+  "slug": "neural-link"
+ },
+ "Evolution": {
+  "category": "concept",
+  "slug": "evolution"
+ },
+ "Noninterference": {
+  "category": "concept",
+  "slug": "noninterference"
+ },
+ "Locutus": {
+  "category": "character",
+  "slug": "locutus"
+ },
+ "Elizabeth Shelby": {
+  "category": "character",
+  "slug": "elizabeth-shelby"
+ },
+ "Ready Room": {
+  "category": "location",
+  "slug": "ready-room"
+ },
+ "Helena Rozhenko": {
+  "category": "character",
+  "slug": "helena-rozhenko"
+ },
+ "Jack Crusher": {
+  "category": "character",
+  "slug": "jack-crusher"
+ },
+ "Noonien Soong": {
+  "category": "character",
+  "slug": "noonien-soong"
+ },
+ "Android": {
+  "category": "species",
+  "slug": "android"
+ },
+ "Observation Lounge": {
+  "category": "location",
+  "slug": "observation-lounge"
+ },
+ "Engineering": {
+  "category": "location",
+  "slug": "engineering"
+ },
+ "Trusting Your Own Mind": {
+  "category": "concept",
+  "slug": "trusting-your-own-mind"
+ },
+ "Escape Pod": {
+  "category": "technology",
+  "slug": "escape-pod"
+ },
+ "Alexander Rozhenko": {
+  "category": "character",
+  "slug": "alexander-rozhenko"
+ },
+ "Gowron": {
+  "category": "character",
+  "slug": "gowron"
+ },
+ "Bat'leth": {
+  "category": "technology",
+  "slug": "batleth"
+ },
+ "Fathers and Sons": {
+  "category": "concept",
+  "slug": "fathers-and-sons"
+ },
+ "Alyssa Ogawa": {
+  "category": "character",
+  "slug": "alyssa-ogawa"
+ },
+ "Cavern": {
+  "category": "location",
+  "slug": "cavern"
+ },
+ "Memory and Identity": {
+  "category": "concept",
+  "slug": "memory-and-identity"
+ },
+ "Sensors": {
+  "category": "technology",
+  "slug": "sensors"
+ },
+ "Spot": {
+  "category": "character",
+  "slug": "spot"
+ },
+ "Arboretum": {
+  "category": "location",
+  "slug": "arboretum"
+ },
+ "Keiko O'Brien": {
+  "category": "character",
+  "slug": "keiko-obrien"
+ },
+ "Cardassian": {
+  "category": "species",
+  "slug": "cardassian"
+ },
+ "The Cardassian Peace": {
+  "category": "arc",
+  "slug": "the-cardassian-peace"
+ },
+ "Phasers": {
+  "category": "technology",
+  "slug": "phasers"
+ },
+ "Albert Einstein": {
+  "category": "character",
+  "slug": "albert-einstein"
+ },
+ "Argus Array": {
+  "category": "location",
+  "slug": "argus-array"
+ },
+ "Neural Interface": {
+  "category": "technology",
+  "slug": "neural-interface"
+ },
+ "Hypospray": {
+  "category": "technology",
+  "slug": "hypospray"
+ },
+ "Sela": {
+  "category": "character",
+  "slug": "sela"
+ },
+ "Krios": {
+  "category": "planet",
+  "slug": "krios"
+ },
+ "Free Will": {
+  "category": "concept",
+  "slug": "free-will"
+ },
+ "Lursa": {
+  "category": "character",
+  "slug": "lursa"
+ },
+ "B'Etor": {
+  "category": "character",
+  "slug": "betor"
+ },
+ "Toral": {
+  "category": "character",
+  "slug": "toral"
+ },
+ "Movar": {
+  "category": "character",
+  "slug": "movar"
+ },
+ "IKS Bortas": {
+  "category": "starship",
+  "slug": "iks-bortas"
+ },
+ "IKS Hegh'ta": {
+  "category": "starship",
+  "slug": "iks-heghta"
+ },
+ "The Klingon Civil War": {
+  "category": "arc",
+  "slug": "the-klingon-civil-war"
+ },
+ "Divided Loyalties": {
+  "category": "concept",
+  "slug": "divided-loyalties"
+ },
+ "Ro Laren": {
+  "category": "character",
+  "slug": "ro-laren"
+ },
+ "Mot": {
+  "category": "character",
+  "slug": "mot"
+ },
+ "Bajoran": {
+  "category": "species",
+  "slug": "bajoran"
+ },
+ "Bajor and the Cardassians": {
+  "category": "arc",
+  "slug": "bajor-and-the-cardassians"
+ },
+ "Orders and Conscience": {
+  "category": "concept",
+  "slug": "orders-and-conscience"
+ },
+ "The Crystalline Entity": {
+  "category": "arc",
+  "slug": "the-crystalline-entity"
+ },
+ "Molly O'Brien": {
+  "category": "character",
+  "slug": "molly-obrien"
+ },
+ "Responsibility": {
+  "category": "concept",
+  "slug": "responsibility"
+ },
+ "Vigilance": {
+  "category": "concept",
+  "slug": "vigilance"
+ },
+ "Spock": {
+  "category": "character",
+  "slug": "spock"
+ },
+ "Pardek": {
+  "category": "character",
+  "slug": "pardek"
+ },
+ "Romulus": {
+  "category": "planet",
+  "slug": "romulus"
+ },
+ "Qualor II": {
+  "category": "planet",
+  "slug": "qualor-ii"
+ },
+ "Klingon Bird-of-Prey": {
+  "category": "starship",
+  "slug": "klingon-bird-of-prey"
+ },
+ "Vulcan Romulan Reunification": {
+  "category": "arc",
+  "slug": "vulcan-romulan-reunification"
+ },
+ "Diplomacy": {
+  "category": "concept",
+  "slug": "diplomacy"
+ },
+ "Defection": {
+  "category": "concept",
+  "slug": "defection"
+ },
+ "Worf and Alexander": {
+  "category": "arc",
+  "slug": "worf-and-alexander"
+ },
+ "Fatherhood": {
+  "category": "concept",
+  "slug": "fatherhood"
+ },
+ "Memory": {
+  "category": "concept",
+  "slug": "memory"
+ },
+ "Honor": {
+  "category": "concept",
+  "slug": "honor"
+ },
+ "Sito Jaxa": {
+  "category": "character",
+  "slug": "sito-jaxa"
+ },
+ "Parenting": {
+  "category": "concept",
+  "slug": "parenting"
+ },
+ "Empathy": {
+  "category": "concept",
+  "slug": "empathy"
+ },
+ "Hugh": {
+  "category": "character",
+  "slug": "hugh"
+ },
+ "Individuality": {
+  "category": "concept",
+  "slug": "individuality"
+ },
+ "Friendship": {
+  "category": "concept",
+  "slug": "friendship"
+ },
+ "Kataan": {
+  "category": "planet",
+  "slug": "kataan"
+ },
+ "Legacy": {
+  "category": "concept",
+  "slug": "legacy"
+ },
+ "Samuel Clemens": {
+  "category": "character",
+  "slug": "samuel-clemens"
+ },
+ "Jack London": {
+  "category": "character",
+  "slug": "jack-london"
+ },
+ "Devidia II": {
+  "category": "planet",
+  "slug": "devidia-ii"
+ },
+ "Devidian": {
+  "category": "species",
+  "slug": "devidian"
+ },
+ "San Francisco": {
+  "category": "location",
+  "slug": "san-francisco"
+ },
+ "Time's Arrow": {
+  "category": "arc",
+  "slug": "times-arrow"
+ },
+ "Mortality": {
+  "category": "concept",
+  "slug": "mortality"
+ },
+ "Curiosity": {
+  "category": "concept",
+  "slug": "curiosity"
+ },
+ "The Q Continuum": {
+  "category": "arc",
+  "slug": "the-q-continuum"
+ },
+ "Edward Jellico": {
+  "category": "character",
+  "slug": "edward-jellico"
+ },
+ "Alynna Nechayev": {
+  "category": "character",
+  "slug": "alynna-nechayev"
+ },
+ "Gul Lemec": {
+  "category": "character",
+  "slug": "gul-lemec"
+ },
+ "Celtris III": {
+  "category": "planet",
+  "slug": "celtris-iii"
+ },
+ "Cardassian Border": {
+  "category": "location",
+  "slug": "cardassian-border"
+ },
+ "The Cardassian Threat": {
+  "category": "arc",
+  "slug": "the-cardassian-threat"
+ },
+ "Romulan Reunification": {
+  "category": "arc",
+  "slug": "romulan-reunification"
+ },
+ "Second Chances": {
+  "category": "concept",
+  "slug": "second-chances"
+ },
+ "Ba'el": {
+  "category": "character",
+  "slug": "bael"
+ },
+ "Carraya IV": {
+  "category": "planet",
+  "slug": "carraya-iv"
+ },
+ "Khitomer": {
+  "category": "planet",
+  "slug": "khitomer"
+ },
+ "Yridian": {
+  "category": "species",
+  "slug": "yridian"
+ },
+ "Mok'bara": {
+  "category": "technology",
+  "slug": "mokbara"
+ },
+ "Warp core": {
+  "category": "technology",
+  "slug": "warp-core"
+ },
+ "Picard's Inner Life": {
+  "category": "arc",
+  "slug": "picards-inner-life"
+ },
+ "Observation lounge": {
+  "category": "location",
+  "slug": "observation-lounge"
+ },
+ "Origins of Humanoid Life": {
+  "category": "arc",
+  "slug": "origins-of-humanoid-life"
+ },
+ "Metaphasic shielding": {
+  "category": "technology",
+  "slug": "metaphasic-shielding"
+ },
+ "Riker and Troi": {
+  "category": "arc",
+  "slug": "riker-and-troi"
+ },
+ "Cause and Effect": {
+  "category": "concept",
+  "slug": "cause-and-effect"
+ },
+ "Crosis": {
+  "category": "character",
+  "slug": "crosis"
+ },
+ "Ohniaka III": {
+  "category": "planet",
+  "slug": "ohniaka-iii"
+ },
+ "Borg ship": {
+  "category": "starship",
+  "slug": "borg-ship"
+ },
+ "Transwarp conduit": {
+  "category": "technology",
+  "slug": "transwarp-conduit"
+ },
+ "Emotion chip": {
+  "category": "technology",
+  "slug": "emotion-chip"
+ },
+ "Arctus Baran": {
+  "category": "character",
+  "slug": "arctus-baran"
+ },
+ "Tallera": {
+  "category": "character",
+  "slug": "tallera"
+ },
+ "Vekor": {
+  "category": "character",
+  "slug": "vekor"
+ },
+ "Narik": {
+  "category": "character",
+  "slug": "narik"
+ },
+ "Calder II": {
+  "category": "planet",
+  "slug": "calder-ii"
+ },
+ "Mercenary raider": {
+  "category": "starship",
+  "slug": "mercenary-raider"
+ },
+ "Neural servo implant": {
+  "category": "technology",
+  "slug": "neural-servo-implant"
+ },
+ "Family Secrets": {
+  "category": "concept",
+  "slug": "family-secrets"
+ },
+ "Gul Evek": {
+  "category": "character",
+  "slug": "gul-evek"
+ },
+ "The Maquis": {
+  "category": "arc",
+  "slug": "the-maquis"
+ },
+ "USS Pasteur": {
+  "category": "starship",
+  "slug": "uss-pasteur"
+ },
+ "Tachyon Beam": {
+  "category": "technology",
+  "slug": "tachyon-beam"
+ },
+ "Devron System": {
+  "category": "location",
+  "slug": "devron-system"
+ },
+ "Q's Courtroom": {
+  "category": "location",
+  "slug": "qs-courtroom"
+ },
+ "Picard Vineyard": {
+  "category": "location",
+  "slug": "picard-vineyard"
+ },
+ "Cambridge": {
+  "category": "location",
+  "slug": "cambridge"
+ },
+ "Armus": {
+  "category": "character",
+  "slug": "armus"
+ },
+ "Boothby": {
+  "category": "character",
+  "slug": "boothby"
+ },
+ "Bruce Maddox": {
+  "category": "character",
+  "slug": "bruce-maddox"
+ },
+ "Berlinghoff Rasmussen": {
+  "category": "character",
+  "slug": "berlinghoff-rasmussen"
+ },
+ "DaiMon Bok": {
+  "category": "character",
+  "slug": "daimon-bok"
+ },
+ "DaiMon Tog": {
+  "category": "character",
+  "slug": "daimon-tog"
+ },
+ "Alidar Jarok": {
+  "category": "character",
+  "slug": "alidar-jarok"
+ },
+ "Amanda Rogers": {
+  "category": "character",
+  "slug": "amanda-rogers"
+ },
+ "Ancient Humanoid": {
+  "category": "character",
+  "slug": "ancient-humanoid"
+ },
+ "Ardra": {
+  "category": "character",
+  "slug": "ardra"
+ },
+ "Benjamin Maxwell": {
+  "category": "character",
+  "slug": "benjamin-maxwell"
+ },
+ "Calvin Hutchinson": {
+  "category": "character",
+  "slug": "calvin-hutchinson"
+ },
+ "Clara Sutter": {
+  "category": "character",
+  "slug": "clara-sutter"
+ },
+ "Clare Raymond": {
+  "category": "character",
+  "slug": "clare-raymond"
+ },
+ "Cyrus Redblock": {
+  "category": "character",
+  "slug": "cyrus-redblock"
+ },
+ "DaiMon Lurin": {
+  "category": "character",
+  "slug": "daimon-lurin"
+ },
+ "Kamin": {
+  "category": "character",
+  "slug": "kamin"
+ },
+ "Lal": {
+  "category": "character",
+  "slug": "lal"
+ },
+ "Montgomery Scott": {
+  "category": "character",
+  "slug": "montgomery-scott"
+ },
+ "Professor Moriarty": {
+  "category": "character",
+  "slug": "professor-moriarty"
+ },
+ "Nicholas Locarno": {
+  "category": "character",
+  "slug": "nicholas-locarno"
+ },
+ "Rachel Garrett": {
+  "category": "character",
+  "slug": "rachel-garrett"
+ },
+ "Richard Castillo": {
+  "category": "character",
+  "slug": "richard-castillo"
+ },
+ "USS Enterprise-C": {
+  "category": "starship",
+  "slug": "uss-enterprise-c"
+ },
+ "Q Continuum": {
+  "category": "species",
+  "slug": "q-continuum"
+ },
+ "Narendra III": {
+  "category": "planet",
+  "slug": "narendra-iii"
+ },
+ "Temporal Rift": {
+  "category": "technology",
+  "slug": "temporal-rift"
+ }
+}
